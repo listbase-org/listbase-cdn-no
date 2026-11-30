@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-11-27T02:31:46.944Z",
-  "total_datasets": 531,
-  "total_records": 1210753,
+  "generated": "2026-11-30T02:21:30.192Z",
+  "total_datasets": 532,
+  "total_records": 1210915,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "language",
@@ -5549,6 +5549,32 @@
         "xlsx": {
           "name": "no-kriger-norge-har-deltatt-i_NO.xlsx",
           "size": 9258
+        }
+      }
+    },
+    {
+      "id": "no-middelalderkirker-i-stein",
+      "name": "Norske middelalderkirker i stein",
+      "category": "history",
+      "record_count": 162,
+      "columns": [
+        "church",
+        "built_approx",
+        "municipality",
+        "diocese",
+        "owner"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Liste_over_norske_middelalderkirker_i_stein",
+      "updated": "2026-11",
+      "size": 28393,
+      "files": {
+        "csv": {
+          "name": "no-middelalderkirker-i-stein_NO.csv",
+          "size": 9101
+        },
+        "xlsx": {
+          "name": "no-middelalderkirker-i-stein_NO.xlsx",
+          "size": 12256
         }
       }
     },
