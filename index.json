@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-11-30T02:21:30.192Z",
-  "total_datasets": 532,
-  "total_records": 1210915,
+  "generated": "2026-11-30T02:21:39.276Z",
+  "total_datasets": 533,
+  "total_records": 1210935,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "history",
@@ -5371,6 +5371,34 @@
         "xlsx": {
           "name": "no-helseministre_NO.xlsx",
           "size": 7473
+        }
+      }
+    },
+    {
+      "id": "no-pasienter-somatisk-spesialisthelsetjeneste-etter-diagnose-2025",
+      "name": "Pasienter i somatisk spesialisthelsetjeneste etter diagnosegruppe (2025)",
+      "category": "health",
+      "record_count": 20,
+      "columns": [
+        "chapter",
+        "icd10",
+        "diagnosis_group",
+        "patients",
+        "outpatient_contacts",
+        "inpatient_stays",
+        "bed_days"
+      ],
+      "source": "https://www.ssb.no/statbank/table/14824",
+      "updated": "2026-11",
+      "size": 7322,
+      "files": {
+        "csv": {
+          "name": "no-pasienter-somatisk-spesialisthelsetjeneste-etter-diagnose-2025_NO.csv",
+          "size": 2085
+        },
+        "xlsx": {
+          "name": "no-pasienter-somatisk-spesialisthelsetjeneste-etter-diagnose-2025_NO.xlsx",
+          "size": 8360
         }
       }
     },

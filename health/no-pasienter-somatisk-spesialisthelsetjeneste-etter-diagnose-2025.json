@@ -1,0 +1,241 @@
+{
+  "id": "no-pasienter-somatisk-spesialisthelsetjeneste-etter-diagnose-2025",
+  "name": "Pasienter i somatisk spesialisthelsetjeneste etter diagnosegruppe (2025)",
+  "title": "Pasienter i somatisk spesialisthelsetjeneste etter diagnosegruppe (2025)",
+  "description": "Antall pasienter, døgnopphold, oppholdsdøgn og polikliniske kontakter i somatisk spesialisthelsetjeneste i Norge i 2025, etter hovedgruppe i ICD-10. Kilde: SSB (tabell 14824).",
+  "category": "health",
+  "source": "https://www.ssb.no/statbank/table/14824",
+  "source_url": "https://www.ssb.no/statbank/table/14824",
+  "updated": "2026-11",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "chapter",
+      "label": "Chapter",
+      "type": "string"
+    },
+    {
+      "key": "icd10",
+      "label": "Icd10",
+      "type": "string"
+    },
+    {
+      "key": "diagnosis_group",
+      "label": "Diagnosis Group",
+      "type": "string"
+    },
+    {
+      "key": "patients",
+      "label": "Patients",
+      "type": "number"
+    },
+    {
+      "key": "outpatient_contacts",
+      "label": "Outpatient Contacts",
+      "type": "number"
+    },
+    {
+      "key": "inpatient_stays",
+      "label": "Inpatient Stays",
+      "type": "number"
+    },
+    {
+      "key": "bed_days",
+      "label": "Bed Days",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "chapter": "I",
+      "icd10": "A00-B99",
+      "diagnosis_group": "Visse infeksjonssykdommer og parasittsykdommer",
+      "patients": 54048,
+      "outpatient_contacts": 69216,
+      "inpatient_stays": 18192,
+      "bed_days": 87216
+    },
+    {
+      "chapter": "II",
+      "icd10": "C00-D48",
+      "diagnosis_group": "Svulster",
+      "patients": 286419,
+      "outpatient_contacts": 1180596,
+      "inpatient_stays": 77988,
+      "bed_days": 382200
+    },
+    {
+      "chapter": "III",
+      "icd10": "D50-D89",
+      "diagnosis_group": "Sykdommer i blod og bloddannende organer og visse tilstander som angår immunsystemet",
+      "patients": 31599,
+      "outpatient_contacts": 60714,
+      "inpatient_stays": 8286,
+      "bed_days": 24294
+    },
+    {
+      "chapter": "IV",
+      "icd10": "E00-E90",
+      "diagnosis_group": "Endokrine sykdommer, ernæringssykdommer og metabolske forstyrrelser",
+      "patients": 232530,
+      "outpatient_contacts": 520572,
+      "inpatient_stays": 19974,
+      "bed_days": 74208
+    },
+    {
+      "chapter": "V",
+      "icd10": "F00-F99",
+      "diagnosis_group": "Psykiske lidelser og atferdsforstyrrelser",
+      "patients": 51360,
+      "outpatient_contacts": 106440,
+      "inpatient_stays": 19200,
+      "bed_days": 39390
+    },
+    {
+      "chapter": "IX",
+      "icd10": "I00-I99",
+      "diagnosis_group": "Sykdommer i sirkulasjonssystemet",
+      "patients": 276759,
+      "outpatient_contacts": 440964,
+      "inpatient_stays": 111570,
+      "bed_days": 432978
+    },
+    {
+      "chapter": "VI",
+      "icd10": "G00-G99",
+      "diagnosis_group": "Sykdommer i nervesystemet",
+      "patients": 215046,
+      "outpatient_contacts": 455712,
+      "inpatient_stays": 30714,
+      "bed_days": 127956
+    },
+    {
+      "chapter": "VII",
+      "icd10": "H00-H59",
+      "diagnosis_group": "Sykdommer i øyet og øyets omgivelser",
+      "patients": 413034,
+      "outpatient_contacts": 843972,
+      "inpatient_stays": 5802,
+      "bed_days": 13116
+    },
+    {
+      "chapter": "VIII",
+      "icd10": "H60-H95",
+      "diagnosis_group": "Sykdommer i øre og ørebensknute (processus mastoideus)",
+      "patients": 276087,
+      "outpatient_contacts": 538824,
+      "inpatient_stays": 4356,
+      "bed_days": 8196
+    },
+    {
+      "chapter": "X",
+      "icd10": "J00-J99",
+      "diagnosis_group": "Sykdommer i åndedrettssystemet",
+      "patients": 246036,
+      "outpatient_contacts": 379320,
+      "inpatient_stays": 71370,
+      "bed_days": 306726
+    },
+    {
+      "chapter": "XI",
+      "icd10": "K00-K93",
+      "diagnosis_group": "Sykdommer i fordøyelsessystemet",
+      "patients": 286254,
+      "outpatient_contacts": 421026,
+      "inpatient_stays": 73818,
+      "bed_days": 267768
+    },
+    {
+      "chapter": "XII",
+      "icd10": "L00-L99",
+      "diagnosis_group": "Sykdommer i hud og underhud",
+      "patients": 251469,
+      "outpatient_contacts": 673488,
+      "inpatient_stays": 12774,
+      "bed_days": 56922
+    },
+    {
+      "chapter": "XIII",
+      "icd10": "M00-M99",
+      "diagnosis_group": "Sykdommer i muskel-skjelettsystemet og bindevev",
+      "patients": 411573,
+      "outpatient_contacts": 741870,
+      "inpatient_stays": 60756,
+      "bed_days": 214554
+    },
+    {
+      "chapter": "XIV",
+      "icd10": "N00-N99",
+      "diagnosis_group": "Sykdommer i urin- og kjønnsorganer",
+      "patients": 342618,
+      "outpatient_contacts": 565818,
+      "inpatient_stays": 54060,
+      "bed_days": 167250
+    },
+    {
+      "chapter": "XIX",
+      "icd10": "S00-T98",
+      "diagnosis_group": "Skader, forgiftninger og visse andre konsekvenser av ytre årsaker",
+      "patients": 363627,
+      "outpatient_contacts": 437730,
+      "inpatient_stays": 91008,
+      "bed_days": 329838
+    },
+    {
+      "chapter": "XV",
+      "icd10": "O00-O99",
+      "diagnosis_group": "Svangerskap, fødsel og barseltid",
+      "patients": 61041,
+      "outpatient_contacts": 145518,
+      "inpatient_stays": 13362,
+      "bed_days": 21708
+    },
+    {
+      "chapter": "XVI",
+      "icd10": "P00-P96",
+      "diagnosis_group": "Visse tilstander som oppstår i perinatalperioden",
+      "patients": 11145,
+      "outpatient_contacts": 17028,
+      "inpatient_stays": 6810,
+      "bed_days": 63750
+    },
+    {
+      "chapter": "XVII",
+      "icd10": "Q00-Q99",
+      "diagnosis_group": "Medfødte misdannelser, deformiteter og kromosomavvik",
+      "patients": 53853,
+      "outpatient_contacts": 89724,
+      "inpatient_stays": 6474,
+      "bed_days": 29706
+    },
+    {
+      "chapter": "XVIII",
+      "icd10": "R00-R99",
+      "diagnosis_group": "Symptomer, tegn, unormale kliniske funn og laboratoriefunn, ikke klassifisert annet sted",
+      "patients": 446073,
+      "outpatient_contacts": 633228,
+      "inpatient_stays": 72642,
+      "bed_days": 125250
+    },
+    {
+      "chapter": "XXI",
+      "icd10": "Z00-Z99",
+      "diagnosis_group": "Faktorer som har betydning for helsetilstand og kontakt med helsetjenesten",
+      "patients": 793185,
+      "outpatient_contacts": 1402728,
+      "inpatient_stays": 141714,
+      "bed_days": 781002
+    }
+  ],
+  "meta": {
+    "title": "Pasienter i somatisk spesialisthelsetjeneste etter diagnosegruppe (2025) - Free Download",
+    "description": "Antall pasienter, døgnopphold, oppholdsdøgn og polikliniske kontakter i somatisk spesialisthelsetjeneste i Norge i 2025, etter hovedgruppe i ICD-10. Kilde: SSB (tabell 14824). Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Pasienter i somatisk spesialisthelsetjeneste etter diagnosegruppe (2025) | ListBase",
+    "seo_description": "Download Pasienter i somatisk spesialisthelsetjeneste etter diagnosegruppe (2025) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/14824"
+    ]
+  }
+}
