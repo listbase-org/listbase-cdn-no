@@ -1,0 +1,176 @@
+{
+  "id": "no-personer-med-flyktningbakgrunn-per-fylke-2026",
+  "name": "Personer med flyktningbakgrunn per fylke (2026)",
+  "title": "Personer med flyktningbakgrunn per fylke (2026)",
+  "description": "Antall personer med flyktningbakgrunn bosatt i hvert fylke per 1. januar 2026, fordelt på kjønn og på norske og utenlandske statsborgere. Kilde: SSB (tabell 03810).",
+  "category": "society",
+  "source": "https://www.ssb.no/statbank/table/03810",
+  "source_url": "https://www.ssb.no/statbank/table/03810",
+  "updated": "2026-11",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "fylke",
+      "label": "Fylke",
+      "type": "string"
+    },
+    {
+      "key": "total",
+      "label": "Total",
+      "type": "number"
+    },
+    {
+      "key": "men",
+      "label": "Men",
+      "type": "number"
+    },
+    {
+      "key": "women",
+      "label": "Women",
+      "type": "number"
+    },
+    {
+      "key": "norwegian_citizens",
+      "label": "Norwegian Citizens",
+      "type": "number"
+    },
+    {
+      "key": "foreign_citizens",
+      "label": "Foreign Citizens",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "fylke": "Oslo - Oslove",
+      "total": 57174,
+      "men": 29745,
+      "women": 27429,
+      "norwegian_citizens": 45083,
+      "foreign_citizens": 12091
+    },
+    {
+      "fylke": "Akershus",
+      "total": 49627,
+      "men": 25511,
+      "women": 24116,
+      "norwegian_citizens": 34462,
+      "foreign_citizens": 15165
+    },
+    {
+      "fylke": "Vestland",
+      "total": 30546,
+      "men": 15840,
+      "women": 14706,
+      "norwegian_citizens": 15733,
+      "foreign_citizens": 14813
+    },
+    {
+      "fylke": "Rogaland",
+      "total": 28442,
+      "men": 14437,
+      "women": 14005,
+      "norwegian_citizens": 14995,
+      "foreign_citizens": 13447
+    },
+    {
+      "fylke": "Trøndelag - Trööndelage",
+      "total": 24476,
+      "men": 12678,
+      "women": 11798,
+      "norwegian_citizens": 11133,
+      "foreign_citizens": 13343
+    },
+    {
+      "fylke": "Østfold",
+      "total": 24351,
+      "men": 12524,
+      "women": 11827,
+      "norwegian_citizens": 17811,
+      "foreign_citizens": 6540
+    },
+    {
+      "fylke": "Agder",
+      "total": 21675,
+      "men": 11200,
+      "women": 10475,
+      "norwegian_citizens": 12572,
+      "foreign_citizens": 9103
+    },
+    {
+      "fylke": "Innlandet",
+      "total": 21114,
+      "men": 10701,
+      "women": 10413,
+      "norwegian_citizens": 9910,
+      "foreign_citizens": 11204
+    },
+    {
+      "fylke": "Buskerud",
+      "total": 20244,
+      "men": 10272,
+      "women": 9972,
+      "norwegian_citizens": 12975,
+      "foreign_citizens": 7269
+    },
+    {
+      "fylke": "Vestfold",
+      "total": 14047,
+      "men": 7365,
+      "women": 6682,
+      "norwegian_citizens": 9122,
+      "foreign_citizens": 4925
+    },
+    {
+      "fylke": "Møre og Romsdal",
+      "total": 13575,
+      "men": 6849,
+      "women": 6726,
+      "norwegian_citizens": 4488,
+      "foreign_citizens": 9087
+    },
+    {
+      "fylke": "Nordland - Nordlánnda",
+      "total": 12557,
+      "men": 6585,
+      "women": 5972,
+      "norwegian_citizens": 3580,
+      "foreign_citizens": 8977
+    },
+    {
+      "fylke": "Telemark",
+      "total": 12102,
+      "men": 6153,
+      "women": 5949,
+      "norwegian_citizens": 6990,
+      "foreign_citizens": 5112
+    },
+    {
+      "fylke": "Troms - Romsa - Tromssa",
+      "total": 8457,
+      "men": 4450,
+      "women": 4007,
+      "norwegian_citizens": 2756,
+      "foreign_citizens": 5701
+    },
+    {
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "total": 3858,
+      "men": 2084,
+      "women": 1774,
+      "norwegian_citizens": 1067,
+      "foreign_citizens": 2791
+    }
+  ],
+  "meta": {
+    "title": "Personer med flyktningbakgrunn per fylke (2026) - Free Download",
+    "description": "Antall personer med flyktningbakgrunn bosatt i hvert fylke per 1. januar 2026, fordelt på kjønn og på norske og utenlandske statsborgere. Kilde: SSB (tabell 03810). Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Personer med flyktningbakgrunn per fylke (2026) | ListBase",
+    "seo_description": "Download Personer med flyktningbakgrunn per fylke (2026) — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/03810"
+    ]
+  }
+}
