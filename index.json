@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-01T02:19:01.863Z",
-  "total_datasets": 536,
-  "total_records": 1211040,
+  "generated": "2026-12-01T02:23:54.557Z",
+  "total_datasets": 537,
+  "total_records": 1211106,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -6176,6 +6176,31 @@
         "xlsx": {
           "name": "no-arets-spellemann_NO.xlsx",
           "size": 7626
+        }
+      }
+    },
+    {
+      "id": "no-eurovision-kommentatorer-og-poengopplesere",
+      "name": "NRKs kommentatorer og poengopplesere i Eurovision Song Contest",
+      "category": "music",
+      "record_count": 66,
+      "columns": [
+        "aar",
+        "tv_kommentator",
+        "radiokommentator",
+        "poengoppleser"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Norge_i_Eurovision_Song_Contest",
+      "updated": "2026-12",
+      "size": 13017,
+      "files": {
+        "csv": {
+          "name": "no-eurovision-kommentatorer-og-poengopplesere_NO.csv",
+          "size": 4617
+        },
+        "xlsx": {
+          "name": "no-eurovision-kommentatorer-og-poengopplesere_NO.xlsx",
+          "size": 8741
         }
       }
     },
