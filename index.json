@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-01T02:18:18.354Z",
-  "total_datasets": 535,
-  "total_records": 1210988,
+  "generated": "2026-12-01T02:18:28.025Z",
+  "total_datasets": 536,
+  "total_records": 1211040,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "environment",
@@ -2256,6 +2256,33 @@
         "xlsx": {
           "name": "no-vitenskapelige-tidsskrift_NO.xlsx",
           "size": 19873
+        }
+      }
+    },
+    {
+      "id": "no-bestselgende-norske-kinofilmer",
+      "name": "Bestselgende norske kinofilmer gjennom tidene",
+      "category": "entertainment",
+      "record_count": 52,
+      "columns": [
+        "plass",
+        "film",
+        "regissor",
+        "billetter_solgt",
+        "aar",
+        "produksjonsselskap"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Bestselgende_norske_filmer",
+      "updated": "2026-12",
+      "size": 12486,
+      "files": {
+        "csv": {
+          "name": "no-bestselgende-norske-kinofilmer_NO.csv",
+          "size": 4145
+        },
+        "xlsx": {
+          "name": "no-bestselgende-norske-kinofilmer_NO.xlsx",
+          "size": 9842
         }
       }
     },
