@@ -1,0 +1,360 @@
+{
+  "id": "no-hotellovernattinger-per-kommune-norske-og-utenlandske-2025",
+  "name": "Hotellovernattinger per kommune: norske og utenlandske gjester (2025)",
+  "title": "Hotellovernattinger per kommune: norske og utenlandske gjester (2025)",
+  "description": "Antall overnattinger på hotell og lignende overnattingsbedrifter i 2025 per kommune, fordelt på norske og utenlandske gjester, med andel utenlandske. Kun kommuner der SSB har publisert (ikke skjermet) tall for alle måneder er med. Kilde: SSB (tabell 12894), summert over januar–desember 2025.",
+  "category": "tourism",
+  "source": "https://www.ssb.no/statbank/table/12894",
+  "source_url": "https://www.ssb.no/statbank/table/12894",
+  "updated": "2026-12",
+  "record_count": 38,
+  "columns": [
+    {
+      "key": "kommune",
+      "label": "Kommune",
+      "type": "string"
+    },
+    {
+      "key": "kommunenummer",
+      "label": "Kommunenummer",
+      "type": "number"
+    },
+    {
+      "key": "hotellovernattinger",
+      "label": "Hotellovernattinger",
+      "type": "number"
+    },
+    {
+      "key": "norske_gjester",
+      "label": "Norske Gjester",
+      "type": "number"
+    },
+    {
+      "key": "utenlandske_gjester",
+      "label": "Utenlandske Gjester",
+      "type": "number"
+    },
+    {
+      "key": "andel_utenlandske_pct",
+      "label": "Andel Utenlandske Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kommune": "Oslo - Oslove",
+      "kommunenummer": "0301",
+      "hotellovernattinger": 5919704,
+      "norske_gjester": 3450664,
+      "utenlandske_gjester": 2469040,
+      "andel_utenlandske_pct": 41.7
+    },
+    {
+      "kommune": "Bergen",
+      "kommunenummer": "4601",
+      "hotellovernattinger": 2735499,
+      "norske_gjester": 1667244,
+      "utenlandske_gjester": 1068255,
+      "andel_utenlandske_pct": 39.1
+    },
+    {
+      "kommune": "Trondheim - Tråante",
+      "kommunenummer": "5001",
+      "hotellovernattinger": 1339332,
+      "norske_gjester": 1081765,
+      "utenlandske_gjester": 257567,
+      "andel_utenlandske_pct": 19.2
+    },
+    {
+      "kommune": "Ullensaker",
+      "kommunenummer": "3209",
+      "hotellovernattinger": 1317131,
+      "norske_gjester": 957932,
+      "utenlandske_gjester": 359199,
+      "andel_utenlandske_pct": 27.3
+    },
+    {
+      "kommune": "Tromsø",
+      "kommunenummer": "5501",
+      "hotellovernattinger": 1031808,
+      "norske_gjester": 470800,
+      "utenlandske_gjester": 561008,
+      "andel_utenlandske_pct": 54.4
+    },
+    {
+      "kommune": "Stavanger",
+      "kommunenummer": "1103",
+      "hotellovernattinger": 1013378,
+      "norske_gjester": 771268,
+      "utenlandske_gjester": 242110,
+      "andel_utenlandske_pct": 23.9
+    },
+    {
+      "kommune": "Bodø",
+      "kommunenummer": "1804",
+      "hotellovernattinger": 509819,
+      "norske_gjester": 401600,
+      "utenlandske_gjester": 108219,
+      "andel_utenlandske_pct": 21.2
+    },
+    {
+      "kommune": "Ålesund",
+      "kommunenummer": "1508",
+      "hotellovernattinger": 383803,
+      "norske_gjester": 259274,
+      "utenlandske_gjester": 124529,
+      "andel_utenlandske_pct": 32.4
+    },
+    {
+      "kommune": "Bærum",
+      "kommunenummer": "3201",
+      "hotellovernattinger": 346741,
+      "norske_gjester": 240309,
+      "utenlandske_gjester": 106432,
+      "andel_utenlandske_pct": 30.7
+    },
+    {
+      "kommune": "Lillehammer",
+      "kommunenummer": "3405",
+      "hotellovernattinger": 338964,
+      "norske_gjester": 251001,
+      "utenlandske_gjester": 87963,
+      "andel_utenlandske_pct": 26
+    },
+    {
+      "kommune": "Lillestrøm",
+      "kommunenummer": "3205",
+      "hotellovernattinger": 304218,
+      "norske_gjester": 226424,
+      "utenlandske_gjester": 77794,
+      "andel_utenlandske_pct": 25.6
+    },
+    {
+      "kommune": "Hol",
+      "kommunenummer": "3330",
+      "hotellovernattinger": 298050,
+      "norske_gjester": 185342,
+      "utenlandske_gjester": 112708,
+      "andel_utenlandske_pct": 37.8
+    },
+    {
+      "kommune": "Vågan",
+      "kommunenummer": "1865",
+      "hotellovernattinger": 290498,
+      "norske_gjester": 102089,
+      "utenlandske_gjester": 188409,
+      "andel_utenlandske_pct": 64.9
+    },
+    {
+      "kommune": "Voss",
+      "kommunenummer": "4621",
+      "hotellovernattinger": 287686,
+      "norske_gjester": 135744,
+      "utenlandske_gjester": 151942,
+      "andel_utenlandske_pct": 52.8
+    },
+    {
+      "kommune": "Sola",
+      "kommunenummer": "1124",
+      "hotellovernattinger": 235549,
+      "norske_gjester": 191429,
+      "utenlandske_gjester": 44120,
+      "andel_utenlandske_pct": 18.7
+    },
+    {
+      "kommune": "Haugesund",
+      "kommunenummer": "1106",
+      "hotellovernattinger": 226241,
+      "norske_gjester": 188072,
+      "utenlandske_gjester": 38169,
+      "andel_utenlandske_pct": 16.9
+    },
+    {
+      "kommune": "Hamar",
+      "kommunenummer": "3403",
+      "hotellovernattinger": 194935,
+      "norske_gjester": 150938,
+      "utenlandske_gjester": 43997,
+      "andel_utenlandske_pct": 22.6
+    },
+    {
+      "kommune": "Harstad - Hárstták",
+      "kommunenummer": "5503",
+      "hotellovernattinger": 192102,
+      "norske_gjester": 151717,
+      "utenlandske_gjester": 40385,
+      "andel_utenlandske_pct": 21
+    },
+    {
+      "kommune": "Longyearbyen arealplanområde",
+      "kommunenummer": "2111",
+      "hotellovernattinger": 187753,
+      "norske_gjester": 65941,
+      "utenlandske_gjester": 121812,
+      "andel_utenlandske_pct": 64.9
+    },
+    {
+      "kommune": "Narvik",
+      "kommunenummer": "1806",
+      "hotellovernattinger": 186285,
+      "norske_gjester": 98828,
+      "utenlandske_gjester": 87457,
+      "andel_utenlandske_pct": 46.9
+    },
+    {
+      "kommune": "Sandnes",
+      "kommunenummer": "1108",
+      "hotellovernattinger": 177384,
+      "norske_gjester": 136661,
+      "utenlandske_gjester": 40723,
+      "andel_utenlandske_pct": 23
+    },
+    {
+      "kommune": "Kristiansund",
+      "kommunenummer": "1505",
+      "hotellovernattinger": 160232,
+      "norske_gjester": 125005,
+      "utenlandske_gjester": 35227,
+      "andel_utenlandske_pct": 22
+    },
+    {
+      "kommune": "Molde",
+      "kommunenummer": "1506",
+      "hotellovernattinger": 147835,
+      "norske_gjester": 122669,
+      "utenlandske_gjester": 25166,
+      "andel_utenlandske_pct": 17
+    },
+    {
+      "kommune": "Rana - Raane",
+      "kommunenummer": "1833",
+      "hotellovernattinger": 132140,
+      "norske_gjester": 111261,
+      "utenlandske_gjester": 20879,
+      "andel_utenlandske_pct": 15.8
+    },
+    {
+      "kommune": "Asker",
+      "kommunenummer": "3203",
+      "hotellovernattinger": 122909,
+      "norske_gjester": 100657,
+      "utenlandske_gjester": 22252,
+      "andel_utenlandske_pct": 18.1
+    },
+    {
+      "kommune": "Hammerfest - Hámmerfeasta",
+      "kommunenummer": "5603",
+      "hotellovernattinger": 111841,
+      "norske_gjester": 103811,
+      "utenlandske_gjester": 8030,
+      "andel_utenlandske_pct": 7.2
+    },
+    {
+      "kommune": "Nordre Follo",
+      "kommunenummer": "3207",
+      "hotellovernattinger": 111113,
+      "norske_gjester": 88575,
+      "utenlandske_gjester": 22538,
+      "andel_utenlandske_pct": 20.3
+    },
+    {
+      "kommune": "Arendal",
+      "kommunenummer": "4203",
+      "hotellovernattinger": 103406,
+      "norske_gjester": 83956,
+      "utenlandske_gjester": 19450,
+      "andel_utenlandske_pct": 18.8
+    },
+    {
+      "kommune": "Gjøvik",
+      "kommunenummer": "3407",
+      "hotellovernattinger": 95619,
+      "norske_gjester": 77473,
+      "utenlandske_gjester": 18146,
+      "andel_utenlandske_pct": 19
+    },
+    {
+      "kommune": "Skien",
+      "kommunenummer": "4003",
+      "hotellovernattinger": 93507,
+      "norske_gjester": 76706,
+      "utenlandske_gjester": 16801,
+      "andel_utenlandske_pct": 18
+    },
+    {
+      "kommune": "Sortland - Suortá",
+      "kommunenummer": "1870",
+      "hotellovernattinger": 86799,
+      "norske_gjester": 62985,
+      "utenlandske_gjester": 23814,
+      "andel_utenlandske_pct": 27.4
+    },
+    {
+      "kommune": "Ringerike",
+      "kommunenummer": "3305",
+      "hotellovernattinger": 71969,
+      "norske_gjester": 64659,
+      "utenlandske_gjester": 7310,
+      "andel_utenlandske_pct": 10.2
+    },
+    {
+      "kommune": "Kinn",
+      "kommunenummer": "4602",
+      "hotellovernattinger": 71908,
+      "norske_gjester": 56672,
+      "utenlandske_gjester": 15236,
+      "andel_utenlandske_pct": 21.2
+    },
+    {
+      "kommune": "Senja",
+      "kommunenummer": "5530",
+      "hotellovernattinger": 57536,
+      "norske_gjester": 26158,
+      "utenlandske_gjester": 31378,
+      "andel_utenlandske_pct": 54.5
+    },
+    {
+      "kommune": "Verdal",
+      "kommunenummer": "5038",
+      "hotellovernattinger": 41494,
+      "norske_gjester": 33857,
+      "utenlandske_gjester": 7637,
+      "andel_utenlandske_pct": 18.4
+    },
+    {
+      "kommune": "Ørland",
+      "kommunenummer": "5057",
+      "hotellovernattinger": 36610,
+      "norske_gjester": 33549,
+      "utenlandske_gjester": 3061,
+      "andel_utenlandske_pct": 8.4
+    },
+    {
+      "kommune": "Andøy",
+      "kommunenummer": "1871",
+      "hotellovernattinger": 36249,
+      "norske_gjester": 21614,
+      "utenlandske_gjester": 14635,
+      "andel_utenlandske_pct": 40.4
+    },
+    {
+      "kommune": "Kongsvinger",
+      "kommunenummer": "3401",
+      "hotellovernattinger": 29820,
+      "norske_gjester": 25849,
+      "utenlandske_gjester": 3971,
+      "andel_utenlandske_pct": 13.3
+    }
+  ],
+  "meta": {
+    "title": "Hotellovernattinger per kommune: norske og utenlandske gjester (2025) - Free Download",
+    "description": "Antall overnattinger på hotell og lignende overnattingsbedrifter i 2025 per kommune, fordelt på norske og utenlandske gjester, med andel utenlandske. Kun kommuner der SSB har publisert (ikke skjermet) tall for alle måneder er med. Kilde: SSB (tabell 12894), summert over januar–desember 2025. Contains 38 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hotellovernattinger per kommune: norske og utenlandske gjester (2025) | ListBase",
+    "seo_description": "Download Hotellovernattinger per kommune: norske og utenlandske gjester (2025) — 38 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 38 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/12894"
+    ]
+  }
+}

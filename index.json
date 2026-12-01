@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-11-30T02:21:47.942Z",
-  "total_datasets": 534,
-  "total_records": 1210950,
+  "generated": "2026-12-01T02:18:18.354Z",
+  "total_datasets": 535,
+  "total_records": 1210988,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "transport",
@@ -14223,6 +14223,33 @@
         "xlsx": {
           "name": "no-hoteller_NO.xlsx",
           "size": 41849
+        }
+      }
+    },
+    {
+      "id": "no-hotellovernattinger-per-kommune-norske-og-utenlandske-2025",
+      "name": "Hotellovernattinger per kommune: norske og utenlandske gjester (2025)",
+      "category": "tourism",
+      "record_count": 38,
+      "columns": [
+        "kommune",
+        "kommunenummer",
+        "hotellovernattinger",
+        "norske_gjester",
+        "utenlandske_gjester",
+        "andel_utenlandske_pct"
+      ],
+      "source": "https://www.ssb.no/statbank/table/12894",
+      "updated": "2026-12",
+      "size": 10522,
+      "files": {
+        "csv": {
+          "name": "no-hotellovernattinger-per-kommune-norske-og-utenlandske-2025_NO.csv",
+          "size": 2082
+        },
+        "xlsx": {
+          "name": "no-hotellovernattinger-per-kommune-norske-og-utenlandske-2025_NO.xlsx",
+          "size": 8707
         }
       }
     },
