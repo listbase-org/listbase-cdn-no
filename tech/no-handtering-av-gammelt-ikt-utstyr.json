@@ -1,0 +1,156 @@
+{
+  "id": "no-handtering-av-gammelt-ikt-utstyr",
+  "name": "Hva nordmenn gjør med gammelt IKT-utstyr (2022–2026)",
+  "title": "Hva nordmenn gjør med gammelt IKT-utstyr (2022–2026)",
+  "description": "Andel personer 16–79 år som har oppbevart, solgt/gitt bort, levert til gjenvinning eller kastet mobiltelefon, bærbar PC/nettbrett eller stasjonær PC de ikke lenger bruker (siste 3 måneder). Kilde: SSB (tabell 13742).",
+  "category": "tech",
+  "source": "https://www.ssb.no/statbank/table/13742",
+  "source_url": "https://www.ssb.no/statbank/table/13742",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "ikt_utstyr",
+      "label": "Ikt Utstyr",
+      "type": "string"
+    },
+    {
+      "key": "oppbevart_i_husholdningen_pct",
+      "label": "Oppbevart I Husholdningen Pct",
+      "type": "number"
+    },
+    {
+      "key": "solgt_eller_gitt_bort_pct",
+      "label": "Solgt Eller Gitt Bort Pct",
+      "type": "number"
+    },
+    {
+      "key": "levert_til_gjenvinning_pct",
+      "label": "Levert Til Gjenvinning Pct",
+      "type": "number"
+    },
+    {
+      "key": "kastet_uten_gjenvinning_pct",
+      "label": "Kastet Uten Gjenvinning Pct",
+      "type": "number"
+    },
+    {
+      "key": "har_ikke_eller_fortsatt_i_bruk_pct",
+      "label": "Har Ikke Eller Fortsatt I Bruk Pct",
+      "type": "number"
+    },
+    {
+      "key": "andre_handteringer_pct",
+      "label": "Andre Handteringer Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 2022,
+      "ikt_utstyr": "Bærbar datamaskin eller nettbrett",
+      "oppbevart_i_husholdningen_pct": 57,
+      "solgt_eller_gitt_bort_pct": 8,
+      "levert_til_gjenvinning_pct": 17,
+      "kastet_uten_gjenvinning_pct": 1,
+      "har_ikke_eller_fortsatt_i_bruk_pct": 11,
+      "andre_handteringer_pct": 4
+    },
+    {
+      "aar": 2022,
+      "ikt_utstyr": "Mobil eller smarttelefon",
+      "oppbevart_i_husholdningen_pct": 61,
+      "solgt_eller_gitt_bort_pct": 12,
+      "levert_til_gjenvinning_pct": 16,
+      "kastet_uten_gjenvinning_pct": 1,
+      "har_ikke_eller_fortsatt_i_bruk_pct": 3,
+      "andre_handteringer_pct": 3
+    },
+    {
+      "aar": 2022,
+      "ikt_utstyr": "Stasjonær datamaskin",
+      "oppbevart_i_husholdningen_pct": 26,
+      "solgt_eller_gitt_bort_pct": 6,
+      "levert_til_gjenvinning_pct": 23,
+      "kastet_uten_gjenvinning_pct": 1,
+      "har_ikke_eller_fortsatt_i_bruk_pct": 30,
+      "andre_handteringer_pct": 10
+    },
+    {
+      "aar": 2024,
+      "ikt_utstyr": "Bærbar datamaskin eller nettbrett",
+      "oppbevart_i_husholdningen_pct": 54,
+      "solgt_eller_gitt_bort_pct": 9,
+      "levert_til_gjenvinning_pct": 16,
+      "kastet_uten_gjenvinning_pct": 1,
+      "har_ikke_eller_fortsatt_i_bruk_pct": 10,
+      "andre_handteringer_pct": 8
+    },
+    {
+      "aar": 2024,
+      "ikt_utstyr": "Mobil eller smarttelefon",
+      "oppbevart_i_husholdningen_pct": 58,
+      "solgt_eller_gitt_bort_pct": 14,
+      "levert_til_gjenvinning_pct": 14,
+      "kastet_uten_gjenvinning_pct": 1,
+      "har_ikke_eller_fortsatt_i_bruk_pct": 5,
+      "andre_handteringer_pct": 7
+    },
+    {
+      "aar": 2024,
+      "ikt_utstyr": "Stasjonær datamaskin",
+      "oppbevart_i_husholdningen_pct": 20,
+      "solgt_eller_gitt_bort_pct": 7,
+      "levert_til_gjenvinning_pct": 22,
+      "kastet_uten_gjenvinning_pct": 1,
+      "har_ikke_eller_fortsatt_i_bruk_pct": 37,
+      "andre_handteringer_pct": 10
+    },
+    {
+      "aar": 2026,
+      "ikt_utstyr": "Bærbar datamaskin eller nettbrett",
+      "oppbevart_i_husholdningen_pct": 58,
+      "solgt_eller_gitt_bort_pct": 8,
+      "levert_til_gjenvinning_pct": 16,
+      "kastet_uten_gjenvinning_pct": 1,
+      "har_ikke_eller_fortsatt_i_bruk_pct": 9,
+      "andre_handteringer_pct": 7
+    },
+    {
+      "aar": 2026,
+      "ikt_utstyr": "Mobil eller smarttelefon",
+      "oppbevart_i_husholdningen_pct": 64,
+      "solgt_eller_gitt_bort_pct": 13,
+      "levert_til_gjenvinning_pct": 13,
+      "kastet_uten_gjenvinning_pct": 1,
+      "har_ikke_eller_fortsatt_i_bruk_pct": 3,
+      "andre_handteringer_pct": 6
+    },
+    {
+      "aar": 2026,
+      "ikt_utstyr": "Stasjonær datamaskin",
+      "oppbevart_i_husholdningen_pct": 24,
+      "solgt_eller_gitt_bort_pct": 7,
+      "levert_til_gjenvinning_pct": 20,
+      "kastet_uten_gjenvinning_pct": 2,
+      "har_ikke_eller_fortsatt_i_bruk_pct": 35,
+      "andre_handteringer_pct": 11
+    }
+  ],
+  "meta": {
+    "title": "Hva nordmenn gjør med gammelt IKT-utstyr (2022–2026) - Free Download",
+    "description": "Andel personer 16–79 år som har oppbevart, solgt/gitt bort, levert til gjenvinning eller kastet mobiltelefon, bærbar PC/nettbrett eller stasjonær PC de ikke lenger bruker (siste 3 måneder). Kilde: SSB (tabell 13742). Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hva nordmenn gjør med gammelt IKT-utstyr (2022–2026) | ListBase",
+    "seo_description": "Download Hva nordmenn gjør med gammelt IKT-utstyr (2022–2026) — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/13742"
+    ]
+  }
+}

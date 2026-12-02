@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-02T02:28:03.186Z",
-  "total_datasets": 538,
-  "total_records": 1211117,
+  "generated": "2026-12-02T02:28:12.246Z",
+  "total_datasets": 539,
+  "total_records": 1211126,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "time",
@@ -13890,6 +13890,35 @@
         "xlsx": {
           "name": "no-frekvenser-telekommunikasjon_NO.xlsx",
           "size": 7584
+        }
+      }
+    },
+    {
+      "id": "no-handtering-av-gammelt-ikt-utstyr",
+      "name": "Hva nordmenn gjør med gammelt IKT-utstyr (2022–2026)",
+      "category": "tech",
+      "record_count": 9,
+      "columns": [
+        "aar",
+        "ikt_utstyr",
+        "oppbevart_i_husholdningen_pct",
+        "solgt_eller_gitt_bort_pct",
+        "levert_til_gjenvinning_pct",
+        "kastet_uten_gjenvinning_pct",
+        "har_ikke_eller_fortsatt_i_bruk_pct",
+        "andre_handteringer_pct"
+      ],
+      "source": "https://www.ssb.no/statbank/table/13742",
+      "updated": "2026-12",
+      "size": 5346,
+      "files": {
+        "csv": {
+          "name": "no-handtering-av-gammelt-ikt-utstyr_NO.csv",
+          "size": 774
+        },
+        "xlsx": {
+          "name": "no-handtering-av-gammelt-ikt-utstyr_NO.xlsx",
+          "size": 7246
         }
       }
     },
