@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-02T02:28:12.246Z",
-  "total_datasets": 539,
-  "total_records": 1211126,
+  "generated": "2026-12-02T02:28:20.870Z",
+  "total_datasets": 540,
+  "total_records": 1211189,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -14226,6 +14226,34 @@
         "xlsx": {
           "name": "no-primstav-merkedager_NO.xlsx",
           "size": 10982
+        }
+      }
+    },
+    {
+      "id": "no-sommertid-datoer",
+      "name": "Sommertid i Norge – datoer for omstilling av klokka (1916–2030)",
+      "category": "time",
+      "record_count": 63,
+      "columns": [
+        "aar",
+        "sommertid_starter",
+        "ukedag_start",
+        "klokka_stilles_fram",
+        "sommertid_slutter",
+        "klokka_stilles_tilbake",
+        "dager_med_sommertid"
+      ],
+      "source": "https://github.com/eggert/tz/blob/main/europe",
+      "updated": "2026-12",
+      "size": 20073,
+      "files": {
+        "csv": {
+          "name": "no-sommertid-datoer_NO.csv",
+          "size": 5483
+        },
+        "xlsx": {
+          "name": "no-sommertid-datoer_NO.xlsx",
+          "size": 9359
         }
       }
     },

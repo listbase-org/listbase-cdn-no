@@ -1,0 +1,628 @@
+{
+  "id": "no-sommertid-datoer",
+  "name": "Sommertid i Norge – datoer for omstilling av klokka (1916–2030)",
+  "title": "Sommertid i Norge – datoer for omstilling av klokka (1916–2030)",
+  "description": "Datoer og klokkeslett for overgang til sommertid (UTC+2) og tilbake til normaltid (UTC+1) i Norge for alle år med sommertid, fra 1916 og krigsårene (sammenhengende sommertid august 1940–november 1942) til dagens EU-regler (fremskrevet til 2030), med ukedag og antall dager med sommertid. Kilde: IANA tz-databasen (sone Europe/Oslo).",
+  "category": "time",
+  "source": "https://github.com/eggert/tz/blob/main/europe",
+  "source_url": "https://github.com/eggert/tz/blob/main/europe",
+  "updated": "2026-12",
+  "record_count": 63,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "sommertid_starter",
+      "label": "Sommertid Starter",
+      "type": "date"
+    },
+    {
+      "key": "ukedag_start",
+      "label": "Ukedag Start",
+      "type": "string"
+    },
+    {
+      "key": "klokka_stilles_fram",
+      "label": "Klokka Stilles Fram",
+      "type": "string"
+    },
+    {
+      "key": "sommertid_slutter",
+      "label": "Sommertid Slutter",
+      "type": "date"
+    },
+    {
+      "key": "klokka_stilles_tilbake",
+      "label": "Klokka Stilles Tilbake",
+      "type": "string"
+    },
+    {
+      "key": "dager_med_sommertid",
+      "label": "Dager Med Sommertid",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 1916,
+      "sommertid_starter": "1916-05-22",
+      "ukedag_start": "mandag",
+      "klokka_stilles_fram": "01:00 → 02:00",
+      "sommertid_slutter": "1916-09-30",
+      "klokka_stilles_tilbake": "00:00 → 23:00",
+      "dager_med_sommertid": 131
+    },
+    {
+      "aar": 1940,
+      "sommertid_starter": "1940-08-10",
+      "ukedag_start": "lørdag",
+      "klokka_stilles_fram": "23:00 → 00:00",
+      "sommertid_slutter": "1942-11-02",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 814
+    },
+    {
+      "aar": 1943,
+      "sommertid_starter": "1943-03-29",
+      "ukedag_start": "mandag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1943-10-04",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 189
+    },
+    {
+      "aar": 1944,
+      "sommertid_starter": "1944-04-03",
+      "ukedag_start": "mandag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1944-10-02",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1945,
+      "sommertid_starter": "1945-04-02",
+      "ukedag_start": "mandag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1945-10-01",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1959,
+      "sommertid_starter": "1959-03-15",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1959-09-20",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 189
+    },
+    {
+      "aar": 1960,
+      "sommertid_starter": "1960-03-20",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1960-09-18",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1961,
+      "sommertid_starter": "1961-03-19",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1961-09-17",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1962,
+      "sommertid_starter": "1962-03-18",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1962-09-16",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1963,
+      "sommertid_starter": "1963-03-17",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1963-09-15",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1964,
+      "sommertid_starter": "1964-03-15",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1964-09-20",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 189
+    },
+    {
+      "aar": 1965,
+      "sommertid_starter": "1965-04-25",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1965-09-19",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 147
+    },
+    {
+      "aar": 1980,
+      "sommertid_starter": "1980-04-06",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1980-09-28",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 175
+    },
+    {
+      "aar": 1981,
+      "sommertid_starter": "1981-03-29",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1981-09-27",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1982,
+      "sommertid_starter": "1982-03-28",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1982-09-26",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1983,
+      "sommertid_starter": "1983-03-27",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1983-09-25",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1984,
+      "sommertid_starter": "1984-03-25",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1984-09-30",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 189
+    },
+    {
+      "aar": 1985,
+      "sommertid_starter": "1985-03-31",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1985-09-29",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1986,
+      "sommertid_starter": "1986-03-30",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1986-09-28",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1987,
+      "sommertid_starter": "1987-03-29",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1987-09-27",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1988,
+      "sommertid_starter": "1988-03-27",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1988-09-25",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1989,
+      "sommertid_starter": "1989-03-26",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1989-09-24",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1990,
+      "sommertid_starter": "1990-03-25",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1990-09-30",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 189
+    },
+    {
+      "aar": 1991,
+      "sommertid_starter": "1991-03-31",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1991-09-29",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1992,
+      "sommertid_starter": "1992-03-29",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1992-09-27",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1993,
+      "sommertid_starter": "1993-03-28",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1993-09-26",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1994,
+      "sommertid_starter": "1994-03-27",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1994-09-25",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1995,
+      "sommertid_starter": "1995-03-26",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1995-09-24",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 182
+    },
+    {
+      "aar": 1996,
+      "sommertid_starter": "1996-03-31",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1996-10-27",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 1997,
+      "sommertid_starter": "1997-03-30",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1997-10-26",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 1998,
+      "sommertid_starter": "1998-03-29",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1998-10-25",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 1999,
+      "sommertid_starter": "1999-03-28",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "1999-10-31",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2000,
+      "sommertid_starter": "2000-03-26",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2000-10-29",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2001,
+      "sommertid_starter": "2001-03-25",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2001-10-28",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2002,
+      "sommertid_starter": "2002-03-31",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2002-10-27",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 2003,
+      "sommertid_starter": "2003-03-30",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2003-10-26",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 2004,
+      "sommertid_starter": "2004-03-28",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2004-10-31",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2005,
+      "sommertid_starter": "2005-03-27",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2005-10-30",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2006,
+      "sommertid_starter": "2006-03-26",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2006-10-29",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2007,
+      "sommertid_starter": "2007-03-25",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2007-10-28",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2008,
+      "sommertid_starter": "2008-03-30",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2008-10-26",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 2009,
+      "sommertid_starter": "2009-03-29",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2009-10-25",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 2010,
+      "sommertid_starter": "2010-03-28",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2010-10-31",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2011,
+      "sommertid_starter": "2011-03-27",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2011-10-30",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2012,
+      "sommertid_starter": "2012-03-25",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2012-10-28",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2013,
+      "sommertid_starter": "2013-03-31",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2013-10-27",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 2014,
+      "sommertid_starter": "2014-03-30",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2014-10-26",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 2015,
+      "sommertid_starter": "2015-03-29",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2015-10-25",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 2016,
+      "sommertid_starter": "2016-03-27",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2016-10-30",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2017,
+      "sommertid_starter": "2017-03-26",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2017-10-29",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2018,
+      "sommertid_starter": "2018-03-25",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2018-10-28",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2019,
+      "sommertid_starter": "2019-03-31",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2019-10-27",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 2020,
+      "sommertid_starter": "2020-03-29",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2020-10-25",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 2021,
+      "sommertid_starter": "2021-03-28",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2021-10-31",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2022,
+      "sommertid_starter": "2022-03-27",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2022-10-30",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2023,
+      "sommertid_starter": "2023-03-26",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2023-10-29",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2024,
+      "sommertid_starter": "2024-03-31",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2024-10-27",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 2025,
+      "sommertid_starter": "2025-03-30",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2025-10-26",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 2026,
+      "sommertid_starter": "2026-03-29",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2026-10-25",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    },
+    {
+      "aar": 2027,
+      "sommertid_starter": "2027-03-28",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2027-10-31",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2028,
+      "sommertid_starter": "2028-03-26",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2028-10-29",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2029,
+      "sommertid_starter": "2029-03-25",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2029-10-28",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 217
+    },
+    {
+      "aar": 2030,
+      "sommertid_starter": "2030-03-31",
+      "ukedag_start": "søndag",
+      "klokka_stilles_fram": "02:00 → 03:00",
+      "sommertid_slutter": "2030-10-27",
+      "klokka_stilles_tilbake": "03:00 → 02:00",
+      "dager_med_sommertid": 210
+    }
+  ],
+  "meta": {
+    "title": "Sommertid i Norge – datoer for omstilling av klokka (1916–2030) - Free Download",
+    "description": "Datoer og klokkeslett for overgang til sommertid (UTC+2) og tilbake til normaltid (UTC+1) i Norge for alle år med sommertid, fra 1916 og krigsårene (sammenhengende sommertid august 1940–november 1942) til dagens EU-regler (fremskrevet til 2030), med ukedag og antall dager med sommertid. Kilde: IANA tz-databasen (sone Europe/Oslo). Contains 63 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sommertid i Norge – datoer for omstilling av klokka (1916–2030) | ListBase",
+    "seo_description": "Download Sommertid i Norge – datoer for omstilling av klokka (1916–2030) — 63 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 63 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://github.com/eggert/tz/blob/main/europe"
+    ]
+  }
+}
