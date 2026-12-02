@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-01T02:23:54.557Z",
-  "total_datasets": 537,
-  "total_records": 1211106,
+  "generated": "2026-12-02T02:28:03.186Z",
+  "total_datasets": 538,
+  "total_records": 1211117,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "time",
@@ -13806,6 +13806,37 @@
         "xlsx": {
           "name": "no-bruk-av-kunstig-intelligens-foretak-2026_NO.xlsx",
           "size": 8974
+        }
+      }
+    },
+    {
+      "id": "no-bruk-av-mobil-og-elektroniske-tilbud-per-dag",
+      "name": "Bruk av mobiltelefon og elektroniske tilbud en gjennomsnittsdag (2011–2021)",
+      "category": "tech",
+      "record_count": 11,
+      "columns": [
+        "aar",
+        "privat_mobilsamtale_pct",
+        "sendt_privat_sms_pct",
+        "internett_paa_mobil_pct",
+        "e_post_paa_mobil_pct",
+        "musikk_paa_mobil_pct",
+        "radio_paa_mobil_pct",
+        "tv_paa_mobil_pct",
+        "elektronisk_bok_pct",
+        "tekst_tv_pct"
+      ],
+      "source": "https://www.ssb.no/statbank/table/05242",
+      "updated": "2026-12",
+      "size": 6285,
+      "files": {
+        "csv": {
+          "name": "no-bruk-av-mobil-og-elektroniske-tilbud-per-dag_NO.csv",
+          "size": 744
+        },
+        "xlsx": {
+          "name": "no-bruk-av-mobil-og-elektroniske-tilbud-per-dag_NO.xlsx",
+          "size": 7357
         }
       }
     },

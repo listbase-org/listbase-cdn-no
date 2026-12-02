@@ -1,0 +1,208 @@
+{
+  "id": "no-bruk-av-mobil-og-elektroniske-tilbud-per-dag",
+  "name": "Bruk av mobiltelefon og elektroniske tilbud en gjennomsnittsdag (2011–2021)",
+  "title": "Bruk av mobiltelefon og elektroniske tilbud en gjennomsnittsdag (2011–2021)",
+  "description": "Andel av befolkningen (9–79 år) som en gjennomsnittsdag har ringt eller sendt sms privat, brukt internett, e-post, musikk, radio og TV på mobil, lest e-bok eller brukt tekst-TV. Kilde: SSB, Norsk mediebarometer (tabell 05242).",
+  "category": "tech",
+  "source": "https://www.ssb.no/statbank/table/05242",
+  "source_url": "https://www.ssb.no/statbank/table/05242",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "privat_mobilsamtale_pct",
+      "label": "Privat Mobilsamtale Pct",
+      "type": "number"
+    },
+    {
+      "key": "sendt_privat_sms_pct",
+      "label": "Sendt Privat Sms Pct",
+      "type": "number"
+    },
+    {
+      "key": "internett_paa_mobil_pct",
+      "label": "Internett Paa Mobil Pct",
+      "type": "number"
+    },
+    {
+      "key": "e_post_paa_mobil_pct",
+      "label": "E Post Paa Mobil Pct",
+      "type": "number"
+    },
+    {
+      "key": "musikk_paa_mobil_pct",
+      "label": "Musikk Paa Mobil Pct",
+      "type": "number"
+    },
+    {
+      "key": "radio_paa_mobil_pct",
+      "label": "Radio Paa Mobil Pct",
+      "type": "number"
+    },
+    {
+      "key": "tv_paa_mobil_pct",
+      "label": "Tv Paa Mobil Pct",
+      "type": "number"
+    },
+    {
+      "key": "elektronisk_bok_pct",
+      "label": "Elektronisk Bok Pct",
+      "type": "number"
+    },
+    {
+      "key": "tekst_tv_pct",
+      "label": "Tekst Tv Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 2011,
+      "privat_mobilsamtale_pct": 78,
+      "sendt_privat_sms_pct": 67,
+      "internett_paa_mobil_pct": 25,
+      "e_post_paa_mobil_pct": 15,
+      "musikk_paa_mobil_pct": 15,
+      "radio_paa_mobil_pct": 4,
+      "tv_paa_mobil_pct": 2,
+      "elektronisk_bok_pct": 2,
+      "tekst_tv_pct": 18
+    },
+    {
+      "aar": 2012,
+      "privat_mobilsamtale_pct": 80,
+      "sendt_privat_sms_pct": 71,
+      "internett_paa_mobil_pct": 35,
+      "e_post_paa_mobil_pct": 22,
+      "musikk_paa_mobil_pct": 23,
+      "radio_paa_mobil_pct": 5,
+      "tv_paa_mobil_pct": 2,
+      "elektronisk_bok_pct": 1,
+      "tekst_tv_pct": 17
+    },
+    {
+      "aar": 2013,
+      "privat_mobilsamtale_pct": 82,
+      "sendt_privat_sms_pct": 73,
+      "internett_paa_mobil_pct": 54,
+      "e_post_paa_mobil_pct": 36,
+      "musikk_paa_mobil_pct": 27,
+      "radio_paa_mobil_pct": 5,
+      "tv_paa_mobil_pct": 3,
+      "elektronisk_bok_pct": 2,
+      "tekst_tv_pct": 12
+    },
+    {
+      "aar": 2014,
+      "privat_mobilsamtale_pct": 81,
+      "sendt_privat_sms_pct": 75,
+      "internett_paa_mobil_pct": 62,
+      "e_post_paa_mobil_pct": 39,
+      "musikk_paa_mobil_pct": 31,
+      "radio_paa_mobil_pct": 6,
+      "tv_paa_mobil_pct": 5,
+      "elektronisk_bok_pct": 2,
+      "tekst_tv_pct": 12
+    },
+    {
+      "aar": 2015,
+      "privat_mobilsamtale_pct": 82,
+      "sendt_privat_sms_pct": 74,
+      "internett_paa_mobil_pct": 68,
+      "e_post_paa_mobil_pct": 46,
+      "musikk_paa_mobil_pct": 36,
+      "radio_paa_mobil_pct": 6,
+      "tv_paa_mobil_pct": 6,
+      "elektronisk_bok_pct": 2,
+      "tekst_tv_pct": 5
+    },
+    {
+      "aar": 2016,
+      "privat_mobilsamtale_pct": 82,
+      "sendt_privat_sms_pct": 78,
+      "internett_paa_mobil_pct": 74,
+      "e_post_paa_mobil_pct": 49,
+      "musikk_paa_mobil_pct": 36,
+      "radio_paa_mobil_pct": 7,
+      "tv_paa_mobil_pct": 7,
+      "elektronisk_bok_pct": 2,
+      "tekst_tv_pct": 4
+    },
+    {
+      "aar": 2017,
+      "privat_mobilsamtale_pct": 82,
+      "sendt_privat_sms_pct": 74,
+      "internett_paa_mobil_pct": 77,
+      "e_post_paa_mobil_pct": 53,
+      "musikk_paa_mobil_pct": 42,
+      "radio_paa_mobil_pct": 7,
+      "tv_paa_mobil_pct": 7,
+      "elektronisk_bok_pct": 2,
+      "tekst_tv_pct": 5
+    },
+    {
+      "aar": 2018,
+      "privat_mobilsamtale_pct": 82,
+      "sendt_privat_sms_pct": 82,
+      "internett_paa_mobil_pct": 87,
+      "e_post_paa_mobil_pct": 56,
+      "musikk_paa_mobil_pct": 44,
+      "radio_paa_mobil_pct": 10,
+      "tv_paa_mobil_pct": 8,
+      "elektronisk_bok_pct": 2,
+      "tekst_tv_pct": 3
+    },
+    {
+      "aar": 2019,
+      "privat_mobilsamtale_pct": 81,
+      "sendt_privat_sms_pct": 83,
+      "internett_paa_mobil_pct": 85,
+      "e_post_paa_mobil_pct": 58,
+      "musikk_paa_mobil_pct": 49,
+      "radio_paa_mobil_pct": 10,
+      "tv_paa_mobil_pct": 9,
+      "elektronisk_bok_pct": 3,
+      "tekst_tv_pct": 2
+    },
+    {
+      "aar": 2020,
+      "privat_mobilsamtale_pct": 81,
+      "sendt_privat_sms_pct": 83,
+      "internett_paa_mobil_pct": 85,
+      "e_post_paa_mobil_pct": 60,
+      "musikk_paa_mobil_pct": 50,
+      "radio_paa_mobil_pct": 10,
+      "tv_paa_mobil_pct": 12,
+      "elektronisk_bok_pct": 3,
+      "tekst_tv_pct": 2
+    },
+    {
+      "aar": 2021,
+      "privat_mobilsamtale_pct": 81,
+      "sendt_privat_sms_pct": 82,
+      "internett_paa_mobil_pct": 86,
+      "e_post_paa_mobil_pct": 61,
+      "musikk_paa_mobil_pct": 50,
+      "radio_paa_mobil_pct": 9,
+      "tv_paa_mobil_pct": 12,
+      "elektronisk_bok_pct": 3,
+      "tekst_tv_pct": 2
+    }
+  ],
+  "meta": {
+    "title": "Bruk av mobiltelefon og elektroniske tilbud en gjennomsnittsdag (2011–2021) - Free Download",
+    "description": "Andel av befolkningen (9–79 år) som en gjennomsnittsdag har ringt eller sendt sms privat, brukt internett, e-post, musikk, radio og TV på mobil, lest e-bok eller brukt tekst-TV. Kilde: SSB, Norsk mediebarometer (tabell 05242). Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bruk av mobiltelefon og elektroniske tilbud en gjennomsnittsdag (2011–2021) | ListBase",
+    "seo_description": "Download Bruk av mobiltelefon og elektroniske tilbud en gjennomsnittsdag (2011–2021) — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/05242"
+    ]
+  }
+}
