@@ -1,0 +1,196 @@
+{
+  "id": "no-utdanningsniva-per-fylke-2025",
+  "name": "Befolkningens utdanningsnivå per fylke (2025)",
+  "title": "Befolkningens utdanningsnivå per fylke (2025)",
+  "description": "Andel av befolkningen 16 år og over etter høyeste fullførte utdanningsnivå (grunnskole, videregående, fagskole, kort og lang universitets- og høgskoleutdanning) i hvert fylke i 2025, i prosent. Kilde: Statistisk sentralbyrå (SSB), tabell 09429.",
+  "category": "education",
+  "source": "https://www.ssb.no/statbank/table/09429",
+  "source_url": "https://www.ssb.no/statbank/table/09429",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "fylke",
+      "label": "Fylke",
+      "type": "string"
+    },
+    {
+      "key": "grunnskole_pct",
+      "label": "Grunnskole Pct",
+      "type": "number"
+    },
+    {
+      "key": "videregaende_pct",
+      "label": "Videregaende Pct",
+      "type": "number"
+    },
+    {
+      "key": "fagskole_pct",
+      "label": "Fagskole Pct",
+      "type": "number"
+    },
+    {
+      "key": "universitet_hogskole_kort_pct",
+      "label": "Universitet Hogskole Kort Pct",
+      "type": "number"
+    },
+    {
+      "key": "universitet_hogskole_lang_pct",
+      "label": "Universitet Hogskole Lang Pct",
+      "type": "number"
+    },
+    {
+      "key": "uoppgitt_pct",
+      "label": "Uoppgitt Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "fylke": "Oslo - Oslove",
+      "grunnskole_pct": 17.7,
+      "videregaende_pct": 22.7,
+      "fagskole_pct": 2.3,
+      "universitet_hogskole_kort_pct": 30.6,
+      "universitet_hogskole_lang_pct": 25.8,
+      "uoppgitt_pct": 0.9
+    },
+    {
+      "fylke": "Akershus",
+      "grunnskole_pct": 22,
+      "videregaende_pct": 32.7,
+      "fagskole_pct": 3,
+      "universitet_hogskole_kort_pct": 26.7,
+      "universitet_hogskole_lang_pct": 15,
+      "uoppgitt_pct": 0.5
+    },
+    {
+      "fylke": "Vestland",
+      "grunnskole_pct": 21.1,
+      "videregaende_pct": 36.7,
+      "fagskole_pct": 3.9,
+      "universitet_hogskole_kort_pct": 25.5,
+      "universitet_hogskole_lang_pct": 12.3,
+      "uoppgitt_pct": 0.4
+    },
+    {
+      "fylke": "Trøndelag - Trööndelage",
+      "grunnskole_pct": 21.5,
+      "videregaende_pct": 37.5,
+      "fagskole_pct": 3.2,
+      "universitet_hogskole_kort_pct": 24.8,
+      "universitet_hogskole_lang_pct": 12.7,
+      "uoppgitt_pct": 0.3
+    },
+    {
+      "fylke": "Troms - Romsa - Tromssa",
+      "grunnskole_pct": 24,
+      "videregaende_pct": 34.9,
+      "fagskole_pct": 3.6,
+      "universitet_hogskole_kort_pct": 24.1,
+      "universitet_hogskole_lang_pct": 13.1,
+      "uoppgitt_pct": 0.3
+    },
+    {
+      "fylke": "Rogaland",
+      "grunnskole_pct": 22,
+      "videregaende_pct": 36.8,
+      "fagskole_pct": 3.9,
+      "universitet_hogskole_kort_pct": 24,
+      "universitet_hogskole_lang_pct": 12.8,
+      "uoppgitt_pct": 0.4
+    },
+    {
+      "fylke": "Vestfold",
+      "grunnskole_pct": 23.4,
+      "videregaende_pct": 37.5,
+      "fagskole_pct": 3.8,
+      "universitet_hogskole_kort_pct": 25.4,
+      "universitet_hogskole_lang_pct": 9.5,
+      "uoppgitt_pct": 0.5
+    },
+    {
+      "fylke": "Agder",
+      "grunnskole_pct": 22.8,
+      "videregaende_pct": 38.9,
+      "fagskole_pct": 3.9,
+      "universitet_hogskole_kort_pct": 24.3,
+      "universitet_hogskole_lang_pct": 9.7,
+      "uoppgitt_pct": 0.4
+    },
+    {
+      "fylke": "Buskerud",
+      "grunnskole_pct": 25.3,
+      "videregaende_pct": 36.9,
+      "fagskole_pct": 3.6,
+      "universitet_hogskole_kort_pct": 23.8,
+      "universitet_hogskole_lang_pct": 9.8,
+      "uoppgitt_pct": 0.6
+    },
+    {
+      "fylke": "Møre og Romsdal",
+      "grunnskole_pct": 23.5,
+      "videregaende_pct": 39.3,
+      "fagskole_pct": 4.4,
+      "universitet_hogskole_kort_pct": 24.3,
+      "universitet_hogskole_lang_pct": 8.2,
+      "uoppgitt_pct": 0.4
+    },
+    {
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "grunnskole_pct": 28.4,
+      "videregaende_pct": 35.7,
+      "fagskole_pct": 3.9,
+      "universitet_hogskole_kort_pct": 23.2,
+      "universitet_hogskole_lang_pct": 8.4,
+      "uoppgitt_pct": 0.5
+    },
+    {
+      "fylke": "Telemark",
+      "grunnskole_pct": 25.2,
+      "videregaende_pct": 39.6,
+      "fagskole_pct": 3.7,
+      "universitet_hogskole_kort_pct": 23.1,
+      "universitet_hogskole_lang_pct": 7.9,
+      "uoppgitt_pct": 0.5
+    },
+    {
+      "fylke": "Nordland - Nordlánnda",
+      "grunnskole_pct": 26.2,
+      "videregaende_pct": 38.8,
+      "fagskole_pct": 3.7,
+      "universitet_hogskole_kort_pct": 22.6,
+      "universitet_hogskole_lang_pct": 8.3,
+      "uoppgitt_pct": 0.4
+    },
+    {
+      "fylke": "Østfold",
+      "grunnskole_pct": 27.7,
+      "videregaende_pct": 38,
+      "fagskole_pct": 3.3,
+      "universitet_hogskole_kort_pct": 22.8,
+      "universitet_hogskole_lang_pct": 7.7,
+      "uoppgitt_pct": 0.6
+    },
+    {
+      "fylke": "Innlandet",
+      "grunnskole_pct": 26,
+      "videregaende_pct": 39.8,
+      "fagskole_pct": 3.5,
+      "universitet_hogskole_kort_pct": 22.6,
+      "universitet_hogskole_lang_pct": 7.6,
+      "uoppgitt_pct": 0.5
+    }
+  ],
+  "meta": {
+    "title": "Befolkningens utdanningsnivå per fylke (2025) - Free Download",
+    "description": "Andel av befolkningen 16 år og over etter høyeste fullførte utdanningsnivå (grunnskole, videregående, fagskole, kort og lang universitets- og høgskoleutdanning) i hvert fylke i 2025, i prosent. Kilde: Statistisk sentralbyrå (SSB), tabell 09429. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Befolkningens utdanningsnivå per fylke (2025) | ListBase",
+    "seo_description": "Download Befolkningens utdanningsnivå per fylke (2025) — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/09429"
+    ]
+  }
+}

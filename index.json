@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-03T02:25:46.266Z",
-  "total_datasets": 542,
-  "total_records": 1212197,
+  "generated": "2026-12-03T02:25:54.850Z",
+  "total_datasets": 543,
+  "total_records": 1212212,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -2229,6 +2229,34 @@
         "xlsx": {
           "name": "no-universiteter_NO.xlsx",
           "size": 8177
+        }
+      }
+    },
+    {
+      "id": "no-utdanningsniva-per-fylke-2025",
+      "name": "Befolkningens utdanningsnivå per fylke (2025)",
+      "category": "education",
+      "record_count": 15,
+      "columns": [
+        "fylke",
+        "grunnskole_pct",
+        "videregaende_pct",
+        "fagskole_pct",
+        "universitet_hogskole_kort_pct",
+        "universitet_hogskole_lang_pct",
+        "uoppgitt_pct"
+      ],
+      "source": "https://www.ssb.no/statbank/table/09429",
+      "updated": "2026-12",
+      "size": 5978,
+      "files": {
+        "csv": {
+          "name": "no-utdanningsniva-per-fylke-2025_NO.csv",
+          "size": 963
+        },
+        "xlsx": {
+          "name": "no-utdanningsniva-per-fylke-2025_NO.xlsx",
+          "size": 7520
         }
       }
     },
