@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-03T02:25:37.471Z",
-  "total_datasets": 541,
-  "total_records": 1211840,
+  "generated": "2026-12-03T02:25:46.266Z",
+  "total_datasets": 542,
+  "total_records": 1212197,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -1784,6 +1784,33 @@
         "xlsx": {
           "name": "no-finansministre_NO.xlsx",
           "size": 13785
+        }
+      }
+    },
+    {
+      "id": "no-inntekt-etter-skatt-per-kommune-2024",
+      "name": "Medianinntekt etter skatt for husholdninger per kommune (2024)",
+      "category": "economy",
+      "record_count": 357,
+      "columns": [
+        "kommunenummer",
+        "kommune",
+        "fylke",
+        "inntekt_etter_skatt_median_kr",
+        "samlet_inntekt_median_kr",
+        "antall_husholdninger"
+      ],
+      "source": "https://www.ssb.no/statbank/table/06944",
+      "updated": "2026-12",
+      "size": 84454,
+      "files": {
+        "csv": {
+          "name": "no-inntekt-etter-skatt-per-kommune-2024_NO.csv",
+          "size": 21770
+        },
+        "xlsx": {
+          "name": "no-inntekt-etter-skatt-per-kommune-2024_NO.xlsx",
+          "size": 22269
         }
       }
     },

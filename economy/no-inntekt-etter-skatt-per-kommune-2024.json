@@ -1,0 +1,2912 @@
+{
+  "id": "no-inntekt-etter-skatt-per-kommune-2024",
+  "name": "Medianinntekt etter skatt for husholdninger per kommune (2024)",
+  "title": "Medianinntekt etter skatt for husholdninger per kommune (2024)",
+  "description": "Median samlet inntekt og median inntekt etter skatt (kr) for alle husholdninger i hver norsk kommune i 2024, med antall husholdninger og fylke. Kilde: Statistisk sentralbyrå (SSB), tabell 06944.",
+  "category": "economy",
+  "source": "https://www.ssb.no/statbank/table/06944",
+  "source_url": "https://www.ssb.no/statbank/table/06944",
+  "updated": "2026-12",
+  "record_count": 357,
+  "columns": [
+    {
+      "key": "kommunenummer",
+      "label": "Kommunenummer",
+      "type": "number"
+    },
+    {
+      "key": "kommune",
+      "label": "Kommune",
+      "type": "string"
+    },
+    {
+      "key": "fylke",
+      "label": "Fylke",
+      "type": "string"
+    },
+    {
+      "key": "inntekt_etter_skatt_median_kr",
+      "label": "Inntekt Etter Skatt Median Kr",
+      "type": "number"
+    },
+    {
+      "key": "samlet_inntekt_median_kr",
+      "label": "Samlet Inntekt Median Kr",
+      "type": "number"
+    },
+    {
+      "key": "antall_husholdninger",
+      "label": "Antall Husholdninger",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kommunenummer": "1114",
+      "kommune": "Bjerkreim",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 842900,
+      "samlet_inntekt_median_kr": 1055500,
+      "antall_husholdninger": 1177
+    },
+    {
+      "kommunenummer": "1124",
+      "kommune": "Sola",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 838300,
+      "samlet_inntekt_median_kr": 1102400,
+      "antall_husholdninger": 12385
+    },
+    {
+      "kommunenummer": "3201",
+      "kommune": "Bærum",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 837100,
+      "samlet_inntekt_median_kr": 1111400,
+      "antall_husholdninger": 57675
+    },
+    {
+      "kommunenummer": "4627",
+      "kommune": "Askøy",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 826600,
+      "samlet_inntekt_median_kr": 1054800,
+      "antall_husholdninger": 12279
+    },
+    {
+      "kommunenummer": "3232",
+      "kommune": "Nittedal",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 825200,
+      "samlet_inntekt_median_kr": 1067600,
+      "antall_husholdninger": 10956
+    },
+    {
+      "kommunenummer": "4625",
+      "kommune": "Austevoll",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 822100,
+      "samlet_inntekt_median_kr": 1051400,
+      "antall_husholdninger": 2282
+    },
+    {
+      "kommunenummer": "3203",
+      "kommune": "Asker",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 821700,
+      "samlet_inntekt_median_kr": 1071600,
+      "antall_husholdninger": 43322
+    },
+    {
+      "kommunenummer": "1127",
+      "kommune": "Randaberg",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 811500,
+      "samlet_inntekt_median_kr": 1049700,
+      "antall_husholdninger": 4909
+    },
+    {
+      "kommunenummer": "1532",
+      "kommune": "Giske",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 810000,
+      "samlet_inntekt_median_kr": 1034100,
+      "antall_husholdninger": 3604
+    },
+    {
+      "kommunenummer": "5029",
+      "kommune": "Skaun",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 807200,
+      "samlet_inntekt_median_kr": 1030700,
+      "antall_husholdninger": 3517
+    },
+    {
+      "kommunenummer": "1122",
+      "kommune": "Gjesdal",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 806800,
+      "samlet_inntekt_median_kr": 1026900,
+      "antall_husholdninger": 5069
+    },
+    {
+      "kommunenummer": "3207",
+      "kommune": "Nordre Follo",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 806400,
+      "samlet_inntekt_median_kr": 1042700,
+      "antall_husholdninger": 27711
+    },
+    {
+      "kommunenummer": "5031",
+      "kommune": "Malvik",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 795000,
+      "samlet_inntekt_median_kr": 1017100,
+      "antall_husholdninger": 6309
+    },
+    {
+      "kommunenummer": "1144",
+      "kommune": "Kvitsøy",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 793300,
+      "samlet_inntekt_median_kr": 996900,
+      "antall_husholdninger": 250
+    },
+    {
+      "kommunenummer": "3212",
+      "kommune": "Nesodden",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 792400,
+      "samlet_inntekt_median_kr": 1017100,
+      "antall_husholdninger": 8925
+    },
+    {
+      "kommunenummer": "1120",
+      "kommune": "Klepp",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 790400,
+      "samlet_inntekt_median_kr": 1020600,
+      "antall_husholdninger": 8868
+    },
+    {
+      "kommunenummer": "3230",
+      "kommune": "Gjerdrum",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 789900,
+      "samlet_inntekt_median_kr": 1014400,
+      "antall_husholdninger": 3277
+    },
+    {
+      "kommunenummer": "1146",
+      "kommune": "Tysvær",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 781700,
+      "samlet_inntekt_median_kr": 990700,
+      "antall_husholdninger": 4835
+    },
+    {
+      "kommunenummer": "4626",
+      "kommune": "Øygarden",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 778200,
+      "samlet_inntekt_median_kr": 991000,
+      "antall_husholdninger": 17005
+    },
+    {
+      "kommunenummer": "4615",
+      "kommune": "Fitjar",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 774700,
+      "samlet_inntekt_median_kr": 983700,
+      "antall_husholdninger": 1372
+    },
+    {
+      "kommunenummer": "1121",
+      "kommune": "Time",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 772500,
+      "samlet_inntekt_median_kr": 995700,
+      "antall_husholdninger": 8664
+    },
+    {
+      "kommunenummer": "4624",
+      "kommune": "Bjørnafjorden",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 771700,
+      "samlet_inntekt_median_kr": 981100,
+      "antall_husholdninger": 11276
+    },
+    {
+      "kommunenummer": "3216",
+      "kommune": "Vestby",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 764200,
+      "samlet_inntekt_median_kr": 972700,
+      "antall_husholdninger": 8597
+    },
+    {
+      "kommunenummer": "1145",
+      "kommune": "Bokn",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 763000,
+      "samlet_inntekt_median_kr": 977800,
+      "antall_husholdninger": 410
+    },
+    {
+      "kommunenummer": "3310",
+      "kommune": "Hole",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 762000,
+      "samlet_inntekt_median_kr": 978000,
+      "antall_husholdninger": 3137
+    },
+    {
+      "kommunenummer": "3312",
+      "kommune": "Lier",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 761700,
+      "samlet_inntekt_median_kr": 971900,
+      "antall_husholdninger": 12535
+    },
+    {
+      "kommunenummer": "1108",
+      "kommune": "Sandnes",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 756600,
+      "samlet_inntekt_median_kr": 976700,
+      "antall_husholdninger": 36506
+    },
+    {
+      "kommunenummer": "4613",
+      "kommune": "Bømlo",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 755900,
+      "samlet_inntekt_median_kr": 968100,
+      "antall_husholdninger": 5222
+    },
+    {
+      "kommunenummer": "4010",
+      "kommune": "Siljan",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 755500,
+      "samlet_inntekt_median_kr": 956500,
+      "antall_husholdninger": 1065
+    },
+    {
+      "kommunenummer": "4631",
+      "kommune": "Alver",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 754100,
+      "samlet_inntekt_median_kr": 949500,
+      "antall_husholdninger": 13048
+    },
+    {
+      "kommunenummer": "3114",
+      "kommune": "Våler (Østfold)",
+      "fylke": "Østfold",
+      "inntekt_etter_skatt_median_kr": 752900,
+      "samlet_inntekt_median_kr": 945600,
+      "antall_husholdninger": 2600
+    },
+    {
+      "kommunenummer": "3214",
+      "kommune": "Frogn",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 748300,
+      "samlet_inntekt_median_kr": 955500,
+      "antall_husholdninger": 7618
+    },
+    {
+      "kommunenummer": "1130",
+      "kommune": "Strand",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 747600,
+      "samlet_inntekt_median_kr": 954700,
+      "antall_husholdninger": 5799
+    },
+    {
+      "kommunenummer": "1119",
+      "kommune": "Hå",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 744100,
+      "samlet_inntekt_median_kr": 943100,
+      "antall_husholdninger": 8301
+    },
+    {
+      "kommunenummer": "4623",
+      "kommune": "Samnanger",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 744000,
+      "samlet_inntekt_median_kr": 921500,
+      "antall_husholdninger": 1105
+    },
+    {
+      "kommunenummer": "1531",
+      "kommune": "Sula",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 743800,
+      "samlet_inntekt_median_kr": 946400,
+      "antall_husholdninger": 4091
+    },
+    {
+      "kommunenummer": "4634",
+      "kommune": "Masfjorden",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 743500,
+      "samlet_inntekt_median_kr": 937600,
+      "antall_husholdninger": 751
+    },
+    {
+      "kommunenummer": "4612",
+      "kommune": "Sveio",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 742900,
+      "samlet_inntekt_median_kr": 951600,
+      "antall_husholdninger": 2489
+    },
+    {
+      "kommunenummer": "4632",
+      "kommune": "Austrheim",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 740200,
+      "samlet_inntekt_median_kr": 956400,
+      "antall_husholdninger": 1363
+    },
+    {
+      "kommunenummer": "3224",
+      "kommune": "Rælingen",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 739500,
+      "samlet_inntekt_median_kr": 944000,
+      "antall_husholdninger": 9031
+    },
+    {
+      "kommunenummer": "3220",
+      "kommune": "Enebakk",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 739000,
+      "samlet_inntekt_median_kr": 937700,
+      "antall_husholdninger": 5050
+    },
+    {
+      "kommunenummer": "1149",
+      "kommune": "Karmøy",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 737500,
+      "samlet_inntekt_median_kr": 938000,
+      "antall_husholdninger": 19089
+    },
+    {
+      "kommunenummer": "1515",
+      "kommune": "Herøy (Møre og Romsdal)",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 737000,
+      "samlet_inntekt_median_kr": 946000,
+      "antall_husholdninger": 4018
+    },
+    {
+      "kommunenummer": "4614",
+      "kommune": "Stord",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 736800,
+      "samlet_inntekt_median_kr": 937200,
+      "antall_husholdninger": 8548
+    },
+    {
+      "kommunenummer": "1516",
+      "kommune": "Ulstein",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 736500,
+      "samlet_inntekt_median_kr": 927400,
+      "antall_husholdninger": 3827
+    },
+    {
+      "kommunenummer": "4647",
+      "kommune": "Sunnfjord",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 735300,
+      "samlet_inntekt_median_kr": 935000,
+      "antall_husholdninger": 9878
+    },
+    {
+      "kommunenummer": "1133",
+      "kommune": "Hjelmeland",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 733500,
+      "samlet_inntekt_median_kr": 932800,
+      "antall_husholdninger": 1157
+    },
+    {
+      "kommunenummer": "1134",
+      "kommune": "Suldal",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 733000,
+      "samlet_inntekt_median_kr": 911000,
+      "antall_husholdninger": 1706
+    },
+    {
+      "kommunenummer": "1151",
+      "kommune": "Utsira",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 732700,
+      "samlet_inntekt_median_kr": 930100,
+      "antall_husholdninger": 106
+    },
+    {
+      "kommunenummer": "1103",
+      "kommune": "Stavanger",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 732600,
+      "samlet_inntekt_median_kr": 956700,
+      "antall_husholdninger": 68764
+    },
+    {
+      "kommunenummer": "4226",
+      "kommune": "Hægebostad",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 729600,
+      "samlet_inntekt_median_kr": 916700,
+      "antall_husholdninger": 766
+    },
+    {
+      "kommunenummer": "5028",
+      "kommune": "Melhus",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 726400,
+      "samlet_inntekt_median_kr": 911900,
+      "antall_husholdninger": 7884
+    },
+    {
+      "kommunenummer": "4215",
+      "kommune": "Lillesand",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 724800,
+      "samlet_inntekt_median_kr": 910600,
+      "antall_husholdninger": 5180
+    },
+    {
+      "kommunenummer": "3205",
+      "kommune": "Lillestrøm",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 723500,
+      "samlet_inntekt_median_kr": 923700,
+      "antall_husholdninger": 43121
+    },
+    {
+      "kommunenummer": "3228",
+      "kommune": "Nes",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 723300,
+      "samlet_inntekt_median_kr": 905600,
+      "antall_husholdninger": 11123
+    },
+    {
+      "kommunenummer": "5601",
+      "kommune": "Alta",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 722600,
+      "samlet_inntekt_median_kr": 889500,
+      "antall_husholdninger": 9727
+    },
+    {
+      "kommunenummer": "4636",
+      "kommune": "Solund",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 720900,
+      "samlet_inntekt_median_kr": 929400,
+      "antall_husholdninger": 348
+    },
+    {
+      "kommunenummer": "4622",
+      "kommune": "Kvam",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 720100,
+      "samlet_inntekt_median_kr": 906000,
+      "antall_husholdninger": 3738
+    },
+    {
+      "kommunenummer": "3110",
+      "kommune": "Hvaler",
+      "fylke": "Østfold",
+      "inntekt_etter_skatt_median_kr": 719600,
+      "samlet_inntekt_median_kr": 907800,
+      "antall_husholdninger": 2306
+    },
+    {
+      "kommunenummer": "3238",
+      "kommune": "Nannestad",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 719600,
+      "samlet_inntekt_median_kr": 905500,
+      "antall_husholdninger": 7240
+    },
+    {
+      "kommunenummer": "3112",
+      "kommune": "Råde",
+      "fylke": "Østfold",
+      "inntekt_etter_skatt_median_kr": 719500,
+      "samlet_inntekt_median_kr": 893600,
+      "antall_husholdninger": 3530
+    },
+    {
+      "kommunenummer": "4611",
+      "kommune": "Etne",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 717600,
+      "samlet_inntekt_median_kr": 897300,
+      "antall_husholdninger": 1830
+    },
+    {
+      "kommunenummer": "3218",
+      "kommune": "Ås",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 716800,
+      "samlet_inntekt_median_kr": 912600,
+      "antall_husholdninger": 9695
+    },
+    {
+      "kommunenummer": "1160",
+      "kommune": "Vindafjord",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 715400,
+      "samlet_inntekt_median_kr": 901500,
+      "antall_husholdninger": 4044
+    },
+    {
+      "kommunenummer": "4640",
+      "kommune": "Sogndal",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 715100,
+      "samlet_inntekt_median_kr": 898900,
+      "antall_husholdninger": 5494
+    },
+    {
+      "kommunenummer": "1547",
+      "kommune": "Aukra",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 713800,
+      "samlet_inntekt_median_kr": 901800,
+      "antall_husholdninger": 1657
+    },
+    {
+      "kommunenummer": "4650",
+      "kommune": "Gloppen",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 712700,
+      "samlet_inntekt_median_kr": 897800,
+      "antall_husholdninger": 2550
+    },
+    {
+      "kommunenummer": "1554",
+      "kommune": "Averøy",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 711800,
+      "samlet_inntekt_median_kr": 910200,
+      "antall_husholdninger": 2702
+    },
+    {
+      "kommunenummer": "5047",
+      "kommune": "Overhalla",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 711700,
+      "samlet_inntekt_median_kr": 890800,
+      "antall_husholdninger": 1695
+    },
+    {
+      "kommunenummer": "4012",
+      "kommune": "Bamble",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 711400,
+      "samlet_inntekt_median_kr": 886700,
+      "antall_husholdninger": 6592
+    },
+    {
+      "kommunenummer": "3234",
+      "kommune": "Lunner",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 710800,
+      "samlet_inntekt_median_kr": 891700,
+      "antall_husholdninger": 4331
+    },
+    {
+      "kommunenummer": "4630",
+      "kommune": "Osterøy",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 710700,
+      "samlet_inntekt_median_kr": 888900,
+      "antall_husholdninger": 3589
+    },
+    {
+      "kommunenummer": "4621",
+      "kommune": "Voss",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 708700,
+      "samlet_inntekt_median_kr": 888500,
+      "antall_husholdninger": 7384
+    },
+    {
+      "kommunenummer": "5053",
+      "kommune": "Inderøy",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 708600,
+      "samlet_inntekt_median_kr": 880600,
+      "antall_husholdninger": 3118
+    },
+    {
+      "kommunenummer": "4617",
+      "kommune": "Kvinnherad",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 708500,
+      "samlet_inntekt_median_kr": 896800,
+      "antall_husholdninger": 6020
+    },
+    {
+      "kommunenummer": "4619",
+      "kommune": "Eidfjord",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 708000,
+      "samlet_inntekt_median_kr": 888500,
+      "antall_husholdninger": 455
+    },
+    {
+      "kommunenummer": "4649",
+      "kommune": "Stad",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 707800,
+      "samlet_inntekt_median_kr": 891400,
+      "antall_husholdninger": 4210
+    },
+    {
+      "kommunenummer": "1101",
+      "kommune": "Eigersund",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 707300,
+      "samlet_inntekt_median_kr": 892800,
+      "antall_husholdninger": 6890
+    },
+    {
+      "kommunenummer": "4602",
+      "kommune": "Kinn",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 706500,
+      "samlet_inntekt_median_kr": 893700,
+      "antall_husholdninger": 7709
+    },
+    {
+      "kommunenummer": "3911",
+      "kommune": "Færder",
+      "fylke": "Vestfold",
+      "inntekt_etter_skatt_median_kr": 704500,
+      "samlet_inntekt_median_kr": 879700,
+      "antall_husholdninger": 12710
+    },
+    {
+      "kommunenummer": "4642",
+      "kommune": "Lærdal",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 703200,
+      "samlet_inntekt_median_kr": 877300,
+      "antall_husholdninger": 1012
+    },
+    {
+      "kommunenummer": "4228",
+      "kommune": "Sirdal",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 701200,
+      "samlet_inntekt_median_kr": 919600,
+      "antall_husholdninger": 847
+    },
+    {
+      "kommunenummer": "1520",
+      "kommune": "Ørsta",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 701100,
+      "samlet_inntekt_median_kr": 872800,
+      "antall_husholdninger": 4870
+    },
+    {
+      "kommunenummer": "1580",
+      "kommune": "Haram",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 701100,
+      "samlet_inntekt_median_kr": 874800,
+      "antall_husholdninger": 4233
+    },
+    {
+      "kommunenummer": "1112",
+      "kommune": "Lund",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 700800,
+      "samlet_inntekt_median_kr": 872000,
+      "antall_husholdninger": 1388
+    },
+    {
+      "kommunenummer": "3240",
+      "kommune": "Eidsvoll",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 700400,
+      "samlet_inntekt_median_kr": 881600,
+      "antall_husholdninger": 12694
+    },
+    {
+      "kommunenummer": "3903",
+      "kommune": "Holmestrand",
+      "fylke": "Vestfold",
+      "inntekt_etter_skatt_median_kr": 700300,
+      "samlet_inntekt_median_kr": 881000,
+      "antall_husholdninger": 12567
+    },
+    {
+      "kommunenummer": "4620",
+      "kommune": "Ulvik",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 700300,
+      "samlet_inntekt_median_kr": 860300,
+      "antall_husholdninger": 491
+    },
+    {
+      "kommunenummer": "1579",
+      "kommune": "Hustadvika",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 698700,
+      "samlet_inntekt_median_kr": 882500,
+      "antall_husholdninger": 6073
+    },
+    {
+      "kommunenummer": "3222",
+      "kommune": "Lørenskog",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 695900,
+      "samlet_inntekt_median_kr": 890100,
+      "antall_husholdninger": 22801
+    },
+    {
+      "kommunenummer": "4221",
+      "kommune": "Valle",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 695600,
+      "samlet_inntekt_median_kr": 863200,
+      "antall_husholdninger": 574
+    },
+    {
+      "kommunenummer": "4644",
+      "kommune": "Luster",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 694600,
+      "samlet_inntekt_median_kr": 861200,
+      "antall_husholdninger": 2386
+    },
+    {
+      "kommunenummer": "4214",
+      "kommune": "Froland",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 694000,
+      "samlet_inntekt_median_kr": 871700,
+      "antall_husholdninger": 2749
+    },
+    {
+      "kommunenummer": "5035",
+      "kommune": "Stjørdal",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 693200,
+      "samlet_inntekt_median_kr": 864200,
+      "antall_husholdninger": 11230
+    },
+    {
+      "kommunenummer": "1508",
+      "kommune": "Ålesund",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 691800,
+      "samlet_inntekt_median_kr": 874000,
+      "antall_husholdninger": 27393
+    },
+    {
+      "kommunenummer": "3334",
+      "kommune": "Flesberg",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 691700,
+      "samlet_inntekt_median_kr": 871100,
+      "antall_husholdninger": 1294
+    },
+    {
+      "kommunenummer": "1111",
+      "kommune": "Sokndal",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 691500,
+      "samlet_inntekt_median_kr": 862300,
+      "antall_husholdninger": 1492
+    },
+    {
+      "kommunenummer": "1525",
+      "kommune": "Stranda",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 691200,
+      "samlet_inntekt_median_kr": 857600,
+      "antall_husholdninger": 2045
+    },
+    {
+      "kommunenummer": "5612",
+      "kommune": "Guovdageaidnu - Kautokeino",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 691100,
+      "samlet_inntekt_median_kr": 845100,
+      "antall_husholdninger": 1147
+    },
+    {
+      "kommunenummer": "4216",
+      "kommune": "Birkenes",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 690700,
+      "samlet_inntekt_median_kr": 852600,
+      "antall_husholdninger": 2297
+    },
+    {
+      "kommunenummer": "5037",
+      "kommune": "Levanger - Levangke",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 689900,
+      "samlet_inntekt_median_kr": 857900,
+      "antall_husholdninger": 9445
+    },
+    {
+      "kommunenummer": "1804",
+      "kommune": "Bodø",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 689600,
+      "samlet_inntekt_median_kr": 877700,
+      "antall_husholdninger": 25782
+    },
+    {
+      "kommunenummer": "1528",
+      "kommune": "Sykkylven",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 688700,
+      "samlet_inntekt_median_kr": 861400,
+      "antall_husholdninger": 3435
+    },
+    {
+      "kommunenummer": "4639",
+      "kommune": "Vik",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 687200,
+      "samlet_inntekt_median_kr": 855500,
+      "antall_husholdninger": 1178
+    },
+    {
+      "kommunenummer": "4224",
+      "kommune": "Åseral",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 687100,
+      "samlet_inntekt_median_kr": 863000,
+      "antall_husholdninger": 405
+    },
+    {
+      "kommunenummer": "1517",
+      "kommune": "Hareid",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 687100,
+      "samlet_inntekt_median_kr": 854400,
+      "antall_husholdninger": 2333
+    },
+    {
+      "kommunenummer": "3303",
+      "kommune": "Kongsberg",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 686900,
+      "samlet_inntekt_median_kr": 880600,
+      "antall_husholdninger": 13889
+    },
+    {
+      "kommunenummer": "4618",
+      "kommune": "Ullensvang",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 685300,
+      "samlet_inntekt_median_kr": 861700,
+      "antall_husholdninger": 5226
+    },
+    {
+      "kommunenummer": "4633",
+      "kommune": "Fedje",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 685200,
+      "samlet_inntekt_median_kr": 835200,
+      "antall_husholdninger": 233
+    },
+    {
+      "kommunenummer": "4643",
+      "kommune": "Årdal",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 685200,
+      "samlet_inntekt_median_kr": 865300,
+      "antall_husholdninger": 2547
+    },
+    {
+      "kommunenummer": "1833",
+      "kommune": "Rana - Raane",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 684300,
+      "samlet_inntekt_median_kr": 857900,
+      "antall_husholdninger": 12441
+    },
+    {
+      "kommunenummer": "4645",
+      "kommune": "Askvoll",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 683200,
+      "samlet_inntekt_median_kr": 855400,
+      "antall_husholdninger": 1310
+    },
+    {
+      "kommunenummer": "4635",
+      "kommune": "Gulen",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 682200,
+      "samlet_inntekt_median_kr": 878200,
+      "antall_husholdninger": 1054
+    },
+    {
+      "kommunenummer": "5610",
+      "kommune": "Kárásjohka - Karasjok",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 682200,
+      "samlet_inntekt_median_kr": 843700,
+      "antall_husholdninger": 1130
+    },
+    {
+      "kommunenummer": "4225",
+      "kommune": "Lyngdal",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 681600,
+      "samlet_inntekt_median_kr": 842600,
+      "antall_husholdninger": 4629
+    },
+    {
+      "kommunenummer": "5603",
+      "kommune": "Hammerfest - Hámmerfeasta",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 681600,
+      "samlet_inntekt_median_kr": 839900,
+      "antall_husholdninger": 5626
+    },
+    {
+      "kommunenummer": "3314",
+      "kommune": "Øvre Eiker",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 681500,
+      "samlet_inntekt_median_kr": 859300,
+      "antall_husholdninger": 9625
+    },
+    {
+      "kommunenummer": "1506",
+      "kommune": "Molde",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 680200,
+      "samlet_inntekt_median_kr": 858300,
+      "antall_husholdninger": 15492
+    },
+    {
+      "kommunenummer": "5032",
+      "kommune": "Selbu",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 678100,
+      "samlet_inntekt_median_kr": 843500,
+      "antall_husholdninger": 1951
+    },
+    {
+      "kommunenummer": "1578",
+      "kommune": "Fjord",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 677700,
+      "samlet_inntekt_median_kr": 834000,
+      "antall_husholdninger": 1114
+    },
+    {
+      "kommunenummer": "4218",
+      "kommune": "Iveland",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 677100,
+      "samlet_inntekt_median_kr": 826300,
+      "antall_husholdninger": 605
+    },
+    {
+      "kommunenummer": "4648",
+      "kommune": "Bremanger",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 676900,
+      "samlet_inntekt_median_kr": 838500,
+      "antall_husholdninger": 1539
+    },
+    {
+      "kommunenummer": "4202",
+      "kommune": "Grimstad",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 676700,
+      "samlet_inntekt_median_kr": 845600,
+      "antall_husholdninger": 11222
+    },
+    {
+      "kommunenummer": "5060",
+      "kommune": "Nærøysund",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 676500,
+      "samlet_inntekt_median_kr": 847800,
+      "antall_husholdninger": 4548
+    },
+    {
+      "kommunenummer": "3209",
+      "kommune": "Ullensaker",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 675500,
+      "samlet_inntekt_median_kr": 859300,
+      "antall_husholdninger": 20439
+    },
+    {
+      "kommunenummer": "3432",
+      "kommune": "Lesja",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 675500,
+      "samlet_inntekt_median_kr": 842100,
+      "antall_husholdninger": 913
+    },
+    {
+      "kommunenummer": "5061",
+      "kommune": "Rindal",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 674700,
+      "samlet_inntekt_median_kr": 828000,
+      "antall_husholdninger": 873
+    },
+    {
+      "kommunenummer": "1557",
+      "kommune": "Gjemnes",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 674500,
+      "samlet_inntekt_median_kr": 843100,
+      "antall_husholdninger": 1237
+    },
+    {
+      "kommunenummer": "3116",
+      "kommune": "Skiptvet",
+      "fylke": "Østfold",
+      "inntekt_etter_skatt_median_kr": 673200,
+      "samlet_inntekt_median_kr": 840400,
+      "antall_husholdninger": 1793
+    },
+    {
+      "kommunenummer": "4212",
+      "kommune": "Vegårshei",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 673200,
+      "samlet_inntekt_median_kr": 830900,
+      "antall_husholdninger": 988
+    },
+    {
+      "kommunenummer": "3226",
+      "kommune": "Aurskog-Høland",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 672600,
+      "samlet_inntekt_median_kr": 831100,
+      "antall_husholdninger": 8478
+    },
+    {
+      "kommunenummer": "5059",
+      "kommune": "Orkland",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 672100,
+      "samlet_inntekt_median_kr": 836400,
+      "antall_husholdninger": 8771
+    },
+    {
+      "kommunenummer": "4601",
+      "kommune": "Bergen",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 671700,
+      "samlet_inntekt_median_kr": 858400,
+      "antall_husholdninger": 140396
+    },
+    {
+      "kommunenummer": "3415",
+      "kommune": "Sør-Odal",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 671000,
+      "samlet_inntekt_median_kr": 832600,
+      "antall_husholdninger": 3891
+    },
+    {
+      "kommunenummer": "1577",
+      "kommune": "Volda",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 671000,
+      "samlet_inntekt_median_kr": 836100,
+      "antall_husholdninger": 4815
+    },
+    {
+      "kommunenummer": "4024",
+      "kommune": "Hjartdal",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 670900,
+      "samlet_inntekt_median_kr": 835700,
+      "antall_husholdninger": 724
+    },
+    {
+      "kommunenummer": "1135",
+      "kommune": "Sauda",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 670600,
+      "samlet_inntekt_median_kr": 835100,
+      "antall_husholdninger": 2132
+    },
+    {
+      "kommunenummer": "1511",
+      "kommune": "Vanylven",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 670600,
+      "samlet_inntekt_median_kr": 830800,
+      "antall_husholdninger": 1444
+    },
+    {
+      "kommunenummer": "4206",
+      "kommune": "Farsund",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 668600,
+      "samlet_inntekt_median_kr": 834300,
+      "antall_husholdninger": 4523
+    },
+    {
+      "kommunenummer": "5042",
+      "kommune": "Lierne",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 668600,
+      "samlet_inntekt_median_kr": 827700,
+      "antall_husholdninger": 604
+    },
+    {
+      "kommunenummer": "5520",
+      "kommune": "Bardu",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 668300,
+      "samlet_inntekt_median_kr": 843200,
+      "antall_husholdninger": 1894
+    },
+    {
+      "kommunenummer": "3413",
+      "kommune": "Stange",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 668200,
+      "samlet_inntekt_median_kr": 831100,
+      "antall_husholdninger": 10073
+    },
+    {
+      "kommunenummer": "4207",
+      "kommune": "Flekkefjord",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 667500,
+      "samlet_inntekt_median_kr": 835700,
+      "antall_husholdninger": 4232
+    },
+    {
+      "kommunenummer": "3446",
+      "kommune": "Gran",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 667400,
+      "samlet_inntekt_median_kr": 823700,
+      "antall_husholdninger": 6514
+    },
+    {
+      "kommunenummer": "1837",
+      "kommune": "Meløy",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 667300,
+      "samlet_inntekt_median_kr": 827100,
+      "antall_husholdninger": 2933
+    },
+    {
+      "kommunenummer": "1822",
+      "kommune": "Leirfjord",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 667100,
+      "samlet_inntekt_median_kr": 816500,
+      "antall_husholdninger": 1058
+    },
+    {
+      "kommunenummer": "4651",
+      "kommune": "Stryn",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 666000,
+      "samlet_inntekt_median_kr": 830600,
+      "antall_husholdninger": 3255
+    },
+    {
+      "kommunenummer": "3428",
+      "kommune": "Alvdal",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 665800,
+      "samlet_inntekt_median_kr": 832100,
+      "antall_husholdninger": 1114
+    },
+    {
+      "kommunenummer": "5052",
+      "kommune": "Leka",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 665800,
+      "samlet_inntekt_median_kr": 836200,
+      "antall_husholdninger": 275
+    },
+    {
+      "kommunenummer": "4616",
+      "kommune": "Tysnes",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 665600,
+      "samlet_inntekt_median_kr": 826900,
+      "antall_husholdninger": 1389
+    },
+    {
+      "kommunenummer": "3236",
+      "kommune": "Jevnaker",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 665200,
+      "samlet_inntekt_median_kr": 827000,
+      "antall_husholdninger": 3324
+    },
+    {
+      "kommunenummer": "5046",
+      "kommune": "Høylandet",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 665100,
+      "samlet_inntekt_median_kr": 812900,
+      "antall_husholdninger": 547
+    },
+    {
+      "kommunenummer": "3405",
+      "kommune": "Lillehammer",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 665000,
+      "samlet_inntekt_median_kr": 838700,
+      "antall_husholdninger": 13858
+    },
+    {
+      "kommunenummer": "5036",
+      "kommune": "Frosta",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 664600,
+      "samlet_inntekt_median_kr": 822100,
+      "antall_husholdninger": 1221
+    },
+    {
+      "kommunenummer": "3120",
+      "kommune": "Rakkestad",
+      "fylke": "Østfold",
+      "inntekt_etter_skatt_median_kr": 663900,
+      "samlet_inntekt_median_kr": 821200,
+      "antall_husholdninger": 3960
+    },
+    {
+      "kommunenummer": "4030",
+      "kommune": "Nissedal",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 663800,
+      "samlet_inntekt_median_kr": 835500,
+      "antall_husholdninger": 680
+    },
+    {
+      "kommunenummer": "5503",
+      "kommune": "Harstad - Hárstták",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 663500,
+      "samlet_inntekt_median_kr": 835100,
+      "antall_husholdninger": 12139
+    },
+    {
+      "kommunenummer": "5510",
+      "kommune": "Kvæfjord",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 663400,
+      "samlet_inntekt_median_kr": 836400,
+      "antall_husholdninger": 1333
+    },
+    {
+      "kommunenummer": "1563",
+      "kommune": "Sunndal",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 663200,
+      "samlet_inntekt_median_kr": 841200,
+      "antall_husholdninger": 3419
+    },
+    {
+      "kommunenummer": "4227",
+      "kommune": "Kvinesdal",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 662900,
+      "samlet_inntekt_median_kr": 835100,
+      "antall_husholdninger": 2811
+    },
+    {
+      "kommunenummer": "5027",
+      "kommune": "Midtre Gauldal",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 662800,
+      "samlet_inntekt_median_kr": 815000,
+      "antall_husholdninger": 2782
+    },
+    {
+      "kommunenummer": "5544",
+      "kommune": "Nordreisa - Ráisa - Raisi",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 662100,
+      "samlet_inntekt_median_kr": 787400,
+      "antall_husholdninger": 2257
+    },
+    {
+      "kommunenummer": "3328",
+      "kommune": "Ål",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 662000,
+      "samlet_inntekt_median_kr": 817000,
+      "antall_husholdninger": 2283
+    },
+    {
+      "kommunenummer": "5526",
+      "kommune": "Sørreisa",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 661500,
+      "samlet_inntekt_median_kr": 834200,
+      "antall_husholdninger": 1615
+    },
+    {
+      "kommunenummer": "4001",
+      "kommune": "Porsgrunn",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 661400,
+      "samlet_inntekt_median_kr": 826200,
+      "antall_husholdninger": 17922
+    },
+    {
+      "kommunenummer": "5058",
+      "kommune": "Åfjord",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 661400,
+      "samlet_inntekt_median_kr": 808300,
+      "antall_husholdninger": 2041
+    },
+    {
+      "kommunenummer": "5041",
+      "kommune": "Snåase - Snåsa",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 661000,
+      "samlet_inntekt_median_kr": 820500,
+      "antall_husholdninger": 922
+    },
+    {
+      "kommunenummer": "1841",
+      "kommune": "Fauske - Fuossko",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 660300,
+      "samlet_inntekt_median_kr": 820000,
+      "antall_husholdninger": 4735
+    },
+    {
+      "kommunenummer": "5001",
+      "kommune": "Trondheim - Tråante",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 659600,
+      "samlet_inntekt_median_kr": 840100,
+      "antall_husholdninger": 103924
+    },
+    {
+      "kommunenummer": "3124",
+      "kommune": "Aremark",
+      "fylke": "Østfold",
+      "inntekt_etter_skatt_median_kr": 659400,
+      "samlet_inntekt_median_kr": 820300,
+      "antall_husholdninger": 646
+    },
+    {
+      "kommunenummer": "3411",
+      "kommune": "Ringsaker",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 658800,
+      "samlet_inntekt_median_kr": 818600,
+      "antall_husholdninger": 17013
+    },
+    {
+      "kommunenummer": "1539",
+      "kommune": "Rauma",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 658700,
+      "samlet_inntekt_median_kr": 823200,
+      "antall_husholdninger": 3311
+    },
+    {
+      "kommunenummer": "5501",
+      "kommune": "Tromsø",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 658600,
+      "samlet_inntekt_median_kr": 849600,
+      "antall_husholdninger": 38692
+    },
+    {
+      "kommunenummer": "3412",
+      "kommune": "Løten",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 658000,
+      "samlet_inntekt_median_kr": 807300,
+      "antall_husholdninger": 3720
+    },
+    {
+      "kommunenummer": "3905",
+      "kommune": "Tønsberg",
+      "fylke": "Vestfold",
+      "inntekt_etter_skatt_median_kr": 658000,
+      "samlet_inntekt_median_kr": 832300,
+      "antall_husholdninger": 28616
+    },
+    {
+      "kommunenummer": "1860",
+      "kommune": "Vestvågøy",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 657800,
+      "samlet_inntekt_median_kr": 822800,
+      "antall_husholdninger": 5420
+    },
+    {
+      "kommunenummer": "5057",
+      "kommune": "Ørland",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 657700,
+      "samlet_inntekt_median_kr": 835200,
+      "antall_husholdninger": 5152
+    },
+    {
+      "kommunenummer": "5605",
+      "kommune": "Sør-Varanger",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 657700,
+      "samlet_inntekt_median_kr": 802100,
+      "antall_husholdninger": 4955
+    },
+    {
+      "kommunenummer": "5026",
+      "kommune": "Holtålen",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 657600,
+      "samlet_inntekt_median_kr": 795200,
+      "antall_husholdninger": 956
+    },
+    {
+      "kommunenummer": "4204",
+      "kommune": "Kristiansand",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 657200,
+      "samlet_inntekt_median_kr": 821600,
+      "antall_husholdninger": 53657
+    },
+    {
+      "kommunenummer": "5007",
+      "kommune": "Namsos - Nåavmesjenjaelmie",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 657100,
+      "samlet_inntekt_median_kr": 814000,
+      "antall_husholdninger": 7078
+    },
+    {
+      "kommunenummer": "4223",
+      "kommune": "Vennesla",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 656300,
+      "samlet_inntekt_median_kr": 812400,
+      "antall_husholdninger": 7031
+    },
+    {
+      "kommunenummer": "1870",
+      "kommune": "Sortland - Suortá",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 656100,
+      "samlet_inntekt_median_kr": 820600,
+      "antall_husholdninger": 5065
+    },
+    {
+      "kommunenummer": "3301",
+      "kommune": "Drammen",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 655900,
+      "samlet_inntekt_median_kr": 825700,
+      "antall_husholdninger": 49422
+    },
+    {
+      "kommunenummer": "4628",
+      "kommune": "Vaksdal",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 655500,
+      "samlet_inntekt_median_kr": 809600,
+      "antall_husholdninger": 1807
+    },
+    {
+      "kommunenummer": "1836",
+      "kommune": "Rødøy",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 654500,
+      "samlet_inntekt_median_kr": 808800,
+      "antall_husholdninger": 518
+    },
+    {
+      "kommunenummer": "4205",
+      "kommune": "Lindesnes",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 654400,
+      "samlet_inntekt_median_kr": 812700,
+      "antall_husholdninger": 10879
+    },
+    {
+      "kommunenummer": "1806",
+      "kommune": "Narvik",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 654100,
+      "samlet_inntekt_median_kr": 823600,
+      "antall_husholdninger": 10711
+    },
+    {
+      "kommunenummer": "1535",
+      "kommune": "Vestnes",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 653700,
+      "samlet_inntekt_median_kr": 820000,
+      "antall_husholdninger": 3344
+    },
+    {
+      "kommunenummer": "5622",
+      "kommune": "Porsanger - Porsángu - Porsanki",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 653000,
+      "samlet_inntekt_median_kr": 805200,
+      "antall_husholdninger": 1980
+    },
+    {
+      "kommunenummer": "1840",
+      "kommune": "Saltdal",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 652800,
+      "samlet_inntekt_median_kr": 810100,
+      "antall_husholdninger": 2231
+    },
+    {
+      "kommunenummer": "5054",
+      "kommune": "Indre Fosen",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 652000,
+      "samlet_inntekt_median_kr": 794700,
+      "antall_husholdninger": 4636
+    },
+    {
+      "kommunenummer": "4638",
+      "kommune": "Høyanger",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 651100,
+      "samlet_inntekt_median_kr": 817500,
+      "antall_husholdninger": 1910
+    },
+    {
+      "kommunenummer": "1820",
+      "kommune": "Alstahaug",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 651000,
+      "samlet_inntekt_median_kr": 821000,
+      "antall_husholdninger": 3580
+    },
+    {
+      "kommunenummer": "3427",
+      "kommune": "Tynset",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 650900,
+      "samlet_inntekt_median_kr": 810500,
+      "antall_husholdninger": 2629
+    },
+    {
+      "kommunenummer": "3909",
+      "kommune": "Larvik",
+      "fylke": "Vestfold",
+      "inntekt_etter_skatt_median_kr": 650100,
+      "samlet_inntekt_median_kr": 803600,
+      "antall_husholdninger": 23315
+    },
+    {
+      "kommunenummer": "3118",
+      "kommune": "Indre Østfold",
+      "fylke": "Østfold",
+      "inntekt_etter_skatt_median_kr": 649400,
+      "samlet_inntekt_median_kr": 808100,
+      "antall_husholdninger": 22226
+    },
+    {
+      "kommunenummer": "1824",
+      "kommune": "Vefsn",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 649400,
+      "samlet_inntekt_median_kr": 805100,
+      "antall_husholdninger": 6586
+    },
+    {
+      "kommunenummer": "5607",
+      "kommune": "Vadsø",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 649000,
+      "samlet_inntekt_median_kr": 800500,
+      "antall_husholdninger": 2847
+    },
+    {
+      "kommunenummer": "5049",
+      "kommune": "Flatanger",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 648700,
+      "samlet_inntekt_median_kr": 816600,
+      "antall_husholdninger": 539
+    },
+    {
+      "kommunenummer": "5536",
+      "kommune": "Lyngen - Ivgu - Yykeä",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 647900,
+      "samlet_inntekt_median_kr": 771800,
+      "antall_husholdninger": 1303
+    },
+    {
+      "kommunenummer": "3107",
+      "kommune": "Fredrikstad",
+      "fylke": "Østfold",
+      "inntekt_etter_skatt_median_kr": 647800,
+      "samlet_inntekt_median_kr": 800000,
+      "antall_husholdninger": 40096
+    },
+    {
+      "kommunenummer": "5512",
+      "kommune": "Dielddanuorri - Tjeldsund",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 647800,
+      "samlet_inntekt_median_kr": 802600,
+      "antall_husholdninger": 2060
+    },
+    {
+      "kommunenummer": "3442",
+      "kommune": "Østre Toten",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 647700,
+      "samlet_inntekt_median_kr": 797000,
+      "antall_husholdninger": 7139
+    },
+    {
+      "kommunenummer": "1560",
+      "kommune": "Tingvoll",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 647300,
+      "samlet_inntekt_median_kr": 815300,
+      "antall_husholdninger": 1434
+    },
+    {
+      "kommunenummer": "1566",
+      "kommune": "Surnadal",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 647000,
+      "samlet_inntekt_median_kr": 804600,
+      "antall_husholdninger": 2723
+    },
+    {
+      "kommunenummer": "5021",
+      "kommune": "Oppdal",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 647000,
+      "samlet_inntekt_median_kr": 802200,
+      "antall_husholdninger": 3363
+    },
+    {
+      "kommunenummer": "1514",
+      "kommune": "Sande",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 646900,
+      "samlet_inntekt_median_kr": 809600,
+      "antall_husholdninger": 1150
+    },
+    {
+      "kommunenummer": "3907",
+      "kommune": "Sandefjord",
+      "fylke": "Vestfold",
+      "inntekt_etter_skatt_median_kr": 646600,
+      "samlet_inntekt_median_kr": 801600,
+      "antall_husholdninger": 31322
+    },
+    {
+      "kommunenummer": "3103",
+      "kommune": "Moss",
+      "fylke": "Østfold",
+      "inntekt_etter_skatt_median_kr": 646500,
+      "samlet_inntekt_median_kr": 804100,
+      "antall_husholdninger": 25197
+    },
+    {
+      "kommunenummer": "5524",
+      "kommune": "Målselv",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 646500,
+      "samlet_inntekt_median_kr": 818700,
+      "antall_husholdninger": 3276
+    },
+    {
+      "kommunenummer": "4034",
+      "kommune": "Tokke",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 646400,
+      "samlet_inntekt_median_kr": 813500,
+      "antall_husholdninger": 1087
+    },
+    {
+      "kommunenummer": "5055",
+      "kommune": "Heim",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 646300,
+      "samlet_inntekt_median_kr": 814000,
+      "antall_husholdninger": 2830
+    },
+    {
+      "kommunenummer": "1813",
+      "kommune": "Brønnøy",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 646300,
+      "samlet_inntekt_median_kr": 815400,
+      "antall_husholdninger": 3761
+    },
+    {
+      "kommunenummer": "3426",
+      "kommune": "Tolga",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 646200,
+      "samlet_inntekt_median_kr": 786400,
+      "antall_husholdninger": 696
+    },
+    {
+      "kommunenummer": "5038",
+      "kommune": "Verdal",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 646200,
+      "samlet_inntekt_median_kr": 796200,
+      "antall_husholdninger": 7263
+    },
+    {
+      "kommunenummer": "5006",
+      "kommune": "Steinkjer - Stïentje",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 645600,
+      "samlet_inntekt_median_kr": 793700,
+      "antall_husholdninger": 11435
+    },
+    {
+      "kommunenummer": "3430",
+      "kommune": "Os",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 644800,
+      "samlet_inntekt_median_kr": 779800,
+      "antall_husholdninger": 911
+    },
+    {
+      "kommunenummer": "5530",
+      "kommune": "Senja",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 644200,
+      "samlet_inntekt_median_kr": 803900,
+      "antall_husholdninger": 7132
+    },
+    {
+      "kommunenummer": "3440",
+      "kommune": "Øyer",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 644100,
+      "samlet_inntekt_median_kr": 799400,
+      "antall_husholdninger": 2414
+    },
+    {
+      "kommunenummer": "3901",
+      "kommune": "Horten",
+      "fylke": "Vestfold",
+      "inntekt_etter_skatt_median_kr": 644100,
+      "samlet_inntekt_median_kr": 800100,
+      "antall_husholdninger": 13460
+    },
+    {
+      "kommunenummer": "4028",
+      "kommune": "Kviteseid",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 643000,
+      "samlet_inntekt_median_kr": 811800,
+      "antall_husholdninger": 1198
+    },
+    {
+      "kommunenummer": "3454",
+      "kommune": "Vang",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 642900,
+      "samlet_inntekt_median_kr": 802900,
+      "antall_husholdninger": 740
+    },
+    {
+      "kommunenummer": "1816",
+      "kommune": "Vevelstad",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 642900,
+      "samlet_inntekt_median_kr": 826600,
+      "antall_husholdninger": 224
+    },
+    {
+      "kommunenummer": "4203",
+      "kommune": "Arendal",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 642800,
+      "samlet_inntekt_median_kr": 798200,
+      "antall_husholdninger": 22075
+    },
+    {
+      "kommunenummer": "3433",
+      "kommune": "Skjåk",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 642600,
+      "samlet_inntekt_median_kr": 783800,
+      "antall_husholdninger": 1048
+    },
+    {
+      "kommunenummer": "3434",
+      "kommune": "Lom",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 642600,
+      "samlet_inntekt_median_kr": 807000,
+      "antall_husholdninger": 1058
+    },
+    {
+      "kommunenummer": "1576",
+      "kommune": "Aure",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 642100,
+      "samlet_inntekt_median_kr": 803000,
+      "antall_husholdninger": 1654
+    },
+    {
+      "kommunenummer": "3452",
+      "kommune": "Vestre Slidre",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 641600,
+      "samlet_inntekt_median_kr": 814500,
+      "antall_husholdninger": 1050
+    },
+    {
+      "kommunenummer": "5518",
+      "kommune": "Loabák - Lavangen",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 640800,
+      "samlet_inntekt_median_kr": 769100,
+      "antall_husholdninger": 445
+    },
+    {
+      "kommunenummer": "3441",
+      "kommune": "Gausdal",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 640000,
+      "samlet_inntekt_median_kr": 791600,
+      "antall_husholdninger": 2973
+    },
+    {
+      "kommunenummer": "1866",
+      "kommune": "Hadsel",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 640000,
+      "samlet_inntekt_median_kr": 800700,
+      "antall_husholdninger": 4041
+    },
+    {
+      "kommunenummer": "4003",
+      "kommune": "Skien",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 639800,
+      "samlet_inntekt_median_kr": 797500,
+      "antall_husholdninger": 27035
+    },
+    {
+      "kommunenummer": "3435",
+      "kommune": "Vågå",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 639500,
+      "samlet_inntekt_median_kr": 792300,
+      "antall_husholdninger": 1685
+    },
+    {
+      "kommunenummer": "3403",
+      "kommune": "Hamar",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 639200,
+      "samlet_inntekt_median_kr": 805000,
+      "antall_husholdninger": 16377
+    },
+    {
+      "kommunenummer": "5033",
+      "kommune": "Tydal",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 639100,
+      "samlet_inntekt_median_kr": 803800,
+      "antall_husholdninger": 381
+    },
+    {
+      "kommunenummer": "4641",
+      "kommune": "Aurland",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 638800,
+      "samlet_inntekt_median_kr": 808900,
+      "antall_husholdninger": 886
+    },
+    {
+      "kommunenummer": "1845",
+      "kommune": "Sørfold - Fuolldá",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 638300,
+      "samlet_inntekt_median_kr": 783500,
+      "antall_husholdninger": 909
+    },
+    {
+      "kommunenummer": "1871",
+      "kommune": "Andøy",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 637900,
+      "samlet_inntekt_median_kr": 782600,
+      "antall_husholdninger": 2265
+    },
+    {
+      "kommunenummer": "3105",
+      "kommune": "Sarpsborg",
+      "fylke": "Østfold",
+      "inntekt_etter_skatt_median_kr": 637700,
+      "samlet_inntekt_median_kr": 784100,
+      "antall_husholdninger": 27755
+    },
+    {
+      "kommunenummer": "1832",
+      "kommune": "Hemnes",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 637500,
+      "samlet_inntekt_median_kr": 782000,
+      "antall_husholdninger": 2165
+    },
+    {
+      "kommunenummer": "1106",
+      "kommune": "Haugesund",
+      "fylke": "Rogaland",
+      "inntekt_etter_skatt_median_kr": 636300,
+      "samlet_inntekt_median_kr": 811300,
+      "antall_husholdninger": 18874
+    },
+    {
+      "kommunenummer": "5025",
+      "kommune": "Røros - Rosse",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 636100,
+      "samlet_inntekt_median_kr": 788100,
+      "antall_husholdninger": 2767
+    },
+    {
+      "kommunenummer": "4036",
+      "kommune": "Vinje",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 635900,
+      "samlet_inntekt_median_kr": 800600,
+      "antall_husholdninger": 1868
+    },
+    {
+      "kommunenummer": "5022",
+      "kommune": "Rennebu",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 635600,
+      "samlet_inntekt_median_kr": 788000,
+      "antall_husholdninger": 1174
+    },
+    {
+      "kommunenummer": "0301",
+      "kommune": "Oslo - Oslove",
+      "fylke": "Oslo - Oslove",
+      "inntekt_etter_skatt_median_kr": 635200,
+      "samlet_inntekt_median_kr": 834500,
+      "antall_husholdninger": 366940
+    },
+    {
+      "kommunenummer": "4022",
+      "kommune": "Seljord",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 635100,
+      "samlet_inntekt_median_kr": 774700,
+      "antall_husholdninger": 1395
+    },
+    {
+      "kommunenummer": "1505",
+      "kommune": "Kristiansund",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 634200,
+      "samlet_inntekt_median_kr": 785600,
+      "antall_husholdninger": 12137
+    },
+    {
+      "kommunenummer": "4018",
+      "kommune": "Nome",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 633700,
+      "samlet_inntekt_median_kr": 780500,
+      "antall_husholdninger": 3129
+    },
+    {
+      "kommunenummer": "1848",
+      "kommune": "Steigen",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 633700,
+      "samlet_inntekt_median_kr": 788500,
+      "antall_husholdninger": 1315
+    },
+    {
+      "kommunenummer": "3420",
+      "kommune": "Elverum",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 632700,
+      "samlet_inntekt_median_kr": 782400,
+      "antall_husholdninger": 10525
+    },
+    {
+      "kommunenummer": "3332",
+      "kommune": "Sigdal",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 632300,
+      "samlet_inntekt_median_kr": 784900,
+      "antall_husholdninger": 1750
+    },
+    {
+      "kommunenummer": "3316",
+      "kommune": "Modum",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 632100,
+      "samlet_inntekt_median_kr": 779400,
+      "antall_husholdninger": 7078
+    },
+    {
+      "kommunenummer": "5538",
+      "kommune": "Storfjord - Omasvuotna - Omasvuono",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 631800,
+      "samlet_inntekt_median_kr": 743300,
+      "antall_husholdninger": 909
+    },
+    {
+      "kommunenummer": "3326",
+      "kommune": "Hemsedal",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 631100,
+      "samlet_inntekt_median_kr": 812500,
+      "antall_husholdninger": 1323
+    },
+    {
+      "kommunenummer": "3443",
+      "kommune": "Vestre Toten",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 629400,
+      "samlet_inntekt_median_kr": 779600,
+      "antall_husholdninger": 6760
+    },
+    {
+      "kommunenummer": "1827",
+      "kommune": "Dønna",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 629400,
+      "samlet_inntekt_median_kr": 784300,
+      "antall_husholdninger": 674
+    },
+    {
+      "kommunenummer": "3322",
+      "kommune": "Nesbyen",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 629000,
+      "samlet_inntekt_median_kr": 782700,
+      "antall_husholdninger": 1613
+    },
+    {
+      "kommunenummer": "4219",
+      "kommune": "Evje og Hornnes",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 628800,
+      "samlet_inntekt_median_kr": 765500,
+      "antall_husholdninger": 1751
+    },
+    {
+      "kommunenummer": "4629",
+      "kommune": "Modalen",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 628400,
+      "samlet_inntekt_median_kr": 771100,
+      "antall_husholdninger": 168
+    },
+    {
+      "kommunenummer": "4213",
+      "kommune": "Tvedestrand",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 628000,
+      "samlet_inntekt_median_kr": 773300,
+      "antall_husholdninger": 3081
+    },
+    {
+      "kommunenummer": "1818",
+      "kommune": "Herøy (Nordland)",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 626400,
+      "samlet_inntekt_median_kr": 786000,
+      "antall_husholdninger": 904
+    },
+    {
+      "kommunenummer": "4032",
+      "kommune": "Fyresdal",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 625400,
+      "samlet_inntekt_median_kr": 766900,
+      "antall_husholdninger": 614
+    },
+    {
+      "kommunenummer": "1573",
+      "kommune": "Smøla",
+      "fylke": "Møre og Romsdal",
+      "inntekt_etter_skatt_median_kr": 625200,
+      "samlet_inntekt_median_kr": 779600,
+      "antall_husholdninger": 1066
+    },
+    {
+      "kommunenummer": "3101",
+      "kommune": "Halden",
+      "fylke": "Østfold",
+      "inntekt_etter_skatt_median_kr": 624100,
+      "samlet_inntekt_median_kr": 766100,
+      "antall_husholdninger": 15359
+    },
+    {
+      "kommunenummer": "1875",
+      "kommune": "Hábmer - Hamarøy",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 624000,
+      "samlet_inntekt_median_kr": 764900,
+      "antall_husholdninger": 1369
+    },
+    {
+      "kommunenummer": "1853",
+      "kommune": "Evenes - Evenássi",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 623900,
+      "samlet_inntekt_median_kr": 788400,
+      "antall_husholdninger": 711
+    },
+    {
+      "kommunenummer": "5628",
+      "kommune": "Deatnu - Tana",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 623900,
+      "samlet_inntekt_median_kr": 758300,
+      "antall_husholdninger": 1403
+    },
+    {
+      "kommunenummer": "3242",
+      "kommune": "Hurdal",
+      "fylke": "Akershus",
+      "inntekt_etter_skatt_median_kr": 623500,
+      "samlet_inntekt_median_kr": 775200,
+      "antall_husholdninger": 1442
+    },
+    {
+      "kommunenummer": "5014",
+      "kommune": "Frøya",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 623400,
+      "samlet_inntekt_median_kr": 786800,
+      "antall_husholdninger": 2843
+    },
+    {
+      "kommunenummer": "1834",
+      "kommune": "Lurøy",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 623000,
+      "samlet_inntekt_median_kr": 790000,
+      "antall_husholdninger": 993
+    },
+    {
+      "kommunenummer": "3407",
+      "kommune": "Gjøvik",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 622900,
+      "samlet_inntekt_median_kr": 773800,
+      "antall_husholdninger": 15114
+    },
+    {
+      "kommunenummer": "4005",
+      "kommune": "Notodden",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 622200,
+      "samlet_inntekt_median_kr": 775600,
+      "antall_husholdninger": 6444
+    },
+    {
+      "kommunenummer": "5620",
+      "kommune": "Nordkapp",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 621100,
+      "samlet_inntekt_median_kr": 746700,
+      "antall_husholdninger": 1557
+    },
+    {
+      "kommunenummer": "1825",
+      "kommune": "Grane",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 620900,
+      "samlet_inntekt_median_kr": 750300,
+      "antall_husholdninger": 719
+    },
+    {
+      "kommunenummer": "5045",
+      "kommune": "Grong",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 619100,
+      "samlet_inntekt_median_kr": 757200,
+      "antall_husholdninger": 1120
+    },
+    {
+      "kommunenummer": "5056",
+      "kommune": "Hitra",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 619000,
+      "samlet_inntekt_median_kr": 782900,
+      "antall_husholdninger": 2715
+    },
+    {
+      "kommunenummer": "4020",
+      "kommune": "Midt-Telemark",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 618900,
+      "samlet_inntekt_median_kr": 770700,
+      "antall_husholdninger": 5180
+    },
+    {
+      "kommunenummer": "1815",
+      "kommune": "Vega",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 618400,
+      "samlet_inntekt_median_kr": 774000,
+      "antall_husholdninger": 590
+    },
+    {
+      "kommunenummer": "3425",
+      "kommune": "Engerdal",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 618100,
+      "samlet_inntekt_median_kr": 752800,
+      "antall_husholdninger": 619
+    },
+    {
+      "kommunenummer": "3439",
+      "kommune": "Ringebu",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 618000,
+      "samlet_inntekt_median_kr": 765600,
+      "antall_husholdninger": 2090
+    },
+    {
+      "kommunenummer": "5532",
+      "kommune": "Balsfjord",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 618000,
+      "samlet_inntekt_median_kr": 754300,
+      "antall_husholdninger": 2757
+    },
+    {
+      "kommunenummer": "5542",
+      "kommune": "Skjervøy",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 617400,
+      "samlet_inntekt_median_kr": 725100,
+      "antall_husholdninger": 1343
+    },
+    {
+      "kommunenummer": "3453",
+      "kommune": "Øystre Slidre",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 617000,
+      "samlet_inntekt_median_kr": 787200,
+      "antall_husholdninger": 1643
+    },
+    {
+      "kommunenummer": "1838",
+      "kommune": "Gildeskål",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 617000,
+      "samlet_inntekt_median_kr": 754600,
+      "antall_husholdninger": 1016
+    },
+    {
+      "kommunenummer": "3305",
+      "kommune": "Ringerike",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 616900,
+      "samlet_inntekt_median_kr": 772800,
+      "antall_husholdninger": 15655
+    },
+    {
+      "kommunenummer": "3122",
+      "kommune": "Marker",
+      "fylke": "Østfold",
+      "inntekt_etter_skatt_median_kr": 616200,
+      "samlet_inntekt_median_kr": 752600,
+      "antall_husholdninger": 1798
+    },
+    {
+      "kommunenummer": "5534",
+      "kommune": "Karlsøy",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 615700,
+      "samlet_inntekt_median_kr": 745300,
+      "antall_husholdninger": 1132
+    },
+    {
+      "kommunenummer": "3438",
+      "kommune": "Sør-Fron",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 615200,
+      "samlet_inntekt_median_kr": 757100,
+      "antall_husholdninger": 1490
+    },
+    {
+      "kommunenummer": "4014",
+      "kommune": "Kragerø",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 615000,
+      "samlet_inntekt_median_kr": 751800,
+      "antall_husholdninger": 5175
+    },
+    {
+      "kommunenummer": "4026",
+      "kommune": "Tinn",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 614100,
+      "samlet_inntekt_median_kr": 763500,
+      "antall_husholdninger": 2839
+    },
+    {
+      "kommunenummer": "4016",
+      "kommune": "Drangedal",
+      "fylke": "Telemark",
+      "inntekt_etter_skatt_median_kr": 613200,
+      "samlet_inntekt_median_kr": 747000,
+      "antall_husholdninger": 1919
+    },
+    {
+      "kommunenummer": "1826",
+      "kommune": "Aarborte - Hattfjelldal",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 613200,
+      "samlet_inntekt_median_kr": 746900,
+      "antall_husholdninger": 603
+    },
+    {
+      "kommunenummer": "3330",
+      "kommune": "Hol",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 611700,
+      "samlet_inntekt_median_kr": 774200,
+      "antall_husholdninger": 2336
+    },
+    {
+      "kommunenummer": "4201",
+      "kommune": "Risør",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 611600,
+      "samlet_inntekt_median_kr": 755200,
+      "antall_husholdninger": 3289
+    },
+    {
+      "kommunenummer": "1865",
+      "kommune": "Vågan",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 611200,
+      "samlet_inntekt_median_kr": 761000,
+      "antall_husholdninger": 4859
+    },
+    {
+      "kommunenummer": "3414",
+      "kommune": "Nord-Odal",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 610600,
+      "samlet_inntekt_median_kr": 741400,
+      "antall_husholdninger": 2512
+    },
+    {
+      "kommunenummer": "5020",
+      "kommune": "Osen",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 609700,
+      "samlet_inntekt_median_kr": 731400,
+      "antall_husholdninger": 446
+    },
+    {
+      "kommunenummer": "5043",
+      "kommune": "Raarvihke - Røyrvik",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 609500,
+      "samlet_inntekt_median_kr": 764200,
+      "antall_husholdninger": 200
+    },
+    {
+      "kommunenummer": "3338",
+      "kommune": "Nore og Uvdal",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 609300,
+      "samlet_inntekt_median_kr": 763100,
+      "antall_husholdninger": 1193
+    },
+    {
+      "kommunenummer": "3429",
+      "kommune": "Folldal",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 607900,
+      "samlet_inntekt_median_kr": 737900,
+      "antall_husholdninger": 744
+    },
+    {
+      "kommunenummer": "1828",
+      "kommune": "Nesna",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 607300,
+      "samlet_inntekt_median_kr": 762900,
+      "antall_husholdninger": 842
+    },
+    {
+      "kommunenummer": "4217",
+      "kommune": "Åmli",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 606500,
+      "samlet_inntekt_median_kr": 743000,
+      "antall_husholdninger": 855
+    },
+    {
+      "kommunenummer": "3436",
+      "kommune": "Nord-Fron",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 606400,
+      "samlet_inntekt_median_kr": 751000,
+      "antall_husholdninger": 2756
+    },
+    {
+      "kommunenummer": "1812",
+      "kommune": "Sømna",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 605700,
+      "samlet_inntekt_median_kr": 758700,
+      "antall_husholdninger": 962
+    },
+    {
+      "kommunenummer": "3437",
+      "kommune": "Sel",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 605200,
+      "samlet_inntekt_median_kr": 731900,
+      "antall_husholdninger": 2684
+    },
+    {
+      "kommunenummer": "4637",
+      "kommune": "Hyllestad",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 604200,
+      "samlet_inntekt_median_kr": 748400,
+      "antall_husholdninger": 625
+    },
+    {
+      "kommunenummer": "4220",
+      "kommune": "Bygland",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 603600,
+      "samlet_inntekt_median_kr": 761100,
+      "antall_husholdninger": 569
+    },
+    {
+      "kommunenummer": "5528",
+      "kommune": "Dyrøy",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 601900,
+      "samlet_inntekt_median_kr": 741200,
+      "antall_husholdninger": 546
+    },
+    {
+      "kommunenummer": "3447",
+      "kommune": "Søndre Land",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 601500,
+      "samlet_inntekt_median_kr": 729100,
+      "antall_husholdninger": 2780
+    },
+    {
+      "kommunenummer": "3401",
+      "kommune": "Kongsvinger",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 601200,
+      "samlet_inntekt_median_kr": 739400,
+      "antall_husholdninger": 9044
+    },
+    {
+      "kommunenummer": "4211",
+      "kommune": "Gjerstad",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 600300,
+      "samlet_inntekt_median_kr": 719400,
+      "antall_husholdninger": 1210
+    },
+    {
+      "kommunenummer": "1859",
+      "kommune": "Flakstad",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 600300,
+      "samlet_inntekt_median_kr": 744100,
+      "antall_husholdninger": 618
+    },
+    {
+      "kommunenummer": "3324",
+      "kommune": "Gol",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 599900,
+      "samlet_inntekt_median_kr": 762100,
+      "antall_husholdninger": 2458
+    },
+    {
+      "kommunenummer": "3451",
+      "kommune": "Nord-Aurdal",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 597600,
+      "samlet_inntekt_median_kr": 745500,
+      "antall_husholdninger": 3223
+    },
+    {
+      "kommunenummer": "4646",
+      "kommune": "Fjaler",
+      "fylke": "Vestland",
+      "inntekt_etter_skatt_median_kr": 597600,
+      "samlet_inntekt_median_kr": 745500,
+      "antall_husholdninger": 1309
+    },
+    {
+      "kommunenummer": "1868",
+      "kommune": "Øksnes",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 597200,
+      "samlet_inntekt_median_kr": 735500,
+      "antall_husholdninger": 2336
+    },
+    {
+      "kommunenummer": "3336",
+      "kommune": "Rollag",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 596100,
+      "samlet_inntekt_median_kr": 721000,
+      "antall_husholdninger": 696
+    },
+    {
+      "kommunenummer": "1856",
+      "kommune": "Røst",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 595300,
+      "samlet_inntekt_median_kr": 769900,
+      "antall_husholdninger": 250
+    },
+    {
+      "kommunenummer": "5636",
+      "kommune": "Unjárga - Nesseby",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 594400,
+      "samlet_inntekt_median_kr": 728500,
+      "antall_husholdninger": 442
+    },
+    {
+      "kommunenummer": "5546",
+      "kommune": "Kvænangen",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 594000,
+      "samlet_inntekt_median_kr": 689200,
+      "antall_husholdninger": 577
+    },
+    {
+      "kommunenummer": "5522",
+      "kommune": "Salangen",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 592900,
+      "samlet_inntekt_median_kr": 752900,
+      "antall_husholdninger": 1023
+    },
+    {
+      "kommunenummer": "5632",
+      "kommune": "Båtsfjord",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 592700,
+      "samlet_inntekt_median_kr": 707700,
+      "antall_husholdninger": 1066
+    },
+    {
+      "kommunenummer": "5540",
+      "kommune": "Gáivuotna - Kåfjord - Kaivuono",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 591800,
+      "samlet_inntekt_median_kr": 699400,
+      "antall_husholdninger": 974
+    },
+    {
+      "kommunenummer": "3448",
+      "kommune": "Nordre Land",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 591700,
+      "samlet_inntekt_median_kr": 715900,
+      "antall_husholdninger": 3209
+    },
+    {
+      "kommunenummer": "3422",
+      "kommune": "Åmot",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 591000,
+      "samlet_inntekt_median_kr": 726000,
+      "antall_husholdninger": 2204
+    },
+    {
+      "kommunenummer": "1811",
+      "kommune": "Bindal",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 591000,
+      "samlet_inntekt_median_kr": 716100,
+      "antall_husholdninger": 663
+    },
+    {
+      "kommunenummer": "3318",
+      "kommune": "Krødsherad",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 590500,
+      "samlet_inntekt_median_kr": 735700,
+      "antall_husholdninger": 1112
+    },
+    {
+      "kommunenummer": "3431",
+      "kommune": "Dovre",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 588400,
+      "samlet_inntekt_median_kr": 730500,
+      "antall_husholdninger": 1251
+    },
+    {
+      "kommunenummer": "4222",
+      "kommune": "Bykle",
+      "fylke": "Agder",
+      "inntekt_etter_skatt_median_kr": 588400,
+      "samlet_inntekt_median_kr": 780000,
+      "antall_husholdninger": 521
+    },
+    {
+      "kommunenummer": "5034",
+      "kommune": "Meråker",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 586600,
+      "samlet_inntekt_median_kr": 706900,
+      "antall_husholdninger": 1192
+    },
+    {
+      "kommunenummer": "1851",
+      "kommune": "Lødingen",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 584000,
+      "samlet_inntekt_median_kr": 725300,
+      "antall_husholdninger": 1029
+    },
+    {
+      "kommunenummer": "3449",
+      "kommune": "Sør-Aurdal",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 583200,
+      "samlet_inntekt_median_kr": 716200,
+      "antall_husholdninger": 1416
+    },
+    {
+      "kommunenummer": "5044",
+      "kommune": "Namsskogan",
+      "fylke": "Trøndelag - Trööndelage",
+      "inntekt_etter_skatt_median_kr": 580800,
+      "samlet_inntekt_median_kr": 695300,
+      "antall_husholdninger": 398
+    },
+    {
+      "kommunenummer": "3418",
+      "kommune": "Åsnes",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 580400,
+      "samlet_inntekt_median_kr": 701000,
+      "antall_husholdninger": 3754
+    },
+    {
+      "kommunenummer": "5516",
+      "kommune": "Gratangen - Rivtták",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 579400,
+      "samlet_inntekt_median_kr": 714200,
+      "antall_husholdninger": 543
+    },
+    {
+      "kommunenummer": "3421",
+      "kommune": "Trysil",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 578300,
+      "samlet_inntekt_median_kr": 708700,
+      "antall_husholdninger": 3291
+    },
+    {
+      "kommunenummer": "3416",
+      "kommune": "Eidskog",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 576100,
+      "samlet_inntekt_median_kr": 691100,
+      "antall_husholdninger": 3096
+    },
+    {
+      "kommunenummer": "5618",
+      "kommune": "Måsøy",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 571700,
+      "samlet_inntekt_median_kr": 691600,
+      "antall_husholdninger": 602
+    },
+    {
+      "kommunenummer": "3417",
+      "kommune": "Grue",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 570400,
+      "samlet_inntekt_median_kr": 686400,
+      "antall_husholdninger": 2378
+    },
+    {
+      "kommunenummer": "3419",
+      "kommune": "Våler (Innlandet)",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 568200,
+      "samlet_inntekt_median_kr": 685800,
+      "antall_husholdninger": 1844
+    },
+    {
+      "kommunenummer": "3320",
+      "kommune": "Flå",
+      "fylke": "Buskerud",
+      "inntekt_etter_skatt_median_kr": 565200,
+      "samlet_inntekt_median_kr": 725100,
+      "antall_husholdninger": 575
+    },
+    {
+      "kommunenummer": "1867",
+      "kommune": "Bø",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 563600,
+      "samlet_inntekt_median_kr": 685900,
+      "antall_husholdninger": 1356
+    },
+    {
+      "kommunenummer": "5514",
+      "kommune": "Ibestad",
+      "fylke": "Troms - Romsa - Tromssa",
+      "inntekt_etter_skatt_median_kr": 563300,
+      "samlet_inntekt_median_kr": 698300,
+      "antall_husholdninger": 691
+    },
+    {
+      "kommunenummer": "5630",
+      "kommune": "Berlevåg",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 560900,
+      "samlet_inntekt_median_kr": 666000,
+      "antall_husholdninger": 482
+    },
+    {
+      "kommunenummer": "1835",
+      "kommune": "Træna",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 559500,
+      "samlet_inntekt_median_kr": 702000,
+      "antall_husholdninger": 243
+    },
+    {
+      "kommunenummer": "1839",
+      "kommune": "Beiarn",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 559300,
+      "samlet_inntekt_median_kr": 661400,
+      "antall_husholdninger": 527
+    },
+    {
+      "kommunenummer": "5616",
+      "kommune": "Hasvik",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 550400,
+      "samlet_inntekt_median_kr": 656600,
+      "antall_husholdninger": 520
+    },
+    {
+      "kommunenummer": "5624",
+      "kommune": "Lebesby",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 549900,
+      "samlet_inntekt_median_kr": 673000,
+      "antall_husholdninger": 657
+    },
+    {
+      "kommunenummer": "3450",
+      "kommune": "Etnedal",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 544500,
+      "samlet_inntekt_median_kr": 661800,
+      "antall_husholdninger": 644
+    },
+    {
+      "kommunenummer": "5614",
+      "kommune": "Loppa",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 544000,
+      "samlet_inntekt_median_kr": 622300,
+      "antall_husholdninger": 480
+    },
+    {
+      "kommunenummer": "1857",
+      "kommune": "Værøy",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 527400,
+      "samlet_inntekt_median_kr": 650500,
+      "antall_husholdninger": 365
+    },
+    {
+      "kommunenummer": "5634",
+      "kommune": "Vardø",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 527000,
+      "samlet_inntekt_median_kr": 631100,
+      "antall_husholdninger": 1110
+    },
+    {
+      "kommunenummer": "3424",
+      "kommune": "Rendalen",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 522200,
+      "samlet_inntekt_median_kr": 643700,
+      "antall_husholdninger": 960
+    },
+    {
+      "kommunenummer": "3423",
+      "kommune": "Stor-Elvdal",
+      "fylke": "Innlandet",
+      "inntekt_etter_skatt_median_kr": 521800,
+      "samlet_inntekt_median_kr": 652100,
+      "antall_husholdninger": 1251
+    },
+    {
+      "kommunenummer": "1874",
+      "kommune": "Moskenes",
+      "fylke": "Nordland - Nordlánnda",
+      "inntekt_etter_skatt_median_kr": 520900,
+      "samlet_inntekt_median_kr": 651400,
+      "antall_husholdninger": 531
+    },
+    {
+      "kommunenummer": "5626",
+      "kommune": "Gamvik",
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "inntekt_etter_skatt_median_kr": 503600,
+      "samlet_inntekt_median_kr": 603100,
+      "antall_husholdninger": 577
+    }
+  ],
+  "meta": {
+    "title": "Medianinntekt etter skatt for husholdninger per kommune (2024) - Free Download",
+    "description": "Median samlet inntekt og median inntekt etter skatt (kr) for alle husholdninger i hver norsk kommune i 2024, med antall husholdninger og fylke. Kilde: Statistisk sentralbyrå (SSB), tabell 06944. Contains 357 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Medianinntekt etter skatt for husholdninger per kommune (2024) | ListBase",
+    "seo_description": "Download Medianinntekt etter skatt for husholdninger per kommune (2024) — 357 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 357 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/06944"
+    ]
+  }
+}
