@@ -1,12 +1,12 @@
 {
   "lang": "no",
-  "generated": "2026-12-04T02:27:24.993Z",
-  "total_datasets": 544,
-  "total_records": 1212228,
+  "generated": "2026-12-04T02:27:33.824Z",
+  "total_datasets": 545,
+  "total_records": 1212362,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -125,6 +125,30 @@
         "xlsx": {
           "name": "no-avvirkning-industrivirke-per-fylke-2025_NO.xlsx",
           "size": 7352
+        }
+      }
+    },
+    {
+      "id": "no-felte-elg-og-hjort-per-jaktar",
+      "name": "Felte elg og hjort i Norge per jaktår (1892–2026)",
+      "category": "agriculture",
+      "record_count": 134,
+      "columns": [
+        "jaktar",
+        "felte_elg",
+        "felte_hjort"
+      ],
+      "source": "https://www.ssb.no/statbank/table/06036",
+      "updated": "2026-12",
+      "size": 14070,
+      "files": {
+        "csv": {
+          "name": "no-felte-elg-og-hjort-per-jaktar_NO.csv",
+          "size": 3522
+        },
+        "xlsx": {
+          "name": "no-felte-elg-og-hjort-per-jaktar_NO.xlsx",
+          "size": 10080
         }
       }
     },
