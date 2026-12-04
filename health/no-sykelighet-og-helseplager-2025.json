@@ -1,0 +1,286 @@
+{
+  "id": "no-sykelighet-og-helseplager-2025",
+  "name": "Selvrapportert helse og sykdom i befolkningen (2025)",
+  "title": "Selvrapportert helse og sykdom i befolkningen (2025)",
+  "description": "Andel personer 16 år og eldre i Norge som oppgir god eller dårlig helse, tannhelse, langvarig sykdom, begrensninger i hverdagsaktiviteter og ulike sykdommer og plager siste 12 måneder (astma, KOLS, hjerteinfarkt, høyt blodtrykk, diabetes m.m.) i 2025, fordelt på kjønn og aldersgrupper, med sammenligning mot 2015. Kilde: SSB, levekårsundersøkelsen om helse, tabell 11190.",
+  "category": "health",
+  "source": "https://www.ssb.no/statbank/table/11190",
+  "source_url": "https://www.ssb.no/statbank/table/11190",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "helseindikator",
+      "label": "Helseindikator",
+      "type": "string"
+    },
+    {
+      "key": "alle_2025_pct",
+      "label": "Alle 2025 Pct",
+      "type": "number"
+    },
+    {
+      "key": "menn_2025_pct",
+      "label": "Menn 2025 Pct",
+      "type": "number"
+    },
+    {
+      "key": "kvinner_2025_pct",
+      "label": "Kvinner 2025 Pct",
+      "type": "number"
+    },
+    {
+      "key": "alder_16_24_2025_pct",
+      "label": "Alder 16 24 2025 Pct",
+      "type": "number"
+    },
+    {
+      "key": "alder_67_pluss_2025_pct",
+      "label": "Alder 67 Pluss 2025 Pct",
+      "type": "number"
+    },
+    {
+      "key": "alle_2015_pct",
+      "label": "Alle 2015 Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "helseindikator": "Svært god eller god helse",
+      "alle_2025_pct": 76,
+      "menn_2025_pct": 78,
+      "kvinner_2025_pct": 74,
+      "alder_16_24_2025_pct": 85,
+      "alder_67_pluss_2025_pct": 69,
+      "alle_2015_pct": 80
+    },
+    {
+      "helseindikator": "Dårlig eller svært dårlig helse",
+      "alle_2025_pct": 8,
+      "menn_2025_pct": 7,
+      "kvinner_2025_pct": 9,
+      "alder_16_24_2025_pct": 1,
+      "alder_67_pluss_2025_pct": 10,
+      "alle_2015_pct": 7
+    },
+    {
+      "helseindikator": "Store begrensninger i å utføre alminnelige hverdagsaktiviteter",
+      "alle_2025_pct": 7,
+      "menn_2025_pct": 6,
+      "kvinner_2025_pct": 8,
+      "alder_16_24_2025_pct": 2,
+      "alder_67_pluss_2025_pct": 9,
+      "alle_2015_pct": 6
+    },
+    {
+      "helseindikator": "Noen begrensninger i å utføre alminnelige hverdagsaktiviteter",
+      "alle_2025_pct": 23,
+      "menn_2025_pct": 20,
+      "kvinner_2025_pct": 27,
+      "alder_16_24_2025_pct": 13,
+      "alder_67_pluss_2025_pct": 31,
+      "alle_2015_pct": 11
+    },
+    {
+      "helseindikator": "Svært god eller god tannhelse",
+      "alle_2025_pct": 77,
+      "menn_2025_pct": 75,
+      "kvinner_2025_pct": 80,
+      "alder_16_24_2025_pct": 82,
+      "alder_67_pluss_2025_pct": 77,
+      "alle_2015_pct": 77
+    },
+    {
+      "helseindikator": "Dårlig eller svært dårlig tannhelse",
+      "alle_2025_pct": 7,
+      "menn_2025_pct": 8,
+      "kvinner_2025_pct": 5,
+      "alder_16_24_2025_pct": 4,
+      "alder_67_pluss_2025_pct": 7,
+      "alle_2015_pct": 7
+    },
+    {
+      "helseindikator": "Langvarig sykdom eller helseproblemer",
+      "alle_2025_pct": 42,
+      "menn_2025_pct": 37,
+      "kvinner_2025_pct": 47,
+      "alder_16_24_2025_pct": 23,
+      "alder_67_pluss_2025_pct": 54,
+      "alle_2015_pct": 34
+    },
+    {
+      "helseindikator": "Astma siste 12 md.",
+      "alle_2025_pct": 9,
+      "menn_2025_pct": 8,
+      "kvinner_2025_pct": 10,
+      "alder_16_24_2025_pct": 8,
+      "alder_67_pluss_2025_pct": 9,
+      "alle_2015_pct": 7
+    },
+    {
+      "helseindikator": "Bronkitt, KOLS, emfysem siste 12 md.",
+      "alle_2025_pct": 3,
+      "menn_2025_pct": 3,
+      "kvinner_2025_pct": 3,
+      "alder_16_24_2025_pct": 0,
+      "alder_67_pluss_2025_pct": 7,
+      "alle_2015_pct": 3
+    },
+    {
+      "helseindikator": "Hjerteinfarkt, plager etter hjerteinfarkt siste 12 md.",
+      "alle_2025_pct": 1,
+      "menn_2025_pct": 1,
+      "kvinner_2025_pct": 1,
+      "alder_16_24_2025_pct": 0,
+      "alder_67_pluss_2025_pct": 3,
+      "alle_2015_pct": 2
+    },
+    {
+      "helseindikator": "Angina, hjertekramper siste 12 md.",
+      "alle_2025_pct": 4,
+      "menn_2025_pct": 4,
+      "kvinner_2025_pct": 3,
+      "alder_16_24_2025_pct": 1,
+      "alder_67_pluss_2025_pct": 10,
+      "alle_2015_pct": 2
+    },
+    {
+      "helseindikator": "Høyt blodtrykk siste 12 md.",
+      "alle_2025_pct": 18,
+      "menn_2025_pct": 19,
+      "kvinner_2025_pct": 17,
+      "alder_16_24_2025_pct": 1,
+      "alder_67_pluss_2025_pct": 41,
+      "alle_2015_pct": 13
+    },
+    {
+      "helseindikator": "Hjerneslag, plager etter slag siste 12 md.",
+      "alle_2025_pct": 1,
+      "menn_2025_pct": 1,
+      "kvinner_2025_pct": 1,
+      "alder_16_24_2025_pct": 0,
+      "alder_67_pluss_2025_pct": 2,
+      "alle_2015_pct": 1
+    },
+    {
+      "helseindikator": "Slitasjegikt, artrose siste 12 md.",
+      "alle_2025_pct": 16,
+      "menn_2025_pct": 12,
+      "kvinner_2025_pct": 21,
+      "alder_16_24_2025_pct": 0,
+      "alder_67_pluss_2025_pct": 39,
+      "alle_2015_pct": 10
+    },
+    {
+      "helseindikator": "Rygglidelser, isjias, lumbago, prolaps siste 12 md.",
+      "alle_2025_pct": 16,
+      "menn_2025_pct": 16,
+      "kvinner_2025_pct": 16,
+      "alder_16_24_2025_pct": 5,
+      "alder_67_pluss_2025_pct": 24,
+      "alle_2015_pct": 14
+    },
+    {
+      "helseindikator": "Nakkelidelser siste 12 md.",
+      "alle_2025_pct": 14,
+      "menn_2025_pct": 11,
+      "kvinner_2025_pct": 17,
+      "alder_16_24_2025_pct": 4,
+      "alder_67_pluss_2025_pct": 17,
+      "alle_2015_pct": 10
+    },
+    {
+      "helseindikator": "Diabetes (diabetes 1+2) siste 12 md.",
+      "alle_2025_pct": 6,
+      "menn_2025_pct": 7,
+      "kvinner_2025_pct": 4,
+      "alder_16_24_2025_pct": 1,
+      "alder_67_pluss_2025_pct": 12,
+      "alle_2015_pct": 4
+    },
+    {
+      "helseindikator": "Pollenallergi, høysnue, matallergi siste 12 md.",
+      "alle_2025_pct": 28,
+      "menn_2025_pct": 25,
+      "kvinner_2025_pct": 31,
+      "alder_16_24_2025_pct": 34,
+      "alder_67_pluss_2025_pct": 21,
+      "alle_2015_pct": 19
+    },
+    {
+      "helseindikator": "Urininkontinens siste 12 md.",
+      "alle_2025_pct": 5,
+      "menn_2025_pct": 4,
+      "kvinner_2025_pct": 7,
+      "alder_16_24_2025_pct": 0,
+      "alder_67_pluss_2025_pct": 15,
+      "alle_2015_pct": 2
+    },
+    {
+      "helseindikator": "Kronisk nyresvikt siste 12 md.",
+      "alle_2025_pct": 1,
+      "menn_2025_pct": 1,
+      "kvinner_2025_pct": 1,
+      "alder_16_24_2025_pct": 0,
+      "alder_67_pluss_2025_pct": 2,
+      "alle_2015_pct": 0
+    },
+    {
+      "helseindikator": "Høyt kolesterol siste 12 md.",
+      "alle_2025_pct": 14,
+      "menn_2025_pct": 15,
+      "kvinner_2025_pct": 12,
+      "alder_16_24_2025_pct": 1,
+      "alder_67_pluss_2025_pct": 31,
+      "alle_2015_pct": ""
+    },
+    {
+      "helseindikator": "Ondartet kreft siste 12 md. (2015, 2025-)",
+      "alle_2025_pct": 2,
+      "menn_2025_pct": 2,
+      "kvinner_2025_pct": 2,
+      "alder_16_24_2025_pct": 0,
+      "alder_67_pluss_2025_pct": 6,
+      "alle_2015_pct": 1
+    },
+    {
+      "helseindikator": "Deprimert siste 12 md.",
+      "alle_2025_pct": 12,
+      "menn_2025_pct": 10,
+      "kvinner_2025_pct": 15,
+      "alder_16_24_2025_pct": 11,
+      "alder_67_pluss_2025_pct": 9,
+      "alle_2015_pct": 7
+    },
+    {
+      "helseindikator": "Skadet i hjemme- eller fritidsulykke siste 12 mnd.",
+      "alle_2025_pct": 11,
+      "menn_2025_pct": 11,
+      "kvinner_2025_pct": 10,
+      "alder_16_24_2025_pct": 18,
+      "alder_67_pluss_2025_pct": 10,
+      "alle_2015_pct": 7
+    },
+    {
+      "helseindikator": "Fravær fra arbeid på grunn av helseproblemer",
+      "alle_2025_pct": 38,
+      "menn_2025_pct": 36,
+      "kvinner_2025_pct": 40,
+      "alder_16_24_2025_pct": 32,
+      "alder_67_pluss_2025_pct": 3,
+      "alle_2015_pct": 41
+    }
+  ],
+  "meta": {
+    "title": "Selvrapportert helse og sykdom i befolkningen (2025) - Free Download",
+    "description": "Andel personer 16 år og eldre i Norge som oppgir god eller dårlig helse, tannhelse, langvarig sykdom, begrensninger i hverdagsaktiviteter og ulike sykdommer og plager siste 12 måneder (astma, KOLS, hjerteinfarkt, høyt blodtrykk, diabetes m.m.) i 2025, fordelt på kjønn og aldersgrupper, med sammenligning mot 2015. Kilde: SSB, levekårsundersøkelsen om helse, tabell 11190. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Selvrapportert helse og sykdom i befolkningen (2025) | ListBase",
+    "seo_description": "Download Selvrapportert helse og sykdom i befolkningen (2025) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/11190"
+    ]
+  }
+}

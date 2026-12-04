@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-04T02:27:33.824Z",
-  "total_datasets": 545,
-  "total_records": 1212362,
+  "generated": "2026-12-04T02:27:41.906Z",
+  "total_datasets": 546,
+  "total_records": 1212387,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -5580,6 +5580,34 @@
         "xlsx": {
           "name": "no-sykehus_NO.xlsx",
           "size": 11643
+        }
+      }
+    },
+    {
+      "id": "no-sykelighet-og-helseplager-2025",
+      "name": "Selvrapportert helse og sykdom i befolkningen (2025)",
+      "category": "health",
+      "record_count": 25,
+      "columns": [
+        "helseindikator",
+        "alle_2025_pct",
+        "menn_2025_pct",
+        "kvinner_2025_pct",
+        "alder_16_24_2025_pct",
+        "alder_67_pluss_2025_pct",
+        "alle_2015_pct"
+      ],
+      "source": "https://www.ssb.no/statbank/table/11190",
+      "updated": "2026-12",
+      "size": 8940,
+      "files": {
+        "csv": {
+          "name": "no-sykelighet-og-helseplager-2025_NO.csv",
+          "size": 1827
+        },
+        "xlsx": {
+          "name": "no-sykelighet-og-helseplager-2025_NO.xlsx",
+          "size": 8036
         }
       }
     },
