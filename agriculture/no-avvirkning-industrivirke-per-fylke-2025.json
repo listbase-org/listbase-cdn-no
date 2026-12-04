@@ -1,0 +1,163 @@
+{
+  "id": "no-avvirkning-industrivirke-per-fylke-2025",
+  "name": "Avvirkning av industrivirke for salg per fylke (2025)",
+  "title": "Avvirkning av industrivirke for salg per fylke (2025)",
+  "description": "Avvirket kvantum industrivirke for salg i 2025 per fylke og for hele landet, fordelt på gran, furu og lauvtre (1 000 m³), med samlet kvantum. Kilde: SSB, skogstatistikk, tabell 07412 (endelige tall).",
+  "category": "agriculture",
+  "source": "https://www.ssb.no/statbank/table/07412",
+  "source_url": "https://www.ssb.no/statbank/table/07412",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "fylke",
+      "label": "Fylke",
+      "type": "string"
+    },
+    {
+      "key": "gran_1000m3",
+      "label": "Gran 1000m3",
+      "type": "number"
+    },
+    {
+      "key": "furu_1000m3",
+      "label": "Furu 1000m3",
+      "type": "number"
+    },
+    {
+      "key": "lauv_1000m3",
+      "label": "Lauv 1000m3",
+      "type": "number"
+    },
+    {
+      "key": "i_alt_1000m3",
+      "label": "I Alt 1000m3",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "fylke": "Hele landet",
+      "gran_1000m3": 9357,
+      "furu_1000m3": 3138,
+      "lauv_1000m3": 320,
+      "i_alt_1000m3": 12815
+    },
+    {
+      "fylke": "Østfold",
+      "gran_1000m3": 473,
+      "furu_1000m3": 186,
+      "lauv_1000m3": 23,
+      "i_alt_1000m3": 682
+    },
+    {
+      "fylke": "Akershus",
+      "gran_1000m3": 859,
+      "furu_1000m3": 264,
+      "lauv_1000m3": 42,
+      "i_alt_1000m3": 1165
+    },
+    {
+      "fylke": "Oslo - Oslove",
+      "gran_1000m3": 60,
+      "furu_1000m3": 2,
+      "lauv_1000m3": 1,
+      "i_alt_1000m3": 63
+    },
+    {
+      "fylke": "Innlandet",
+      "gran_1000m3": 3488,
+      "furu_1000m3": 1379,
+      "lauv_1000m3": 133,
+      "i_alt_1000m3": 5000
+    },
+    {
+      "fylke": "Buskerud",
+      "gran_1000m3": 803,
+      "furu_1000m3": 478,
+      "lauv_1000m3": 55,
+      "i_alt_1000m3": 1336
+    },
+    {
+      "fylke": "Vestfold",
+      "gran_1000m3": 261,
+      "furu_1000m3": 18,
+      "lauv_1000m3": 10,
+      "i_alt_1000m3": 289
+    },
+    {
+      "fylke": "Telemark",
+      "gran_1000m3": 500,
+      "furu_1000m3": 286,
+      "lauv_1000m3": 10,
+      "i_alt_1000m3": 796
+    },
+    {
+      "fylke": "Agder",
+      "gran_1000m3": 688,
+      "furu_1000m3": 372,
+      "lauv_1000m3": 12,
+      "i_alt_1000m3": 1072
+    },
+    {
+      "fylke": "Rogaland",
+      "gran_1000m3": 137,
+      "furu_1000m3": 18,
+      "lauv_1000m3": 0,
+      "i_alt_1000m3": 155
+    },
+    {
+      "fylke": "Vestland",
+      "gran_1000m3": 565,
+      "furu_1000m3": 24,
+      "lauv_1000m3": 0,
+      "i_alt_1000m3": 589
+    },
+    {
+      "fylke": "Møre og Romsdal",
+      "gran_1000m3": 277,
+      "furu_1000m3": 23,
+      "lauv_1000m3": 1,
+      "i_alt_1000m3": 301
+    },
+    {
+      "fylke": "Trøndelag - Trööndelage",
+      "gran_1000m3": 1039,
+      "furu_1000m3": 77,
+      "lauv_1000m3": 24,
+      "i_alt_1000m3": 1140
+    },
+    {
+      "fylke": "Nordland - Nordlánnda",
+      "gran_1000m3": 197,
+      "furu_1000m3": 1,
+      "lauv_1000m3": 8,
+      "i_alt_1000m3": 206
+    },
+    {
+      "fylke": "Troms - Romsa - Tromssa",
+      "gran_1000m3": 12,
+      "furu_1000m3": 5,
+      "lauv_1000m3": 1,
+      "i_alt_1000m3": 18
+    },
+    {
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "gran_1000m3": 0,
+      "furu_1000m3": 5,
+      "lauv_1000m3": 0,
+      "i_alt_1000m3": 5
+    }
+  ],
+  "meta": {
+    "title": "Avvirkning av industrivirke for salg per fylke (2025) - Free Download",
+    "description": "Avvirket kvantum industrivirke for salg i 2025 per fylke og for hele landet, fordelt på gran, furu og lauvtre (1 000 m³), med samlet kvantum. Kilde: SSB, skogstatistikk, tabell 07412 (endelige tall). Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Avvirkning av industrivirke for salg per fylke (2025) | ListBase",
+    "seo_description": "Download Avvirkning av industrivirke for salg per fylke (2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/07412"
+    ]
+  }
+}

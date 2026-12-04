@@ -1,12 +1,12 @@
 {
   "lang": "no",
-  "generated": "2026-12-03T02:25:54.850Z",
-  "total_datasets": 543,
-  "total_records": 1212212,
+  "generated": "2026-12-04T02:27:24.993Z",
+  "total_datasets": 544,
+  "total_records": 1212228,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -102,6 +102,32 @@
     }
   ],
   "datasets": [
+    {
+      "id": "no-avvirkning-industrivirke-per-fylke-2025",
+      "name": "Avvirkning av industrivirke for salg per fylke (2025)",
+      "category": "agriculture",
+      "record_count": 16,
+      "columns": [
+        "fylke",
+        "gran_1000m3",
+        "furu_1000m3",
+        "lauv_1000m3",
+        "i_alt_1000m3"
+      ],
+      "source": "https://www.ssb.no/statbank/table/07412",
+      "updated": "2026-12",
+      "size": 4274,
+      "files": {
+        "csv": {
+          "name": "no-avvirkning-industrivirke-per-fylke-2025_NO.csv",
+          "size": 683
+        },
+        "xlsx": {
+          "name": "no-avvirkning-industrivirke-per-fylke-2025_NO.xlsx",
+          "size": 7352
+        }
+      }
+    },
     {
       "id": "no-fylker-etter-jordbruksareal",
       "name": "Norske fylker etter jordbruksareal",
