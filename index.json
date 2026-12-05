@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-04T02:27:41.906Z",
-  "total_datasets": 546,
-  "total_records": 1212387,
+  "generated": "2026-12-05T02:27:11.941Z",
+  "total_datasets": 547,
+  "total_records": 1212596,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -13775,6 +13775,31 @@
         "xlsx": {
           "name": "no-eliteserien-tilskuertall_NO.xlsx",
           "size": 7697
+        }
+      }
+    },
+    {
+      "id": "no-holmenkollmedaljen-vinnere",
+      "name": "Vinnere av Holmenkollmedaljen",
+      "category": "sports",
+      "record_count": 209,
+      "columns": [
+        "aar",
+        "navn",
+        "klubb_nasjonalitet",
+        "gren"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Holmenkollmedaljen",
+      "updated": "2026-12",
+      "size": 30118,
+      "files": {
+        "csv": {
+          "name": "no-holmenkollmedaljen-vinnere_NO.csv",
+          "size": 11163
+        },
+        "xlsx": {
+          "name": "no-holmenkollmedaljen-vinnere_NO.xlsx",
+          "size": 14116
         }
       }
     },
