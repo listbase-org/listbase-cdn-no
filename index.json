@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-05T02:27:11.941Z",
-  "total_datasets": 547,
-  "total_records": 1212596,
+  "generated": "2026-12-05T02:27:20.812Z",
+  "total_datasets": 548,
+  "total_records": 1212711,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -5842,6 +5842,31 @@
         "xlsx": {
           "name": "no-norges-konger_NO.xlsx",
           "size": 12830
+        }
+      }
+    },
+    {
+      "id": "no-norske-byer-etter-grunnleggelse",
+      "name": "Norske byer etter grunnleggelse og bystatus",
+      "category": "history",
+      "record_count": 115,
+      "columns": [
+        "aarstall",
+        "by",
+        "kommune_og_fylke",
+        "kommentar"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Liste_over_norske_byer_regnet_etter_grunnleggelse",
+      "updated": "2026-12",
+      "size": 28083,
+      "files": {
+        "csv": {
+          "name": "no-norske-byer-etter-grunnleggelse_NO.csv",
+          "size": 15799
+        },
+        "xlsx": {
+          "name": "no-norske-byer-etter-grunnleggelse_NO.xlsx",
+          "size": 14729
         }
       }
     },
