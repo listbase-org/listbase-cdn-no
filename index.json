@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-06T02:31:44.233Z",
-  "total_datasets": 550,
-  "total_records": 1212737,
+  "generated": "2026-12-06T02:31:54.125Z",
+  "total_datasets": 551,
+  "total_records": 1212757,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -3720,6 +3720,35 @@
         "xlsx": {
           "name": "no-eksport-av-fisk-etter-fiskeslag_NO.xlsx",
           "size": 13086
+        }
+      }
+    },
+    {
+      "id": "no-matutgifter-per-husholdning-etter-varegruppe-2022",
+      "name": "Utgifter til mat og drikke per husholdning etter varegruppe og husholdningstype (2022)",
+      "category": "food",
+      "record_count": 20,
+      "columns": [
+        "varegruppe",
+        "coicop",
+        "kr_alle_husholdninger",
+        "kr_aleneboende",
+        "kr_par_uten_barn",
+        "kr_par_med_barn_0_6",
+        "kr_par_med_barn_7_19",
+        "kr_enslig_forsorger"
+      ],
+      "source": "https://www.ssb.no/statbank/table/14152",
+      "updated": "2026-12",
+      "size": 8227,
+      "files": {
+        "csv": {
+          "name": "no-matutgifter-per-husholdning-etter-varegruppe-2022_NO.csv",
+          "size": 1626
+        },
+        "xlsx": {
+          "name": "no-matutgifter-per-husholdning-etter-varegruppe-2022_NO.xlsx",
+          "size": 8110
         }
       }
     },

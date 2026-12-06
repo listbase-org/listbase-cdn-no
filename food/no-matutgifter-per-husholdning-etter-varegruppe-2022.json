@@ -1,0 +1,266 @@
+{
+  "id": "no-matutgifter-per-husholdning-etter-varegruppe-2022",
+  "name": "Utgifter til mat og drikke per husholdning etter varegruppe og husholdningstype (2022)",
+  "title": "Utgifter til mat og drikke per husholdning etter varegruppe og husholdningstype (2022)",
+  "description": "Gjennomsnittlig årlig utgift i kroner per husholdning til matvarer, alkoholfrie og alkoholholdige drikkevarer i 2022, fordelt på varegrupper (COICOP) og husholdningstyper. Kilde: SSB, forbruksundersøkelsen, tabell 14152.",
+  "category": "food",
+  "source": "https://www.ssb.no/statbank/table/14152",
+  "source_url": "https://www.ssb.no/statbank/table/14152",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "varegruppe",
+      "label": "Varegruppe",
+      "type": "string"
+    },
+    {
+      "key": "coicop",
+      "label": "Coicop",
+      "type": "string"
+    },
+    {
+      "key": "kr_alle_husholdninger",
+      "label": "Kr Alle Husholdninger",
+      "type": "number"
+    },
+    {
+      "key": "kr_aleneboende",
+      "label": "Kr Aleneboende",
+      "type": "number"
+    },
+    {
+      "key": "kr_par_uten_barn",
+      "label": "Kr Par Uten Barn",
+      "type": "number"
+    },
+    {
+      "key": "kr_par_med_barn_0_6",
+      "label": "Kr Par Med Barn 0 6",
+      "type": "number"
+    },
+    {
+      "key": "kr_par_med_barn_7_19",
+      "label": "Kr Par Med Barn 7 19",
+      "type": "number"
+    },
+    {
+      "key": "kr_enslig_forsorger",
+      "label": "Kr Enslig Forsorger",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "varegruppe": "Brød og kornprodukter",
+      "coicop": "01.1.1",
+      "kr_alle_husholdninger": 7987,
+      "kr_aleneboende": 4794,
+      "kr_par_uten_barn": 8338,
+      "kr_par_med_barn_0_6": 12552,
+      "kr_par_med_barn_7_19": 14093,
+      "kr_enslig_forsorger": 7979
+    },
+    {
+      "varegruppe": "Kjøtt",
+      "coicop": "01.1.2",
+      "kr_alle_husholdninger": 11764,
+      "kr_aleneboende": 6302,
+      "kr_par_uten_barn": 13844,
+      "kr_par_med_barn_0_6": 16375,
+      "kr_par_med_barn_7_19": 20604,
+      "kr_enslig_forsorger": 11106
+    },
+    {
+      "varegruppe": "Fisk og annen sjømat",
+      "coicop": "01.1.3",
+      "kr_alle_husholdninger": 3634,
+      "kr_aleneboende": 2338,
+      "kr_par_uten_barn": 4795,
+      "kr_par_med_barn_0_6": 4238,
+      "kr_par_med_barn_7_19": 5340,
+      "kr_enslig_forsorger": 2281
+    },
+    {
+      "varegruppe": "Melk, ost, egg og andre meieriprodukter",
+      "coicop": "01.1.4",
+      "kr_alle_husholdninger": 9710,
+      "kr_aleneboende": 5825,
+      "kr_par_uten_barn": 10476,
+      "kr_par_med_barn_0_6": 15312,
+      "kr_par_med_barn_7_19": 16743,
+      "kr_enslig_forsorger": 10020
+    },
+    {
+      "varegruppe": "Oljer og fett",
+      "coicop": "01.1.5",
+      "kr_alle_husholdninger": 1336,
+      "kr_aleneboende": 766,
+      "kr_par_uten_barn": 1688,
+      "kr_par_med_barn_0_6": 1868,
+      "kr_par_med_barn_7_19": 2106,
+      "kr_enslig_forsorger": 1157
+    },
+    {
+      "varegruppe": "Frukt og nøtter",
+      "coicop": "01.1.6",
+      "kr_alle_husholdninger": 4829,
+      "kr_aleneboende": 3057,
+      "kr_par_uten_barn": 5461,
+      "kr_par_med_barn_0_6": 6836,
+      "kr_par_med_barn_7_19": 7936,
+      "kr_enslig_forsorger": 4850
+    },
+    {
+      "varegruppe": "Grønnsaker og belgfrukter",
+      "coicop": "01.1.7",
+      "kr_alle_husholdninger": 7340,
+      "kr_aleneboende": 4438,
+      "kr_par_uten_barn": 8311,
+      "kr_par_med_barn_0_6": 10129,
+      "kr_par_med_barn_7_19": 12397,
+      "kr_enslig_forsorger": 6747
+    },
+    {
+      "varegruppe": "Sukker, syltetøy, honning, sjokolade og sukkervarer",
+      "coicop": "01.1.8",
+      "kr_alle_husholdninger": 6029,
+      "kr_aleneboende": 3548,
+      "kr_par_uten_barn": 6128,
+      "kr_par_med_barn_0_6": 8954,
+      "kr_par_med_barn_7_19": 11971,
+      "kr_enslig_forsorger": 7052
+    },
+    {
+      "varegruppe": "Ferdigretter, krydder og andre matvarer",
+      "coicop": "01.1.9",
+      "kr_alle_husholdninger": 6110,
+      "kr_aleneboende": 4267,
+      "kr_par_uten_barn": 6013,
+      "kr_par_med_barn_0_6": 9509,
+      "kr_par_med_barn_7_19": 9840,
+      "kr_enslig_forsorger": 6280
+    },
+    {
+      "varegruppe": "Frukt- og grønnsaksjuice",
+      "coicop": "01.2.1",
+      "kr_alle_husholdninger": 1025,
+      "kr_aleneboende": 665,
+      "kr_par_uten_barn": 1013,
+      "kr_par_med_barn_0_6": 1702,
+      "kr_par_med_barn_7_19": 1765,
+      "kr_enslig_forsorger": 1143
+    },
+    {
+      "varegruppe": "Kaffe",
+      "coicop": "01.2.2",
+      "kr_alle_husholdninger": 1562,
+      "kr_aleneboende": 1029,
+      "kr_par_uten_barn": 1968,
+      "kr_par_med_barn_0_6": 1746,
+      "kr_par_med_barn_7_19": 2345,
+      "kr_enslig_forsorger": 1312
+    },
+    {
+      "varegruppe": "Te",
+      "coicop": "01.2.3",
+      "kr_alle_husholdninger": 334,
+      "kr_aleneboende": 256,
+      "kr_par_uten_barn": 391,
+      "kr_par_med_barn_0_6": 257,
+      "kr_par_med_barn_7_19": 579,
+      "kr_enslig_forsorger": 165
+    },
+    {
+      "varegruppe": "Kakao og sjokoladepulver",
+      "coicop": "01.2.4",
+      "kr_alle_husholdninger": 90,
+      "kr_aleneboende": 54,
+      "kr_par_uten_barn": 84,
+      "kr_par_med_barn_0_6": 161,
+      "kr_par_med_barn_7_19": 149,
+      "kr_enslig_forsorger": 90
+    },
+    {
+      "varegruppe": "Mineral- og kildevann",
+      "coicop": "01.2.5",
+      "kr_alle_husholdninger": 208,
+      "kr_aleneboende": 138,
+      "kr_par_uten_barn": 241,
+      "kr_par_med_barn_0_6": 297,
+      "kr_par_med_barn_7_19": 295,
+      "kr_enslig_forsorger": 148
+    },
+    {
+      "varegruppe": "Brus og leskedrikker",
+      "coicop": "01.2.6",
+      "kr_alle_husholdninger": 2619,
+      "kr_aleneboende": 1712,
+      "kr_par_uten_barn": 2640,
+      "kr_par_med_barn_0_6": 3364,
+      "kr_par_med_barn_7_19": 4616,
+      "kr_enslig_forsorger": 2968
+    },
+    {
+      "varegruppe": "Andre alkoholfrie drikkevarer",
+      "coicop": "01.2.9",
+      "kr_alle_husholdninger": 1173,
+      "kr_aleneboende": 959,
+      "kr_par_uten_barn": 944,
+      "kr_par_med_barn_0_6": 1512,
+      "kr_par_med_barn_7_19": 2094,
+      "kr_enslig_forsorger": 1459
+    },
+    {
+      "varegruppe": "Brennevin og likør",
+      "coicop": "02.1.1",
+      "kr_alle_husholdninger": 1004,
+      "kr_aleneboende": 978,
+      "kr_par_uten_barn": 1249,
+      "kr_par_med_barn_0_6": 390,
+      "kr_par_med_barn_7_19": 1248,
+      "kr_enslig_forsorger": 683
+    },
+    {
+      "varegruppe": "Vin",
+      "coicop": "02.1.2",
+      "kr_alle_husholdninger": 4612,
+      "kr_aleneboende": 2862,
+      "kr_par_uten_barn": 6305,
+      "kr_par_med_barn_0_6": 2682,
+      "kr_par_med_barn_7_19": 6416,
+      "kr_enslig_forsorger": 4502
+    },
+    {
+      "varegruppe": "Øl",
+      "coicop": "02.1.3",
+      "kr_alle_husholdninger": 3099,
+      "kr_aleneboende": 2051,
+      "kr_par_uten_barn": 3988,
+      "kr_par_med_barn_0_6": 3447,
+      "kr_par_med_barn_7_19": 4388,
+      "kr_enslig_forsorger": 2675
+    },
+    {
+      "varegruppe": "Andre alkoholholdige drikkevarer",
+      "coicop": "02.1.9",
+      "kr_alle_husholdninger": 172,
+      "kr_aleneboende": 81,
+      "kr_par_uten_barn": 172,
+      "kr_par_med_barn_0_6": 165,
+      "kr_par_med_barn_7_19": 330,
+      "kr_enslig_forsorger": 199
+    }
+  ],
+  "meta": {
+    "title": "Utgifter til mat og drikke per husholdning etter varegruppe og husholdningstype (2022) - Free Download",
+    "description": "Gjennomsnittlig årlig utgift i kroner per husholdning til matvarer, alkoholfrie og alkoholholdige drikkevarer i 2022, fordelt på varegrupper (COICOP) og husholdningstyper. Kilde: SSB, forbruksundersøkelsen, tabell 14152. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Utgifter til mat og drikke per husholdning etter varegruppe og husholdningstype (2022) | ListBase",
+    "seo_description": "Download Utgifter til mat og drikke per husholdning etter varegruppe og husholdningstype (2022) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/14152"
+    ]
+  }
+}
