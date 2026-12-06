@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-06T02:31:54.125Z",
-  "total_datasets": 551,
-  "total_records": 1212757,
+  "generated": "2026-12-06T02:32:03.941Z",
+  "total_datasets": 552,
+  "total_records": 1212831,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -13703,6 +13703,37 @@
         "xlsx": {
           "name": "no-politistasjoner_NO.xlsx",
           "size": 14615
+        }
+      }
+    },
+    {
+      "id": "no-skilsmisser-etter-ekteskapets-varighet-1952-2025",
+      "name": "Skilsmisser etter ekteskapets varighet (1952–2025)",
+      "category": "society",
+      "record_count": 74,
+      "columns": [
+        "aar",
+        "skilsmisser_i_alt",
+        "varighet_0_2_aar",
+        "varighet_3_4_aar",
+        "varighet_5_9_aar",
+        "varighet_10_14_aar",
+        "varighet_15_19_aar",
+        "varighet_20_24_aar",
+        "varighet_25_aar_eller_mer",
+        "varighet_uoppgitt"
+      ],
+      "source": "https://www.ssb.no/statbank/table/05692",
+      "updated": "2026-12",
+      "size": 27048,
+      "files": {
+        "csv": {
+          "name": "no-skilsmisser-etter-ekteskapets-varighet-1952-2025_NO.csv",
+          "size": 4949
+        },
+        "xlsx": {
+          "name": "no-skilsmisser-etter-ekteskapets-varighet-1952-2025_NO.xlsx",
+          "size": 10786
         }
       }
     },
