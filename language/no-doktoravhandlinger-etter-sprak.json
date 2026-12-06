@@ -1,0 +1,205 @@
+{
+  "id": "no-doktoravhandlinger-etter-sprak",
+  "name": "Doktoravhandlinger etter språk (2010–2025)",
+  "title": "Doktoravhandlinger etter språk (2010–2025)",
+  "description": "Antall avlagte doktoravhandlinger i Norge per år etter avhandlingens språk: engelsk, norsk bokmål, norsk nynorsk og andre språk, med beregnet andel på engelsk. Kilde: SSB, tabell 13595.",
+  "category": "language",
+  "source": "https://www.ssb.no/statbank/table/13595",
+  "source_url": "https://www.ssb.no/statbank/table/13595",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "alle_sprak",
+      "label": "Alle Sprak",
+      "type": "number"
+    },
+    {
+      "key": "engelsk",
+      "label": "Engelsk",
+      "type": "number"
+    },
+    {
+      "key": "norsk_bokmal",
+      "label": "Norsk Bokmal",
+      "type": "number"
+    },
+    {
+      "key": "norsk_nynorsk",
+      "label": "Norsk Nynorsk",
+      "type": "number"
+    },
+    {
+      "key": "andre_sprak",
+      "label": "Andre Sprak",
+      "type": "number"
+    },
+    {
+      "key": "andel_engelsk_pct",
+      "label": "Andel Engelsk Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 2010,
+      "alle_sprak": 1185,
+      "engelsk": 1068,
+      "norsk_bokmal": 102,
+      "norsk_nynorsk": 9,
+      "andre_sprak": 6,
+      "andel_engelsk_pct": 90.1
+    },
+    {
+      "aar": 2011,
+      "alle_sprak": 1329,
+      "engelsk": 1191,
+      "norsk_bokmal": 115,
+      "norsk_nynorsk": 9,
+      "andre_sprak": 14,
+      "andel_engelsk_pct": 89.6
+    },
+    {
+      "aar": 2012,
+      "alle_sprak": 1461,
+      "engelsk": 1323,
+      "norsk_bokmal": 118,
+      "norsk_nynorsk": 7,
+      "andre_sprak": 13,
+      "andel_engelsk_pct": 90.6
+    },
+    {
+      "aar": 2013,
+      "alle_sprak": 1524,
+      "engelsk": 1394,
+      "norsk_bokmal": 107,
+      "norsk_nynorsk": 14,
+      "andre_sprak": 9,
+      "andel_engelsk_pct": 91.5
+    },
+    {
+      "aar": 2014,
+      "alle_sprak": 1448,
+      "engelsk": 1291,
+      "norsk_bokmal": 129,
+      "norsk_nynorsk": 18,
+      "andre_sprak": 10,
+      "andel_engelsk_pct": 89.2
+    },
+    {
+      "aar": 2015,
+      "alle_sprak": 1436,
+      "engelsk": 1300,
+      "norsk_bokmal": 110,
+      "norsk_nynorsk": 13,
+      "andre_sprak": 13,
+      "andel_engelsk_pct": 90.5
+    },
+    {
+      "aar": 2016,
+      "alle_sprak": 1410,
+      "engelsk": 1276,
+      "norsk_bokmal": 113,
+      "norsk_nynorsk": 13,
+      "andre_sprak": 8,
+      "andel_engelsk_pct": 90.5
+    },
+    {
+      "aar": 2017,
+      "alle_sprak": 1493,
+      "engelsk": 1382,
+      "norsk_bokmal": 95,
+      "norsk_nynorsk": 12,
+      "andre_sprak": 4,
+      "andel_engelsk_pct": 92.6
+    },
+    {
+      "aar": 2018,
+      "alle_sprak": 1564,
+      "engelsk": 1436,
+      "norsk_bokmal": 112,
+      "norsk_nynorsk": 5,
+      "andre_sprak": 11,
+      "andel_engelsk_pct": 91.8
+    },
+    {
+      "aar": 2019,
+      "alle_sprak": 1583,
+      "engelsk": 1474,
+      "norsk_bokmal": 97,
+      "norsk_nynorsk": 5,
+      "andre_sprak": 7,
+      "andel_engelsk_pct": 93.1
+    },
+    {
+      "aar": 2020,
+      "alle_sprak": 1634,
+      "engelsk": 1515,
+      "norsk_bokmal": 111,
+      "norsk_nynorsk": 7,
+      "andre_sprak": 1,
+      "andel_engelsk_pct": 92.7
+    },
+    {
+      "aar": 2021,
+      "alle_sprak": 1601,
+      "engelsk": 1484,
+      "norsk_bokmal": 93,
+      "norsk_nynorsk": 15,
+      "andre_sprak": 9,
+      "andel_engelsk_pct": 92.7
+    },
+    {
+      "aar": 2022,
+      "alle_sprak": 1562,
+      "engelsk": 1450,
+      "norsk_bokmal": 97,
+      "norsk_nynorsk": 11,
+      "andre_sprak": 4,
+      "andel_engelsk_pct": 92.8
+    },
+    {
+      "aar": 2023,
+      "alle_sprak": 1612,
+      "engelsk": 1520,
+      "norsk_bokmal": 81,
+      "norsk_nynorsk": 7,
+      "andre_sprak": 4,
+      "andel_engelsk_pct": 94.3
+    },
+    {
+      "aar": 2024,
+      "alle_sprak": 1850,
+      "engelsk": 1728,
+      "norsk_bokmal": 103,
+      "norsk_nynorsk": 13,
+      "andre_sprak": 6,
+      "andel_engelsk_pct": 93.4
+    },
+    {
+      "aar": 2025,
+      "alle_sprak": 1878,
+      "engelsk": 1763,
+      "norsk_bokmal": 101,
+      "norsk_nynorsk": 8,
+      "andre_sprak": 6,
+      "andel_engelsk_pct": 93.9
+    }
+  ],
+  "meta": {
+    "title": "Doktoravhandlinger etter språk (2010–2025) - Free Download",
+    "description": "Antall avlagte doktoravhandlinger i Norge per år etter avhandlingens språk: engelsk, norsk bokmål, norsk nynorsk og andre språk, med beregnet andel på engelsk. Kilde: SSB, tabell 13595. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Doktoravhandlinger etter språk (2010–2025) | ListBase",
+    "seo_description": "Download Doktoravhandlinger etter språk (2010–2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/13595"
+    ]
+  }
+}

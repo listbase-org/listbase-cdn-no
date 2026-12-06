@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-05T02:28:01.347Z",
-  "total_datasets": 549,
-  "total_records": 1212721,
+  "generated": "2026-12-06T02:31:44.233Z",
+  "total_datasets": 550,
+  "total_records": 1212737,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -5867,6 +5867,34 @@
         "xlsx": {
           "name": "no-norske-byer-etter-grunnleggelse_NO.xlsx",
           "size": 14729
+        }
+      }
+    },
+    {
+      "id": "no-doktoravhandlinger-etter-sprak",
+      "name": "Doktoravhandlinger etter språk (2010–2025)",
+      "category": "language",
+      "record_count": 16,
+      "columns": [
+        "aar",
+        "alle_sprak",
+        "engelsk",
+        "norsk_bokmal",
+        "norsk_nynorsk",
+        "andre_sprak",
+        "andel_engelsk_pct"
+      ],
+      "source": "https://www.ssb.no/statbank/table/13595",
+      "updated": "2026-12",
+      "size": 5078,
+      "files": {
+        "csv": {
+          "name": "no-doktoravhandlinger-etter-sprak_NO.csv",
+          "size": 776
+        },
+        "xlsx": {
+          "name": "no-doktoravhandlinger-etter-sprak_NO.xlsx",
+          "size": 7399
         }
       }
     },
