@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-06T02:32:03.941Z",
-  "total_datasets": 552,
-  "total_records": 1212831,
+  "generated": "2026-12-07T02:29:37.382Z",
+  "total_datasets": 553,
+  "total_records": 1213230,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -6468,6 +6468,30 @@
         "xlsx": {
           "name": "no-eurovision-kommentatorer-og-poengopplesere_NO.xlsx",
           "size": 8741
+        }
+      }
+    },
+    {
+      "id": "no-gammleng-prisen-vinnere",
+      "name": "Vinnere av Gammleng-prisen",
+      "category": "music",
+      "record_count": 399,
+      "columns": [
+        "aar",
+        "prisvinner",
+        "klasse"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Gammleng-prisen",
+      "updated": "2026-12",
+      "size": 40691,
+      "files": {
+        "csv": {
+          "name": "no-gammleng-prisen-vinnere_NO.csv",
+          "size": 14354
+        },
+        "xlsx": {
+          "name": "no-gammleng-prisen-vinnere_NO.xlsx",
+          "size": 17030
         }
       }
     },
