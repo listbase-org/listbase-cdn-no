@@ -1,0 +1,176 @@
+{
+  "id": "no-konkurser-per-fylke-2025",
+  "name": "Åpnede konkurser per fylke (2024–2025)",
+  "title": "Åpnede konkurser per fylke (2024–2025)",
+  "description": "Antall åpnede konkurser i hvert fylke i 2025 (sum av kvartalene), fordelt på aksjeselskap og enkeltpersonforetak (inkl. personlige konkurser), antall sysselsatte i konkursrammede foretak, samt totaltall for 2024. Kilde: Statistisk sentralbyrå (SSB), tabell 07164.",
+  "category": "economy",
+  "source": "https://www.ssb.no/statbank/table/07164",
+  "source_url": "https://www.ssb.no/statbank/table/07164",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "fylke",
+      "label": "Fylke",
+      "type": "string"
+    },
+    {
+      "key": "konkurser_i_alt_2025",
+      "label": "Konkurser I Alt 2025",
+      "type": "number"
+    },
+    {
+      "key": "konkurser_aksjeselskap_2025",
+      "label": "Konkurser Aksjeselskap 2025",
+      "type": "number"
+    },
+    {
+      "key": "konkurser_enkeltpersonforetak_2025",
+      "label": "Konkurser Enkeltpersonforetak 2025",
+      "type": "number"
+    },
+    {
+      "key": "sysselsatte_berort_2025",
+      "label": "Sysselsatte Berort 2025",
+      "type": "number"
+    },
+    {
+      "key": "konkurser_i_alt_2024",
+      "label": "Konkurser I Alt 2024",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "fylke": "Østfold",
+      "konkurser_i_alt_2025": 289,
+      "konkurser_aksjeselskap_2025": 229,
+      "konkurser_enkeltpersonforetak_2025": 55,
+      "sysselsatte_berort_2025": 398,
+      "konkurser_i_alt_2024": 269
+    },
+    {
+      "fylke": "Akershus",
+      "konkurser_i_alt_2025": 665,
+      "konkurser_aksjeselskap_2025": 533,
+      "konkurser_enkeltpersonforetak_2025": 123,
+      "sysselsatte_berort_2025": 337,
+      "konkurser_i_alt_2024": 753
+    },
+    {
+      "fylke": "Oslo - Oslove",
+      "konkurser_i_alt_2025": 843,
+      "konkurser_aksjeselskap_2025": 681,
+      "konkurser_enkeltpersonforetak_2025": 155,
+      "sysselsatte_berort_2025": 621,
+      "konkurser_i_alt_2024": 805
+    },
+    {
+      "fylke": "Innlandet",
+      "konkurser_i_alt_2025": 239,
+      "konkurser_aksjeselskap_2025": 219,
+      "konkurser_enkeltpersonforetak_2025": 18,
+      "sysselsatte_berort_2025": 175,
+      "konkurser_i_alt_2024": 269
+    },
+    {
+      "fylke": "Buskerud",
+      "konkurser_i_alt_2025": 217,
+      "konkurser_aksjeselskap_2025": 187,
+      "konkurser_enkeltpersonforetak_2025": 25,
+      "sysselsatte_berort_2025": 108,
+      "konkurser_i_alt_2024": 244
+    },
+    {
+      "fylke": "Vestfold",
+      "konkurser_i_alt_2025": 190,
+      "konkurser_aksjeselskap_2025": 171,
+      "konkurser_enkeltpersonforetak_2025": 19,
+      "sysselsatte_berort_2025": 86,
+      "konkurser_i_alt_2024": 227
+    },
+    {
+      "fylke": "Telemark",
+      "konkurser_i_alt_2025": 138,
+      "konkurser_aksjeselskap_2025": 118,
+      "konkurser_enkeltpersonforetak_2025": 19,
+      "sysselsatte_berort_2025": 112,
+      "konkurser_i_alt_2024": 147
+    },
+    {
+      "fylke": "Agder",
+      "konkurser_i_alt_2025": 215,
+      "konkurser_aksjeselskap_2025": 207,
+      "konkurser_enkeltpersonforetak_2025": 6,
+      "sysselsatte_berort_2025": 188,
+      "konkurser_i_alt_2024": 262
+    },
+    {
+      "fylke": "Rogaland",
+      "konkurser_i_alt_2025": 297,
+      "konkurser_aksjeselskap_2025": 276,
+      "konkurser_enkeltpersonforetak_2025": 19,
+      "sysselsatte_berort_2025": 371,
+      "konkurser_i_alt_2024": 291
+    },
+    {
+      "fylke": "Vestland",
+      "konkurser_i_alt_2025": 411,
+      "konkurser_aksjeselskap_2025": 372,
+      "konkurser_enkeltpersonforetak_2025": 36,
+      "sysselsatte_berort_2025": 259,
+      "konkurser_i_alt_2024": 396
+    },
+    {
+      "fylke": "Møre og Romsdal",
+      "konkurser_i_alt_2025": 177,
+      "konkurser_aksjeselskap_2025": 158,
+      "konkurser_enkeltpersonforetak_2025": 15,
+      "sysselsatte_berort_2025": 178,
+      "konkurser_i_alt_2024": 204
+    },
+    {
+      "fylke": "Trøndelag - Trööndelage",
+      "konkurser_i_alt_2025": 319,
+      "konkurser_aksjeselskap_2025": 292,
+      "konkurser_enkeltpersonforetak_2025": 23,
+      "sysselsatte_berort_2025": 190,
+      "konkurser_i_alt_2024": 333
+    },
+    {
+      "fylke": "Nordland - Nordlánnda",
+      "konkurser_i_alt_2025": 131,
+      "konkurser_aksjeselskap_2025": 124,
+      "konkurser_enkeltpersonforetak_2025": 6,
+      "sysselsatte_berort_2025": 92,
+      "konkurser_i_alt_2024": 174
+    },
+    {
+      "fylke": "Troms - Romsa - Tromssa",
+      "konkurser_i_alt_2025": 73,
+      "konkurser_aksjeselskap_2025": 71,
+      "konkurser_enkeltpersonforetak_2025": 1,
+      "sysselsatte_berort_2025": 105,
+      "konkurser_i_alt_2024": 107
+    },
+    {
+      "fylke": "Finnmark - Finnmárku - Finmarkku",
+      "konkurser_i_alt_2025": 37,
+      "konkurser_aksjeselskap_2025": 31,
+      "konkurser_enkeltpersonforetak_2025": 6,
+      "sysselsatte_berort_2025": 18,
+      "konkurser_i_alt_2024": 60
+    }
+  ],
+  "meta": {
+    "title": "Åpnede konkurser per fylke (2024–2025) - Free Download",
+    "description": "Antall åpnede konkurser i hvert fylke i 2025 (sum av kvartalene), fordelt på aksjeselskap og enkeltpersonforetak (inkl. personlige konkurser), antall sysselsatte i konkursrammede foretak, samt totaltall for 2024. Kilde: Statistisk sentralbyrå (SSB), tabell 07164. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Åpnede konkurser per fylke (2024–2025) | ListBase",
+    "seo_description": "Download Åpnede konkurser per fylke (2024–2025) — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/07164"
+    ]
+  }
+}

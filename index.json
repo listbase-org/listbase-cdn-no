@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-07T02:29:37.382Z",
-  "total_datasets": 553,
-  "total_records": 1213230,
+  "generated": "2026-12-07T02:29:46.308Z",
+  "total_datasets": 554,
+  "total_records": 1213245,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -1861,6 +1861,33 @@
         "xlsx": {
           "name": "no-inntekt-etter-skatt-per-kommune-2024_NO.xlsx",
           "size": 22269
+        }
+      }
+    },
+    {
+      "id": "no-konkurser-per-fylke-2025",
+      "name": "Åpnede konkurser per fylke (2024–2025)",
+      "category": "economy",
+      "record_count": 15,
+      "columns": [
+        "fylke",
+        "konkurser_i_alt_2025",
+        "konkurser_aksjeselskap_2025",
+        "konkurser_enkeltpersonforetak_2025",
+        "sysselsatte_berort_2025",
+        "konkurser_i_alt_2024"
+      ],
+      "source": "https://www.ssb.no/statbank/table/07164",
+      "updated": "2026-12",
+      "size": 5823,
+      "files": {
+        "csv": {
+          "name": "no-konkurser-per-fylke-2025_NO.csv",
+          "size": 822
+        },
+        "xlsx": {
+          "name": "no-konkurser-per-fylke-2025_NO.xlsx",
+          "size": 7450
         }
       }
     },
