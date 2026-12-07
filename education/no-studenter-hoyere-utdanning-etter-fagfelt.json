@@ -1,0 +1,144 @@
+{
+  "id": "no-studenter-hoyere-utdanning-etter-fagfelt",
+  "name": "Studenter i høyere utdanning etter fagfelt (2005, 2015 og 2025)",
+  "title": "Studenter i høyere utdanning etter fagfelt (2005, 2015 og 2025)",
+  "description": "Antall studenter i høyere utdanning (universiteter og høgskoler) i Norge og i utlandet etter fagfelt, med fordeling på kvinner og menn i 2025 og totaltall for 2015 og 2005. Kilde: Statistisk sentralbyrå (SSB), tabell 08823.",
+  "category": "education",
+  "source": "https://www.ssb.no/statbank/table/08823",
+  "source_url": "https://www.ssb.no/statbank/table/08823",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "fagfelt",
+      "label": "Fagfelt",
+      "type": "string"
+    },
+    {
+      "key": "studenter_2025",
+      "label": "Studenter 2025",
+      "type": "number"
+    },
+    {
+      "key": "kvinner_2025",
+      "label": "Kvinner 2025",
+      "type": "number"
+    },
+    {
+      "key": "menn_2025",
+      "label": "Menn 2025",
+      "type": "number"
+    },
+    {
+      "key": "studenter_2015",
+      "label": "Studenter 2015",
+      "type": "number"
+    },
+    {
+      "key": "studenter_2005",
+      "label": "Studenter 2005",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "fagfelt": "Fagfelt i alt",
+      "studenter_2025": 323595,
+      "kvinner_2025": 196658,
+      "menn_2025": 126937,
+      "studenter_2015": 283115,
+      "studenter_2005": 223607
+    },
+    {
+      "fagfelt": "Allmenne fag",
+      "studenter_2025": 682,
+      "kvinner_2025": 248,
+      "menn_2025": 434,
+      "studenter_2015": 372,
+      "studenter_2005": 1480
+    },
+    {
+      "fagfelt": "Humanistiske og estetiske fag",
+      "studenter_2025": 28775,
+      "kvinner_2025": 17898,
+      "menn_2025": 10877,
+      "studenter_2015": 28774,
+      "studenter_2005": 32253
+    },
+    {
+      "fagfelt": "Lærerutdanninger og utdanninger i pedagogikk",
+      "studenter_2025": 44530,
+      "kvinner_2025": 32205,
+      "menn_2025": 12325,
+      "studenter_2015": 41554,
+      "studenter_2005": 30430
+    },
+    {
+      "fagfelt": "Samfunnsfag og juridiske fag",
+      "studenter_2025": 43669,
+      "kvinner_2025": 30067,
+      "menn_2025": 13602,
+      "studenter_2015": 36990,
+      "studenter_2005": 31657
+    },
+    {
+      "fagfelt": "Økonomiske og administrative fag",
+      "studenter_2025": 65106,
+      "kvinner_2025": 34174,
+      "menn_2025": 30932,
+      "studenter_2015": 53706,
+      "studenter_2005": 40311
+    },
+    {
+      "fagfelt": "Naturvitenskapelige fag, håndverksfag og tekniske fag",
+      "studenter_2025": 55879,
+      "kvinner_2025": 21122,
+      "menn_2025": 34757,
+      "studenter_2015": 49876,
+      "studenter_2005": 34105
+    },
+    {
+      "fagfelt": "Helse-, sosial- og idrettsfag",
+      "studenter_2025": 67264,
+      "kvinner_2025": 52768,
+      "menn_2025": 14496,
+      "studenter_2015": 58542,
+      "studenter_2005": 48000
+    },
+    {
+      "fagfelt": "Primærnæringsfag",
+      "studenter_2025": 1660,
+      "kvinner_2025": 896,
+      "menn_2025": 764,
+      "studenter_2015": 1375,
+      "studenter_2005": 1234
+    },
+    {
+      "fagfelt": "Samferdsels- og sikkerhetsfag og andre servicefag",
+      "studenter_2025": 11033,
+      "kvinner_2025": 4339,
+      "menn_2025": 6694,
+      "studenter_2015": 9468,
+      "studenter_2005": 2978
+    },
+    {
+      "fagfelt": "Uoppgitt fagfelt",
+      "studenter_2025": 4997,
+      "kvinner_2025": 2941,
+      "menn_2025": 2056,
+      "studenter_2015": 2458,
+      "studenter_2005": 1159
+    }
+  ],
+  "meta": {
+    "title": "Studenter i høyere utdanning etter fagfelt (2005, 2015 og 2025) - Free Download",
+    "description": "Antall studenter i høyere utdanning (universiteter og høgskoler) i Norge og i utlandet etter fagfelt, med fordeling på kvinner og menn i 2025 og totaltall for 2015 og 2005. Kilde: Statistisk sentralbyrå (SSB), tabell 08823. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Studenter i høyere utdanning etter fagfelt (2005, 2015 og 2025) | ListBase",
+    "seo_description": "Download Studenter i høyere utdanning etter fagfelt (2005, 2015 og 2025) — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/08823"
+    ]
+  }
+}

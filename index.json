@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-07T02:29:46.308Z",
-  "total_datasets": 554,
-  "total_records": 1213245,
+  "generated": "2026-12-07T02:29:55.076Z",
+  "total_datasets": 555,
+  "total_records": 1213256,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -2223,6 +2223,33 @@
         "xlsx": {
           "name": "no-skoler_NO.xlsx",
           "size": 116447
+        }
+      }
+    },
+    {
+      "id": "no-studenter-hoyere-utdanning-etter-fagfelt",
+      "name": "Studenter i høyere utdanning etter fagfelt (2005, 2015 og 2025)",
+      "category": "education",
+      "record_count": 11,
+      "columns": [
+        "fagfelt",
+        "studenter_2025",
+        "kvinner_2025",
+        "menn_2025",
+        "studenter_2015",
+        "studenter_2005"
+      ],
+      "source": "https://www.ssb.no/statbank/table/08823",
+      "updated": "2026-12",
+      "size": 4429,
+      "files": {
+        "csv": {
+          "name": "no-studenter-hoyere-utdanning-etter-fagfelt_NO.csv",
+          "size": 869
+        },
+        "xlsx": {
+          "name": "no-studenter-hoyere-utdanning-etter-fagfelt_NO.xlsx",
+          "size": 7406
         }
       }
     },
