@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-08T02:33:00.821Z",
-  "total_datasets": 557,
-  "total_records": 1213328,
+  "generated": "2026-12-08T02:33:10.446Z",
+  "total_datasets": 558,
+  "total_records": 1213345,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -5664,6 +5664,35 @@
         "xlsx": {
           "name": "no-pasienter-somatisk-spesialisthelsetjeneste-etter-diagnose-2025_NO.xlsx",
           "size": 8360
+        }
+      }
+    },
+    {
+      "id": "no-sykefravaer-etter-naering-2025",
+      "name": "Sykefravær for lønnstakere etter næring (2025)",
+      "category": "health",
+      "record_count": 17,
+      "columns": [
+        "naering",
+        "nace",
+        "sykefravaer_pct_2025",
+        "kvinner_pct_2025",
+        "menn_pct_2025",
+        "egenmeldt_pct_2025",
+        "legemeldt_pct_2025",
+        "sykefravaer_pct_2015"
+      ],
+      "source": "https://www.ssb.no/statbank/table/12441",
+      "updated": "2026-12",
+      "size": 6881,
+      "files": {
+        "csv": {
+          "name": "no-sykefravaer-etter-naering-2025_NO.csv",
+          "size": 1355
+        },
+        "xlsx": {
+          "name": "no-sykefravaer-etter-naering-2025_NO.xlsx",
+          "size": 7851
         }
       }
     },

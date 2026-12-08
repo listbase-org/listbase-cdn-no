@@ -1,0 +1,236 @@
+{
+  "id": "no-sykefravaer-etter-naering-2025",
+  "name": "Sykefravær for lønnstakere etter næring (2025)",
+  "title": "Sykefravær for lønnstakere etter næring (2025)",
+  "description": "Sykefraværsprosent for lønnstakere i Norge etter næring i 2025, fordelt på kvinner og menn og på egenmeldt og legemeldt fravær, med sammenligning mot 2015. Kilde: SSB, tabell 12441.",
+  "category": "health",
+  "source": "https://www.ssb.no/statbank/table/12441",
+  "source_url": "https://www.ssb.no/statbank/table/12441",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "naering",
+      "label": "Naering",
+      "type": "string"
+    },
+    {
+      "key": "nace",
+      "label": "Nace",
+      "type": "string"
+    },
+    {
+      "key": "sykefravaer_pct_2025",
+      "label": "Sykefravaer Pct 2025",
+      "type": "number"
+    },
+    {
+      "key": "kvinner_pct_2025",
+      "label": "Kvinner Pct 2025",
+      "type": "number"
+    },
+    {
+      "key": "menn_pct_2025",
+      "label": "Menn Pct 2025",
+      "type": "number"
+    },
+    {
+      "key": "egenmeldt_pct_2025",
+      "label": "Egenmeldt Pct 2025",
+      "type": "number"
+    },
+    {
+      "key": "legemeldt_pct_2025",
+      "label": "Legemeldt Pct 2025",
+      "type": "number"
+    },
+    {
+      "key": "sykefravaer_pct_2015",
+      "label": "Sykefravaer Pct 2015",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "naering": "Alle næringer",
+      "nace": "00-99",
+      "sykefravaer_pct_2025": 6.6,
+      "kvinner_pct_2025": 8.3,
+      "menn_pct_2025": 5.1,
+      "egenmeldt_pct_2025": 1,
+      "legemeldt_pct_2025": 5.5,
+      "sykefravaer_pct_2015": 5.6
+    },
+    {
+      "naering": "Jordbruk, skogbruk og fiske",
+      "nace": "01-03",
+      "sykefravaer_pct_2025": 4.9,
+      "kvinner_pct_2025": 6.1,
+      "menn_pct_2025": 4.4,
+      "egenmeldt_pct_2025": 0.7,
+      "legemeldt_pct_2025": 4.2,
+      "sykefravaer_pct_2015": 4
+    },
+    {
+      "naering": "Bergverksdrift og utvinning",
+      "nace": "05-09",
+      "sykefravaer_pct_2025": 4.5,
+      "kvinner_pct_2025": 5.8,
+      "menn_pct_2025": 4.1,
+      "egenmeldt_pct_2025": 0.7,
+      "legemeldt_pct_2025": 3.8,
+      "sykefravaer_pct_2015": 4
+    },
+    {
+      "naering": "Industri",
+      "nace": "10-33",
+      "sykefravaer_pct_2025": 5.8,
+      "kvinner_pct_2025": 7.4,
+      "menn_pct_2025": 5.2,
+      "egenmeldt_pct_2025": 1.2,
+      "legemeldt_pct_2025": 4.6,
+      "sykefravaer_pct_2015": 5
+    },
+    {
+      "naering": "Elektrisitet, vann og renovasjon",
+      "nace": "35-39",
+      "sykefravaer_pct_2025": 5.3,
+      "kvinner_pct_2025": 6.8,
+      "menn_pct_2025": 4.9,
+      "egenmeldt_pct_2025": 1,
+      "legemeldt_pct_2025": 4.4,
+      "sykefravaer_pct_2015": 4.7
+    },
+    {
+      "naering": "Bygge- og anleggsvirksomhet",
+      "nace": "41-43",
+      "sykefravaer_pct_2025": 6.4,
+      "kvinner_pct_2025": 7.3,
+      "menn_pct_2025": 6.3,
+      "egenmeldt_pct_2025": 0.9,
+      "legemeldt_pct_2025": 5.4,
+      "sykefravaer_pct_2015": 5.2
+    },
+    {
+      "naering": "Varehandel, reparasjon av motorvogner",
+      "nace": "45-47",
+      "sykefravaer_pct_2025": 6.2,
+      "kvinner_pct_2025": 7.6,
+      "menn_pct_2025": 5.2,
+      "egenmeldt_pct_2025": 0.9,
+      "legemeldt_pct_2025": 5.2,
+      "sykefravaer_pct_2015": 5
+    },
+    {
+      "naering": "Transport og lagring",
+      "nace": "49-53",
+      "sykefravaer_pct_2025": 7.3,
+      "kvinner_pct_2025": 8.9,
+      "menn_pct_2025": 6.9,
+      "egenmeldt_pct_2025": 1,
+      "legemeldt_pct_2025": 6.3,
+      "sykefravaer_pct_2015": 6.6
+    },
+    {
+      "naering": "Overnattings- og serveringsvirksomhet",
+      "nace": "55-56",
+      "sykefravaer_pct_2025": 6.3,
+      "kvinner_pct_2025": 7.2,
+      "menn_pct_2025": 5.3,
+      "egenmeldt_pct_2025": 0.9,
+      "legemeldt_pct_2025": 5.4,
+      "sykefravaer_pct_2015": 5.2
+    },
+    {
+      "naering": "Informasjon og kommunikasjon",
+      "nace": "58-63",
+      "sykefravaer_pct_2025": 4,
+      "kvinner_pct_2025": 6.1,
+      "menn_pct_2025": 3.2,
+      "egenmeldt_pct_2025": 0.9,
+      "legemeldt_pct_2025": 3.1,
+      "sykefravaer_pct_2015": 3.5
+    },
+    {
+      "naering": "Finansiering og forsikring",
+      "nace": "64-66",
+      "sykefravaer_pct_2025": 4.5,
+      "kvinner_pct_2025": 6.4,
+      "menn_pct_2025": 2.8,
+      "egenmeldt_pct_2025": 0.8,
+      "legemeldt_pct_2025": 3.7,
+      "sykefravaer_pct_2015": 4.1
+    },
+    {
+      "naering": "Teknisk tjenesteyting, eiendomsdrift",
+      "nace": "68-75",
+      "sykefravaer_pct_2025": 4.6,
+      "kvinner_pct_2025": 6.2,
+      "menn_pct_2025": 3.4,
+      "egenmeldt_pct_2025": 0.8,
+      "legemeldt_pct_2025": 3.7,
+      "sykefravaer_pct_2015": 3.7
+    },
+    {
+      "naering": "Forretningsmessig tjenesteyting",
+      "nace": "77-82",
+      "sykefravaer_pct_2025": 7,
+      "kvinner_pct_2025": 8.5,
+      "menn_pct_2025": 5.8,
+      "egenmeldt_pct_2025": 0.9,
+      "legemeldt_pct_2025": 6,
+      "sykefravaer_pct_2015": 6.1
+    },
+    {
+      "naering": "Off.adm., forsvar, sosialforsikring",
+      "nace": "84",
+      "sykefravaer_pct_2025": 5.6,
+      "kvinner_pct_2025": 7.2,
+      "menn_pct_2025": 3.8,
+      "egenmeldt_pct_2025": 1,
+      "legemeldt_pct_2025": 4.6,
+      "sykefravaer_pct_2015": 5.1
+    },
+    {
+      "naering": "Undervisning",
+      "nace": "85",
+      "sykefravaer_pct_2025": 6.5,
+      "kvinner_pct_2025": 7.7,
+      "menn_pct_2025": 4.1,
+      "egenmeldt_pct_2025": 1,
+      "legemeldt_pct_2025": 5.5,
+      "sykefravaer_pct_2015": 5.4
+    },
+    {
+      "naering": "Helse- og sosialtjenester",
+      "nace": "86-88",
+      "sykefravaer_pct_2025": 9.4,
+      "kvinner_pct_2025": 10.2,
+      "menn_pct_2025": 6.2,
+      "egenmeldt_pct_2025": 1.4,
+      "legemeldt_pct_2025": 8.1,
+      "sykefravaer_pct_2015": 8.1
+    },
+    {
+      "naering": "Personlig tjenesteyting",
+      "nace": "90-99",
+      "sykefravaer_pct_2025": 6,
+      "kvinner_pct_2025": 7.2,
+      "menn_pct_2025": 4.6,
+      "egenmeldt_pct_2025": 0.9,
+      "legemeldt_pct_2025": 5.1,
+      "sykefravaer_pct_2015": 5.4
+    }
+  ],
+  "meta": {
+    "title": "Sykefravær for lønnstakere etter næring (2025) - Free Download",
+    "description": "Sykefraværsprosent for lønnstakere i Norge etter næring i 2025, fordelt på kvinner og menn og på egenmeldt og legemeldt fravær, med sammenligning mot 2015. Kilde: SSB, tabell 12441. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sykefravær for lønnstakere etter næring (2025) | ListBase",
+    "seo_description": "Download Sykefravær for lønnstakere etter næring (2025) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/12441"
+    ]
+  }
+}
