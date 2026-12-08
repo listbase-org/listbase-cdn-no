@@ -1,0 +1,544 @@
+{
+  "id": "no-overnattinger-pa-reiser-etter-innkvartering-kvartal",
+  "name": "Nordmenns overnattinger på reiser etter innkvarteringstype (kvartalsvis 2016–2026)",
+  "title": "Nordmenns overnattinger på reiser etter innkvarteringstype (kvartalsvis 2016–2026)",
+  "description": "Antall overnattinger (millioner) på reiser foretatt av personer bosatt i Norge, per kvartal, fordelt på innenlands og utenlands og på innkvarteringstype (hotell, camping, annen kommersiell og ikke-kommersiell innkvartering). Kilde: SSB Reiseundersøkelsen, tabell 11270.",
+  "category": "tourism",
+  "source": "https://www.ssb.no/statbank/table/11270",
+  "source_url": "https://www.ssb.no/statbank/table/11270",
+  "updated": "2026-12",
+  "record_count": 43,
+  "columns": [
+    {
+      "key": "kvartal",
+      "label": "Kvartal",
+      "type": "string"
+    },
+    {
+      "key": "i_alt_mill",
+      "label": "I Alt Mill",
+      "type": "number"
+    },
+    {
+      "key": "innenlands_mill",
+      "label": "Innenlands Mill",
+      "type": "number"
+    },
+    {
+      "key": "utenlands_mill",
+      "label": "Utenlands Mill",
+      "type": "number"
+    },
+    {
+      "key": "hoteller_mill",
+      "label": "Hoteller Mill",
+      "type": "number"
+    },
+    {
+      "key": "camping_mill",
+      "label": "Camping Mill",
+      "type": "number"
+    },
+    {
+      "key": "annen_kommersiell_mill",
+      "label": "Annen Kommersiell Mill",
+      "type": "number"
+    },
+    {
+      "key": "ikke_kommersiell_mill",
+      "label": "Ikke Kommersiell Mill",
+      "type": "number"
+    },
+    {
+      "key": "ikke_spesifisert_mill",
+      "label": "Ikke Spesifisert Mill",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kvartal": "2016K1",
+      "i_alt_mill": 20.86,
+      "innenlands_mill": 9.69,
+      "utenlands_mill": 11.17,
+      "hoteller_mill": 9.66,
+      "camping_mill": 0.2,
+      "annen_kommersiell_mill": 4.06,
+      "ikke_kommersiell_mill": 6.94,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2016K2",
+      "i_alt_mill": 25.64,
+      "innenlands_mill": 12.23,
+      "utenlands_mill": 13.41,
+      "hoteller_mill": 10.21,
+      "camping_mill": 1.31,
+      "annen_kommersiell_mill": 4.38,
+      "ikke_kommersiell_mill": 9.74,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2016K3",
+      "i_alt_mill": 45.53,
+      "innenlands_mill": 22.64,
+      "utenlands_mill": 22.89,
+      "hoteller_mill": 13.56,
+      "camping_mill": 4,
+      "annen_kommersiell_mill": 13.51,
+      "ikke_kommersiell_mill": 14.47,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2016K4",
+      "i_alt_mill": 17.56,
+      "innenlands_mill": 7.28,
+      "utenlands_mill": 10.27,
+      "hoteller_mill": 7.72,
+      "camping_mill": 0.07,
+      "annen_kommersiell_mill": 2.21,
+      "ikke_kommersiell_mill": 7.57,
+      "ikke_spesifisert_mill": 0.28
+    },
+    {
+      "kvartal": "2017K1",
+      "i_alt_mill": 19.08,
+      "innenlands_mill": 9.62,
+      "utenlands_mill": 9.46,
+      "hoteller_mill": 8.1,
+      "camping_mill": 0.16,
+      "annen_kommersiell_mill": 3.4,
+      "ikke_kommersiell_mill": 7.43,
+      "ikke_spesifisert_mill": 0.01
+    },
+    {
+      "kvartal": "2017K2",
+      "i_alt_mill": 29.08,
+      "innenlands_mill": 13.23,
+      "utenlands_mill": 15.85,
+      "hoteller_mill": 10.74,
+      "camping_mill": 1.26,
+      "annen_kommersiell_mill": 4.96,
+      "ikke_kommersiell_mill": 12.12,
+      "ikke_spesifisert_mill": 0.01
+    },
+    {
+      "kvartal": "2017K3",
+      "i_alt_mill": 45.18,
+      "innenlands_mill": 19.13,
+      "utenlands_mill": 26.05,
+      "hoteller_mill": 16.83,
+      "camping_mill": 3.6,
+      "annen_kommersiell_mill": 10.07,
+      "ikke_kommersiell_mill": 14.68,
+      "ikke_spesifisert_mill": 0.36
+    },
+    {
+      "kvartal": "2017K4",
+      "i_alt_mill": 21.27,
+      "innenlands_mill": 10.57,
+      "utenlands_mill": 10.71,
+      "hoteller_mill": 8.58,
+      "camping_mill": 0.39,
+      "annen_kommersiell_mill": 3.34,
+      "ikke_kommersiell_mill": 8.96,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2018K1",
+      "i_alt_mill": 26.12,
+      "innenlands_mill": 13.53,
+      "utenlands_mill": 12.59,
+      "hoteller_mill": 8.29,
+      "camping_mill": 0.93,
+      "annen_kommersiell_mill": 4.58,
+      "ikke_kommersiell_mill": 12.33,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2018K2",
+      "i_alt_mill": 25.88,
+      "innenlands_mill": 14.65,
+      "utenlands_mill": 11.23,
+      "hoteller_mill": 9.76,
+      "camping_mill": 1.09,
+      "annen_kommersiell_mill": 4.13,
+      "ikke_kommersiell_mill": 10.9,
+      "ikke_spesifisert_mill": 0.05
+    },
+    {
+      "kvartal": "2018K3",
+      "i_alt_mill": 46.41,
+      "innenlands_mill": 23.89,
+      "utenlands_mill": 22.52,
+      "hoteller_mill": 13.3,
+      "camping_mill": 3.97,
+      "annen_kommersiell_mill": 8.44,
+      "ikke_kommersiell_mill": 20.7,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2018K4",
+      "i_alt_mill": 22.51,
+      "innenlands_mill": 11.2,
+      "utenlands_mill": 11.31,
+      "hoteller_mill": 9.09,
+      "camping_mill": 0.27,
+      "annen_kommersiell_mill": 3.7,
+      "ikke_kommersiell_mill": 9.45,
+      "ikke_spesifisert_mill": 0.01
+    },
+    {
+      "kvartal": "2019K1",
+      "i_alt_mill": 23.39,
+      "innenlands_mill": 12.38,
+      "utenlands_mill": 11.01,
+      "hoteller_mill": 8.52,
+      "camping_mill": 0.93,
+      "annen_kommersiell_mill": 2.49,
+      "ikke_kommersiell_mill": 11.45,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2019K2",
+      "i_alt_mill": 25.71,
+      "innenlands_mill": 10.16,
+      "utenlands_mill": 15.54,
+      "hoteller_mill": 10.18,
+      "camping_mill": 1.63,
+      "annen_kommersiell_mill": 2.77,
+      "ikke_kommersiell_mill": 11.12,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2019K3",
+      "i_alt_mill": 36.09,
+      "innenlands_mill": 13.73,
+      "utenlands_mill": 22.35,
+      "hoteller_mill": 12.69,
+      "camping_mill": 2.11,
+      "annen_kommersiell_mill": 4.91,
+      "ikke_kommersiell_mill": 16.38,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2019K4",
+      "i_alt_mill": 23.16,
+      "innenlands_mill": 11.75,
+      "utenlands_mill": 11.41,
+      "hoteller_mill": 9.13,
+      "camping_mill": 0.49,
+      "annen_kommersiell_mill": 1.74,
+      "ikke_kommersiell_mill": 11.8,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2020K1",
+      "i_alt_mill": 18,
+      "innenlands_mill": 8.9,
+      "utenlands_mill": 9.1,
+      "hoteller_mill": 6.05,
+      "camping_mill": 0.27,
+      "annen_kommersiell_mill": 2.36,
+      "ikke_kommersiell_mill": 9.33,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2020K2",
+      "i_alt_mill": 13.8,
+      "innenlands_mill": 12.97,
+      "utenlands_mill": 0.83,
+      "hoteller_mill": 1.29,
+      "camping_mill": 2.47,
+      "annen_kommersiell_mill": 0.95,
+      "ikke_kommersiell_mill": 9.09,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2020K3",
+      "i_alt_mill": 35.18,
+      "innenlands_mill": 31.56,
+      "utenlands_mill": 3.62,
+      "hoteller_mill": 4.94,
+      "camping_mill": 3.53,
+      "annen_kommersiell_mill": 2.6,
+      "ikke_kommersiell_mill": 24.11,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2020K4",
+      "i_alt_mill": 14.21,
+      "innenlands_mill": 13.21,
+      "utenlands_mill": 1,
+      "hoteller_mill": 1.91,
+      "camping_mill": 0.26,
+      "annen_kommersiell_mill": 0.87,
+      "ikke_kommersiell_mill": 11.17,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2021K1",
+      "i_alt_mill": 14.74,
+      "innenlands_mill": 14.36,
+      "utenlands_mill": 0.38,
+      "hoteller_mill": 0.75,
+      "camping_mill": 0.49,
+      "annen_kommersiell_mill": 0.8,
+      "ikke_kommersiell_mill": 12.7,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2021K2",
+      "i_alt_mill": 20.14,
+      "innenlands_mill": 18.49,
+      "utenlands_mill": 1.65,
+      "hoteller_mill": 2.44,
+      "camping_mill": 2,
+      "annen_kommersiell_mill": 1.47,
+      "ikke_kommersiell_mill": 14.23,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2021K3",
+      "i_alt_mill": 43.04,
+      "innenlands_mill": 35.41,
+      "utenlands_mill": 7.63,
+      "hoteller_mill": 7.1,
+      "camping_mill": 4.1,
+      "annen_kommersiell_mill": 2.82,
+      "ikke_kommersiell_mill": 29.02,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2021K4",
+      "i_alt_mill": 19.35,
+      "innenlands_mill": 11.83,
+      "utenlands_mill": 7.52,
+      "hoteller_mill": 4.13,
+      "camping_mill": 0.41,
+      "annen_kommersiell_mill": 1.41,
+      "ikke_kommersiell_mill": 13.4,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2022K1",
+      "i_alt_mill": 20.08,
+      "innenlands_mill": 13.56,
+      "utenlands_mill": 6.53,
+      "hoteller_mill": 4.68,
+      "camping_mill": 0.08,
+      "annen_kommersiell_mill": 1.11,
+      "ikke_kommersiell_mill": 14.21,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2022K2",
+      "i_alt_mill": 31.49,
+      "innenlands_mill": 18.37,
+      "utenlands_mill": 13.12,
+      "hoteller_mill": 8.36,
+      "camping_mill": 2.57,
+      "annen_kommersiell_mill": 2.53,
+      "ikke_kommersiell_mill": 18.03,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2022K3",
+      "i_alt_mill": 53.8,
+      "innenlands_mill": 30.84,
+      "utenlands_mill": 22.96,
+      "hoteller_mill": 13.41,
+      "camping_mill": 4.52,
+      "annen_kommersiell_mill": 6.58,
+      "ikke_kommersiell_mill": 29.29,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2022K4",
+      "i_alt_mill": 22.19,
+      "innenlands_mill": 14.5,
+      "utenlands_mill": 7.69,
+      "hoteller_mill": 8.24,
+      "camping_mill": 0.47,
+      "annen_kommersiell_mill": 1.27,
+      "ikke_kommersiell_mill": 12.21,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2023K1",
+      "i_alt_mill": 24.15,
+      "innenlands_mill": 14.48,
+      "utenlands_mill": 9.67,
+      "hoteller_mill": 8.14,
+      "camping_mill": 0.41,
+      "annen_kommersiell_mill": 2.11,
+      "ikke_kommersiell_mill": 13.48,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2023K2",
+      "i_alt_mill": 31.69,
+      "innenlands_mill": 18.22,
+      "utenlands_mill": 13.47,
+      "hoteller_mill": 7.93,
+      "camping_mill": 1.39,
+      "annen_kommersiell_mill": 3.92,
+      "ikke_kommersiell_mill": 18.44,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2023K3",
+      "i_alt_mill": 54.08,
+      "innenlands_mill": 32.87,
+      "utenlands_mill": 21.21,
+      "hoteller_mill": 13.26,
+      "camping_mill": 3.4,
+      "annen_kommersiell_mill": 5.58,
+      "ikke_kommersiell_mill": 31.84,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2023K4",
+      "i_alt_mill": 25.34,
+      "innenlands_mill": 14.42,
+      "utenlands_mill": 10.91,
+      "hoteller_mill": 9.02,
+      "camping_mill": 0.49,
+      "annen_kommersiell_mill": 2.24,
+      "ikke_kommersiell_mill": 13.59,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2024K1",
+      "i_alt_mill": 29.16,
+      "innenlands_mill": 19.1,
+      "utenlands_mill": 10.06,
+      "hoteller_mill": 7.71,
+      "camping_mill": 0.62,
+      "annen_kommersiell_mill": 3,
+      "ikke_kommersiell_mill": 17.83,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2024K2",
+      "i_alt_mill": 31.53,
+      "innenlands_mill": 17.75,
+      "utenlands_mill": 13.78,
+      "hoteller_mill": 9.66,
+      "camping_mill": 1.71,
+      "annen_kommersiell_mill": 3.56,
+      "ikke_kommersiell_mill": 16.59,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2024K3",
+      "i_alt_mill": 51.44,
+      "innenlands_mill": 28.98,
+      "utenlands_mill": 22.46,
+      "hoteller_mill": 12.3,
+      "camping_mill": 4.03,
+      "annen_kommersiell_mill": 5.66,
+      "ikke_kommersiell_mill": 29.45,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2024K4",
+      "i_alt_mill": 26.98,
+      "innenlands_mill": 15.24,
+      "utenlands_mill": 11.74,
+      "hoteller_mill": 7.97,
+      "camping_mill": 0.48,
+      "annen_kommersiell_mill": 1.99,
+      "ikke_kommersiell_mill": 16.55,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2025K1",
+      "i_alt_mill": 24.43,
+      "innenlands_mill": 14.92,
+      "utenlands_mill": 9.51,
+      "hoteller_mill": 8.43,
+      "camping_mill": 0.36,
+      "annen_kommersiell_mill": 2.9,
+      "ikke_kommersiell_mill": 12.73,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2025K2",
+      "i_alt_mill": 34,
+      "innenlands_mill": 19.79,
+      "utenlands_mill": 14.21,
+      "hoteller_mill": 10.02,
+      "camping_mill": 1.71,
+      "annen_kommersiell_mill": 4.04,
+      "ikke_kommersiell_mill": 18.24,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2025K3",
+      "i_alt_mill": 53.09,
+      "innenlands_mill": 31.5,
+      "utenlands_mill": 21.6,
+      "hoteller_mill": 12.63,
+      "camping_mill": 4.01,
+      "annen_kommersiell_mill": 6.87,
+      "ikke_kommersiell_mill": 29.58,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2025K4",
+      "i_alt_mill": 29.83,
+      "innenlands_mill": 17.21,
+      "utenlands_mill": 12.62,
+      "hoteller_mill": 8.75,
+      "camping_mill": 0.36,
+      "annen_kommersiell_mill": 3.41,
+      "ikke_kommersiell_mill": 17.31,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2026K1",
+      "i_alt_mill": 27.52,
+      "innenlands_mill": 15.55,
+      "utenlands_mill": 11.97,
+      "hoteller_mill": 8.2,
+      "camping_mill": 0.53,
+      "annen_kommersiell_mill": 2.62,
+      "ikke_kommersiell_mill": 16.17,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2026K2",
+      "i_alt_mill": 33.37,
+      "innenlands_mill": 19.79,
+      "utenlands_mill": 13.58,
+      "hoteller_mill": 9.02,
+      "camping_mill": 1.5,
+      "annen_kommersiell_mill": 4.2,
+      "ikke_kommersiell_mill": 18.65,
+      "ikke_spesifisert_mill": 0
+    },
+    {
+      "kvartal": "2026K3",
+      "i_alt_mill": 53.53,
+      "innenlands_mill": 32.35,
+      "utenlands_mill": 21.18,
+      "hoteller_mill": 12.6,
+      "camping_mill": 3.07,
+      "annen_kommersiell_mill": 7.69,
+      "ikke_kommersiell_mill": 30.17,
+      "ikke_spesifisert_mill": 0
+    }
+  ],
+  "meta": {
+    "title": "Nordmenns overnattinger på reiser etter innkvarteringstype (kvartalsvis 2016–2026) - Free Download",
+    "description": "Antall overnattinger (millioner) på reiser foretatt av personer bosatt i Norge, per kvartal, fordelt på innenlands og utenlands og på innkvarteringstype (hotell, camping, annen kommersiell og ikke-kommersiell innkvartering). Kilde: SSB Reiseundersøkelsen, tabell 11270. Contains 43 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nordmenns overnattinger på reiser etter innkvarteringstype (kvartalsvis 2016–2026) | ListBase",
+    "seo_description": "Download Nordmenns overnattinger på reiser etter innkvarteringstype (kvartalsvis 2016–2026) — 43 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 43 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/11270"
+    ]
+  }
+}

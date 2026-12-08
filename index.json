@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-08T02:32:52.246Z",
-  "total_datasets": 556,
-  "total_records": 1213285,
+  "generated": "2026-12-08T02:33:00.821Z",
+  "total_datasets": 557,
+  "total_records": 1213328,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -14919,6 +14919,36 @@
         "xlsx": {
           "name": "no-overnattinger-etter-bostedsland-2025_NO.xlsx",
           "size": 10126
+        }
+      }
+    },
+    {
+      "id": "no-overnattinger-pa-reiser-etter-innkvartering-kvartal",
+      "name": "Nordmenns overnattinger på reiser etter innkvarteringstype (kvartalsvis 2016–2026)",
+      "category": "tourism",
+      "record_count": 43,
+      "columns": [
+        "kvartal",
+        "i_alt_mill",
+        "innenlands_mill",
+        "utenlands_mill",
+        "hoteller_mill",
+        "camping_mill",
+        "annen_kommersiell_mill",
+        "ikke_kommersiell_mill",
+        "ikke_spesifisert_mill"
+      ],
+      "source": "https://www.ssb.no/statbank/table/11270",
+      "updated": "2026-12",
+      "size": 15371,
+      "files": {
+        "csv": {
+          "name": "no-overnattinger-pa-reiser-etter-innkvartering-kvartal_NO.csv",
+          "size": 2961
+        },
+        "xlsx": {
+          "name": "no-overnattinger-pa-reiser-etter-innkvartering-kvartal_NO.xlsx",
+          "size": 9196
         }
       }
     },
