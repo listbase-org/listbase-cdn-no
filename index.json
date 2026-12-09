@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-09T02:32:07.791Z",
-  "total_datasets": 559,
-  "total_records": 1213369,
+  "generated": "2026-12-09T02:32:17.842Z",
+  "total_datasets": 560,
+  "total_records": 1213437,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -3799,6 +3799,33 @@
         "xlsx": {
           "name": "no-eksport-av-fisk-etter-fiskeslag_NO.xlsx",
           "size": 13086
+        }
+      }
+    },
+    {
+      "id": "no-matpriser-kpi-etter-varegruppe-2025",
+      "name": "Prisutvikling på matvarer og drikke etter varegruppe (KPI, desember 2025)",
+      "category": "food",
+      "record_count": 68,
+      "columns": [
+        "coicop",
+        "varegruppe",
+        "nivaa",
+        "overordnet_gruppe",
+        "kpi_2015_100",
+        "endring_12_mnd_prosent"
+      ],
+      "source": "https://www.ssb.no/statbank/table/03013",
+      "updated": "2026-12",
+      "size": 17728,
+      "files": {
+        "csv": {
+          "name": "no-matpriser-kpi-etter-varegruppe-2025_NO.csv",
+          "size": 5676
+        },
+        "xlsx": {
+          "name": "no-matpriser-kpi-etter-varegruppe-2025_NO.xlsx",
+          "size": 9740
         }
       }
     },

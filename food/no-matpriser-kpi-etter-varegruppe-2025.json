@@ -1,0 +1,600 @@
+{
+  "id": "no-matpriser-kpi-etter-varegruppe-2025",
+  "name": "Prisutvikling på matvarer og drikke etter varegruppe (KPI, desember 2025)",
+  "title": "Prisutvikling på matvarer og drikke etter varegruppe (KPI, desember 2025)",
+  "description": "Konsumprisindeksen (2015=100), 12-måneders prisendring for matvarer og alkoholfrie drikkevarer i Norge per desember 2025, fordelt på varegrupper og undergrupper (brød, kjøtt, fisk, melk, ost, frukt, grønnsaker m.m.). Kilde: SSB, tabell 03013.",
+  "category": "food",
+  "source": "https://www.ssb.no/statbank/table/03013",
+  "source_url": "https://www.ssb.no/statbank/table/03013",
+  "updated": "2026-12",
+  "record_count": 68,
+  "columns": [
+    {
+      "key": "coicop",
+      "label": "Coicop",
+      "type": "string"
+    },
+    {
+      "key": "varegruppe",
+      "label": "Varegruppe",
+      "type": "string"
+    },
+    {
+      "key": "nivaa",
+      "label": "Nivaa",
+      "type": "string"
+    },
+    {
+      "key": "overordnet_gruppe",
+      "label": "Overordnet Gruppe",
+      "type": "string"
+    },
+    {
+      "key": "kpi_2015_100",
+      "label": "Kpi 2015 100",
+      "type": "number"
+    },
+    {
+      "key": "endring_12_mnd_prosent",
+      "label": "Endring 12 Mnd Prosent",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "coicop": "01.1.1",
+      "varegruppe": "Brød og kornprodukter",
+      "nivaa": "gruppe",
+      "overordnet_gruppe": "Matvarer",
+      "kpi_2015_100": 140.1,
+      "endring_12_mnd_prosent": 2.9
+    },
+    {
+      "coicop": "01.1.1.1",
+      "varegruppe": "Ris",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Brød og kornprodukter",
+      "kpi_2015_100": 143.4,
+      "endring_12_mnd_prosent": 7.3
+    },
+    {
+      "coicop": "01.1.1.2",
+      "varegruppe": "Mel og andre kornprodukter",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Brød og kornprodukter",
+      "kpi_2015_100": 143.1,
+      "endring_12_mnd_prosent": 4.4
+    },
+    {
+      "coicop": "01.1.1.3",
+      "varegruppe": "Brød",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Brød og kornprodukter",
+      "kpi_2015_100": 144.3,
+      "endring_12_mnd_prosent": 1.1
+    },
+    {
+      "coicop": "01.1.1.4",
+      "varegruppe": "Andre bakervarer",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Brød og kornprodukter",
+      "kpi_2015_100": 138.2,
+      "endring_12_mnd_prosent": 5.6
+    },
+    {
+      "coicop": "01.1.1.5",
+      "varegruppe": "Pizza og paier",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Brød og kornprodukter",
+      "kpi_2015_100": 127.6,
+      "endring_12_mnd_prosent": -1
+    },
+    {
+      "coicop": "01.1.1.6",
+      "varegruppe": "Pastaprodukter og couscous",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Brød og kornprodukter",
+      "kpi_2015_100": 143.6,
+      "endring_12_mnd_prosent": -0.4
+    },
+    {
+      "coicop": "01.1.1.7",
+      "varegruppe": "Frokostkorn",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Brød og kornprodukter",
+      "kpi_2015_100": 153,
+      "endring_12_mnd_prosent": 4.1
+    },
+    {
+      "coicop": "01.1.1.8",
+      "varegruppe": "Andre kornprodukter",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Brød og kornprodukter",
+      "kpi_2015_100": 139.7,
+      "endring_12_mnd_prosent": 4.7
+    },
+    {
+      "coicop": "01.1.2",
+      "varegruppe": "Kjøtt",
+      "nivaa": "gruppe",
+      "overordnet_gruppe": "Matvarer",
+      "kpi_2015_100": 145.4,
+      "endring_12_mnd_prosent": 4.2
+    },
+    {
+      "coicop": "01.1.2.1",
+      "varegruppe": "Storfe- og kalvekjøtt",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Kjøtt",
+      "kpi_2015_100": 169.5,
+      "endring_12_mnd_prosent": 6.9
+    },
+    {
+      "coicop": "01.1.2.2",
+      "varegruppe": "Svinekjøtt",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Kjøtt",
+      "kpi_2015_100": 158.7,
+      "endring_12_mnd_prosent": 4.5
+    },
+    {
+      "coicop": "01.1.2.3",
+      "varegruppe": "Lamme- og geitekjøtt",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Kjøtt",
+      "kpi_2015_100": 145.9,
+      "endring_12_mnd_prosent": 2.2
+    },
+    {
+      "coicop": "01.1.2.4",
+      "varegruppe": "Fjørfe",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Kjøtt",
+      "kpi_2015_100": 149.1,
+      "endring_12_mnd_prosent": -0.5
+    },
+    {
+      "coicop": "01.1.2.5",
+      "varegruppe": "Annet kjøtt",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Kjøtt",
+      "kpi_2015_100": 124.2,
+      "endring_12_mnd_prosent": 2.6
+    },
+    {
+      "coicop": "01.1.2.6",
+      "varegruppe": "Spiselig slakteavfall",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Kjøtt",
+      "kpi_2015_100": 160.9,
+      "endring_12_mnd_prosent": 2.6
+    },
+    {
+      "coicop": "01.1.2.7",
+      "varegruppe": "Tørket, saltet eller røkt kjøtt",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Kjøtt",
+      "kpi_2015_100": 135.5,
+      "endring_12_mnd_prosent": 5.2
+    },
+    {
+      "coicop": "01.1.2.8",
+      "varegruppe": "Annet bearbeidet kjøtt",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Kjøtt",
+      "kpi_2015_100": 147.2,
+      "endring_12_mnd_prosent": 5.1
+    },
+    {
+      "coicop": "01.1.3",
+      "varegruppe": "Fisk og sjømat",
+      "nivaa": "gruppe",
+      "overordnet_gruppe": "Matvarer",
+      "kpi_2015_100": 178.9,
+      "endring_12_mnd_prosent": 6.4
+    },
+    {
+      "coicop": "01.1.3.1",
+      "varegruppe": "Fersk og kjølt fisk",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Fisk og sjømat",
+      "kpi_2015_100": 221.6,
+      "endring_12_mnd_prosent": 7.1
+    },
+    {
+      "coicop": "01.1.3.2",
+      "varegruppe": "Fryst fisk",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Fisk og sjømat",
+      "kpi_2015_100": 221.5,
+      "endring_12_mnd_prosent": 3.3
+    },
+    {
+      "coicop": "01.1.3.4",
+      "varegruppe": "Fryst sjømat",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Fisk og sjømat",
+      "kpi_2015_100": 158.8,
+      "endring_12_mnd_prosent": 7.6
+    },
+    {
+      "coicop": "01.1.3.5",
+      "varegruppe": "Tørket, røkt eller saltet fisk og sjømat",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Fisk og sjømat",
+      "kpi_2015_100": 186.3,
+      "endring_12_mnd_prosent": 7.4
+    },
+    {
+      "coicop": "01.1.3.6",
+      "varegruppe": "Annen konservert eller bearbeidet fisk og sjømat",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Fisk og sjømat",
+      "kpi_2015_100": 150.7,
+      "endring_12_mnd_prosent": 6.5
+    },
+    {
+      "coicop": "01.1.4",
+      "varegruppe": "Melk, ost og egg",
+      "nivaa": "gruppe",
+      "overordnet_gruppe": "Matvarer",
+      "kpi_2015_100": 136.6,
+      "endring_12_mnd_prosent": 4.4
+    },
+    {
+      "coicop": "01.1.4.1",
+      "varegruppe": "Fersk helmelk",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Melk, ost og egg",
+      "kpi_2015_100": 136.2,
+      "endring_12_mnd_prosent": 4.3
+    },
+    {
+      "coicop": "01.1.4.2",
+      "varegruppe": "Fersk lettmelk",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Melk, ost og egg",
+      "kpi_2015_100": 145.1,
+      "endring_12_mnd_prosent": 5.4
+    },
+    {
+      "coicop": "01.1.4.4",
+      "varegruppe": "Yoghurt",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Melk, ost og egg",
+      "kpi_2015_100": 127,
+      "endring_12_mnd_prosent": 2.1
+    },
+    {
+      "coicop": "01.1.4.5",
+      "varegruppe": "Ost og ostemasse",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Melk, ost og egg",
+      "kpi_2015_100": 136.5,
+      "endring_12_mnd_prosent": 4
+    },
+    {
+      "coicop": "01.1.4.6",
+      "varegruppe": "Andre melkeprodukter",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Melk, ost og egg",
+      "kpi_2015_100": 126.2,
+      "endring_12_mnd_prosent": 4.7
+    },
+    {
+      "coicop": "01.1.4.7",
+      "varegruppe": "Egg",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Melk, ost og egg",
+      "kpi_2015_100": 152.1,
+      "endring_12_mnd_prosent": 7.6
+    },
+    {
+      "coicop": "01.1.5",
+      "varegruppe": "Oljer og fett",
+      "nivaa": "gruppe",
+      "overordnet_gruppe": "Matvarer",
+      "kpi_2015_100": 168.8,
+      "endring_12_mnd_prosent": 4
+    },
+    {
+      "coicop": "01.1.5.1",
+      "varegruppe": "Smør",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Oljer og fett",
+      "kpi_2015_100": 156.6,
+      "endring_12_mnd_prosent": 2.2
+    },
+    {
+      "coicop": "01.1.5.2",
+      "varegruppe": "Margarin og annet vegetabilsk fett",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Oljer og fett",
+      "kpi_2015_100": 160.1,
+      "endring_12_mnd_prosent": 8.4
+    },
+    {
+      "coicop": "01.1.5.3",
+      "varegruppe": "Olivenolje",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Oljer og fett",
+      "kpi_2015_100": 207.2,
+      "endring_12_mnd_prosent": -3
+    },
+    {
+      "coicop": "01.1.5.4",
+      "varegruppe": "Andre spiselige oljer",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Oljer og fett",
+      "kpi_2015_100": 201.8,
+      "endring_12_mnd_prosent": -2.5
+    },
+    {
+      "coicop": "01.1.6",
+      "varegruppe": "Frukt",
+      "nivaa": "gruppe",
+      "overordnet_gruppe": "Matvarer",
+      "kpi_2015_100": 137.3,
+      "endring_12_mnd_prosent": 6.5
+    },
+    {
+      "coicop": "01.1.6.1",
+      "varegruppe": "Frisk eller kjølt frukt",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Frukt",
+      "kpi_2015_100": 139.2,
+      "endring_12_mnd_prosent": 4.1
+    },
+    {
+      "coicop": "01.1.6.2",
+      "varegruppe": "Fryst frukt",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Frukt",
+      "kpi_2015_100": 207.5,
+      "endring_12_mnd_prosent": 8.4
+    },
+    {
+      "coicop": "01.1.6.3",
+      "varegruppe": "Tørket frukt og nøtter",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Frukt",
+      "kpi_2015_100": 136.8,
+      "endring_12_mnd_prosent": 15
+    },
+    {
+      "coicop": "01.1.6.4",
+      "varegruppe": "Konservert frukt og fruktbaserte produkter",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Frukt",
+      "kpi_2015_100": 199.4,
+      "endring_12_mnd_prosent": 8.2
+    },
+    {
+      "coicop": "01.1.7",
+      "varegruppe": "Grønnsaker",
+      "nivaa": "gruppe",
+      "overordnet_gruppe": "Matvarer",
+      "kpi_2015_100": 138.9,
+      "endring_12_mnd_prosent": 5.5
+    },
+    {
+      "coicop": "01.1.7.1",
+      "varegruppe": "Friske eller kjølte grønnsaker unntatt poteter og andre knollvekster",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Grønnsaker",
+      "kpi_2015_100": 148.4,
+      "endring_12_mnd_prosent": 6.8
+    },
+    {
+      "coicop": "01.1.7.2",
+      "varegruppe": "Fryste grønnsaker unntatt poteter og andre knollvekster",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Grønnsaker",
+      "kpi_2015_100": 171.4,
+      "endring_12_mnd_prosent": 5.9
+    },
+    {
+      "coicop": "01.1.7.3",
+      "varegruppe": "Tørkede grønnsaker, andre konserverte eller bearbeidede grønnsaker",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Grønnsaker",
+      "kpi_2015_100": 157.6,
+      "endring_12_mnd_prosent": 5.2
+    },
+    {
+      "coicop": "01.1.7.4",
+      "varegruppe": "Poteter",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Grønnsaker",
+      "kpi_2015_100": 143.3,
+      "endring_12_mnd_prosent": 4.4
+    },
+    {
+      "coicop": "01.1.7.5",
+      "varegruppe": "Chips",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Grønnsaker",
+      "kpi_2015_100": 116.7,
+      "endring_12_mnd_prosent": 2.5
+    },
+    {
+      "coicop": "01.1.8",
+      "varegruppe": "Sukker, syltetøy, honning, sjokolade og sukkervarer",
+      "nivaa": "gruppe",
+      "overordnet_gruppe": "Matvarer",
+      "kpi_2015_100": 122.6,
+      "endring_12_mnd_prosent": 7.1
+    },
+    {
+      "coicop": "01.1.8.1",
+      "varegruppe": "Sukker",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Sukker, syltetøy, honning, sjokolade og sukkervarer",
+      "kpi_2015_100": 189.7,
+      "endring_12_mnd_prosent": 13.2
+    },
+    {
+      "coicop": "01.1.8.2",
+      "varegruppe": "Syltetøy, marmelade og honning",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Sukker, syltetøy, honning, sjokolade og sukkervarer",
+      "kpi_2015_100": 154.5,
+      "endring_12_mnd_prosent": 4.5
+    },
+    {
+      "coicop": "01.1.8.3",
+      "varegruppe": "Sjokolade",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Sukker, syltetøy, honning, sjokolade og sukkervarer",
+      "kpi_2015_100": 126.1,
+      "endring_12_mnd_prosent": 11.5
+    },
+    {
+      "coicop": "01.1.8.4",
+      "varegruppe": "Sukkervarer",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Sukker, syltetøy, honning, sjokolade og sukkervarer",
+      "kpi_2015_100": 114.9,
+      "endring_12_mnd_prosent": 3
+    },
+    {
+      "coicop": "01.1.8.5",
+      "varegruppe": "Spiseis og iskrem",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Sukker, syltetøy, honning, sjokolade og sukkervarer",
+      "kpi_2015_100": 135.6,
+      "endring_12_mnd_prosent": 3.3
+    },
+    {
+      "coicop": "01.1.8.6",
+      "varegruppe": "Kunstige sukkererstatninger",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Sukker, syltetøy, honning, sjokolade og sukkervarer",
+      "kpi_2015_100": 139.7,
+      "endring_12_mnd_prosent": 5.7
+    },
+    {
+      "coicop": "01.1.9",
+      "varegruppe": "Andre matvarer",
+      "nivaa": "gruppe",
+      "overordnet_gruppe": "Matvarer",
+      "kpi_2015_100": 138.2,
+      "endring_12_mnd_prosent": 3.8
+    },
+    {
+      "coicop": "01.1.9.1",
+      "varegruppe": "Sauser, smaksingredienser",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Andre matvarer",
+      "kpi_2015_100": 142.9,
+      "endring_12_mnd_prosent": 4.1
+    },
+    {
+      "coicop": "01.1.9.2",
+      "varegruppe": "Salt, krydder og krydderurter",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Andre matvarer",
+      "kpi_2015_100": 136.7,
+      "endring_12_mnd_prosent": 3.5
+    },
+    {
+      "coicop": "01.1.9.3",
+      "varegruppe": "Barnemat",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Andre matvarer",
+      "kpi_2015_100": 123.7,
+      "endring_12_mnd_prosent": 3.5
+    },
+    {
+      "coicop": "01.1.9.4",
+      "varegruppe": "Ferdigretter",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Andre matvarer",
+      "kpi_2015_100": 137.5,
+      "endring_12_mnd_prosent": 4.2
+    },
+    {
+      "coicop": "01.1.9.9",
+      "varegruppe": "Andre matvarer ikke ellers nevnt",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Andre matvarer",
+      "kpi_2015_100": 144.7,
+      "endring_12_mnd_prosent": 3.2
+    },
+    {
+      "coicop": "01.2.1",
+      "varegruppe": "Kaffe, te og kakao",
+      "nivaa": "gruppe",
+      "overordnet_gruppe": "Alkoholfrie drikker",
+      "kpi_2015_100": 152.1,
+      "endring_12_mnd_prosent": 20.4
+    },
+    {
+      "coicop": "01.2.1.1",
+      "varegruppe": "Kaffe",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Kaffe, te og kakao",
+      "kpi_2015_100": 152.3,
+      "endring_12_mnd_prosent": 23.1
+    },
+    {
+      "coicop": "01.2.1.2",
+      "varegruppe": "Te",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Kaffe, te og kakao",
+      "kpi_2015_100": 124.1,
+      "endring_12_mnd_prosent": 1.1
+    },
+    {
+      "coicop": "01.2.1.3",
+      "varegruppe": "Kakao og sjokoladepulver",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Kaffe, te og kakao",
+      "kpi_2015_100": 216.6,
+      "endring_12_mnd_prosent": 26.7
+    },
+    {
+      "coicop": "01.2.2",
+      "varegruppe": "Mineralvann, leskedrikker, frukt- og grønnsaksjuice",
+      "nivaa": "gruppe",
+      "overordnet_gruppe": "Alkoholfrie drikker",
+      "kpi_2015_100": 123.3,
+      "endring_12_mnd_prosent": 3.4
+    },
+    {
+      "coicop": "01.2.2.1",
+      "varegruppe": "Mineralvann eller kildevann",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Mineralvann, leskedrikker, frukt- og grønnsaksjuice",
+      "kpi_2015_100": 130,
+      "endring_12_mnd_prosent": -0.8
+    },
+    {
+      "coicop": "01.2.2.2",
+      "varegruppe": "Leskedrikker",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Mineralvann, leskedrikker, frukt- og grønnsaksjuice",
+      "kpi_2015_100": 117.7,
+      "endring_12_mnd_prosent": 2.5
+    },
+    {
+      "coicop": "01.2.2.3",
+      "varegruppe": "Frukt- og grønnsaksjuice",
+      "nivaa": "undergruppe",
+      "overordnet_gruppe": "Mineralvann, leskedrikker, frukt- og grønnsaksjuice",
+      "kpi_2015_100": 139.4,
+      "endring_12_mnd_prosent": 7.8
+    }
+  ],
+  "meta": {
+    "title": "Prisutvikling på matvarer og drikke etter varegruppe (KPI, desember 2025) - Free Download",
+    "description": "Konsumprisindeksen (2015=100), 12-måneders prisendring for matvarer og alkoholfrie drikkevarer i Norge per desember 2025, fordelt på varegrupper og undergrupper (brød, kjøtt, fisk, melk, ost, frukt, grønnsaker m.m.). Kilde: SSB, tabell 03013. Contains 68 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Prisutvikling på matvarer og drikke etter varegruppe (KPI, desember 2025) | ListBase",
+    "seo_description": "Download Prisutvikling på matvarer og drikke etter varegruppe (KPI, desember 2025) — 68 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 68 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/03013"
+    ]
+  }
+}
