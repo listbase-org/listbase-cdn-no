@@ -1,0 +1,304 @@
+{
+  "id": "no-norske-passasjerer-pa-titanic",
+  "name": "Norske passasjerer på «Titanic»",
+  "title": "Norske passasjerer på «Titanic»",
+  "description": "Norske passasjerer om bord på RMS «Titanic» da skipet forliste i april 1912, med fødselsår, hjemsted, reiseklasse, skjebne (omkom/overlevde) og eventuell livbåt.",
+  "category": "history",
+  "source": "https://no.wikipedia.org/wiki/Liste_over_norske_passasjerer_på_«Titanic»",
+  "source_url": "https://no.wikipedia.org/wiki/Liste_over_norske_passasjerer_på_«Titanic»",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "navn",
+      "label": "Navn",
+      "type": "string"
+    },
+    {
+      "key": "fodt",
+      "label": "Fodt",
+      "type": "number"
+    },
+    {
+      "key": "hjemmehorende",
+      "label": "Hjemmehorende",
+      "type": "string"
+    },
+    {
+      "key": "klasse",
+      "label": "Klasse",
+      "type": "string"
+    },
+    {
+      "key": "skjebne",
+      "label": "Skjebne",
+      "type": "string"
+    },
+    {
+      "key": "livbat",
+      "label": "Livbat",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "navn": "Karen Marie Abelseth",
+      "fodt": 1895,
+      "hjemmehorende": "Romsdals amt",
+      "klasse": "3. klasse",
+      "skjebne": "overlevde",
+      "livbat": "16"
+    },
+    {
+      "navn": "Olaus Jørgensen Abelseth",
+      "fodt": 1886,
+      "hjemmehorende": "Romsdals amt",
+      "klasse": "3. klasse",
+      "skjebne": "overlevde",
+      "livbat": "A"
+    },
+    {
+      "navn": "Albert Kaurin Andersen",
+      "fodt": 1878,
+      "hjemmehorende": "Bergen",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Hans Martin Monsen Birkeland",
+      "fodt": 1890,
+      "hjemmehorende": "Bremnes",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Karl Edwart Dahl",
+      "fodt": 1866,
+      "hjemmehorende": "Kirkenes",
+      "klasse": "3. klasse",
+      "skjebne": "overlevde",
+      "livbat": ""
+    },
+    {
+      "navn": "Arne Joma Fahlstrøm",
+      "fodt": 1893,
+      "hjemmehorende": "Christiania",
+      "klasse": "2. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Daniel Danielsen Grønnestad",
+      "fodt": 1879,
+      "hjemmehorende": "Bokn",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Ingvald Olai Olsen Hagland",
+      "fodt": 1884,
+      "hjemmehorende": "Skåre",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Konrad Mathias Reiersen Hagland",
+      "fodt": 1892,
+      "hjemmehorende": "Skåre",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Johan Martin Holten",
+      "fodt": 1884,
+      "hjemmehorende": "Kristiansund",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Bernt Johannes Johannesen",
+      "fodt": 1882,
+      "hjemmehorende": "Avaldsnes",
+      "klasse": "3. klasse",
+      "skjebne": "overlevde",
+      "livbat": "13"
+    },
+    {
+      "navn": "Johannes Halvorsen Kalvik",
+      "fodt": 1890,
+      "hjemmehorende": "Skånevik",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Fridtjof Arne Madsen",
+      "fodt": 1888,
+      "hjemmehorende": "Trondheim",
+      "klasse": "3. klasse",
+      "skjebne": "overlevde",
+      "livbat": "13"
+    },
+    {
+      "navn": "Karl Albert Midtsjø",
+      "fodt": 1890,
+      "hjemmehorende": "Ski",
+      "klasse": "3. klasse",
+      "skjebne": "overlevde",
+      "livbat": "15"
+    },
+    {
+      "navn": "Sigurd Hansen Moen",
+      "fodt": 1885,
+      "hjemmehorende": "Skjåk",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Albert Johan Moss",
+      "fodt": 1882,
+      "hjemmehorende": "Bergen",
+      "klasse": "3. klasse",
+      "skjebne": "overlevde",
+      "livbat": "B"
+    },
+    {
+      "navn": "Adolf Mathias Nicolai Olsen Humblen",
+      "fodt": 1869,
+      "hjemmehorende": "Humla",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Johannes Hansen Nysveen",
+      "fodt": 1851,
+      "hjemmehorende": "Øyer",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Arthur Carl Olsen",
+      "fodt": 1903,
+      "hjemmehorende": "New York",
+      "klasse": "3. klasse",
+      "skjebne": "overlevde",
+      "livbat": "13"
+    },
+    {
+      "navn": "Carl Sigwart Andreas Olsen",
+      "fodt": 1870,
+      "hjemmehorende": "Trondheim",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Henry Margido Olsen",
+      "fodt": 1884,
+      "hjemmehorende": "Trondheim",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Ole Martin Olsen",
+      "fodt": 1885,
+      "hjemmehorende": "Sør-Dakota",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Thor Andersen Olsvigen",
+      "fodt": 1892,
+      "hjemmehorende": "Ådal",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Olaf Pedersen",
+      "fodt": 1883,
+      "hjemmehorende": "Sandar",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Knud Paust Rommetvedt",
+      "fodt": 1863,
+      "hjemmehorende": "Sola",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Anna Kristine Salkjelsvik",
+      "fodt": 1890,
+      "hjemmehorende": "Skodje",
+      "klasse": "3. klasse",
+      "skjebne": "overlevde",
+      "livbat": "C"
+    },
+    {
+      "navn": "Lena Jakobsen Rasmussen",
+      "fodt": 1849,
+      "hjemmehorende": "Haugesund",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Simon Sivertsen Sæther",
+      "fodt": 1868,
+      "hjemmehorende": "Børsa",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Peter Andreas Laurits Andersen Søholt",
+      "fodt": 1892,
+      "hjemmehorende": "Sjøholt",
+      "klasse": "3. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Engelhart Cornelius Østby",
+      "fodt": 1847,
+      "hjemmehorende": "Christiania",
+      "klasse": "1. klasse",
+      "skjebne": "omkom",
+      "livbat": ""
+    },
+    {
+      "navn": "Helene Ragnhild Østby",
+      "fodt": 1889,
+      "hjemmehorende": "Providence, Rhode Island",
+      "klasse": "1. klasse",
+      "skjebne": "overlevde",
+      "livbat": "5"
+    }
+  ],
+  "meta": {
+    "title": "Norske passasjerer på «Titanic» - Free Download",
+    "description": "Norske passasjerer om bord på RMS «Titanic» da skipet forliste i april 1912, med fødselsår, hjemsted, reiseklasse, skjebne (omkom/overlevde) og eventuell livbåt. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Norske passasjerer på «Titanic» | ListBase",
+    "seo_description": "Download Norske passasjerer på «Titanic» — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Liste_over_norske_passasjerer_på_«Titanic»"
+    ]
+  }
+}

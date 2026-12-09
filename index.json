@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-09T02:32:17.842Z",
-  "total_datasets": 560,
-  "total_records": 1213437,
+  "generated": "2026-12-09T02:32:25.978Z",
+  "total_datasets": 561,
+  "total_records": 1213468,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -6031,6 +6031,33 @@
         "xlsx": {
           "name": "no-norske-byer-etter-grunnleggelse_NO.xlsx",
           "size": 14729
+        }
+      }
+    },
+    {
+      "id": "no-norske-passasjerer-pa-titanic",
+      "name": "Norske passasjerer på «Titanic»",
+      "category": "history",
+      "record_count": 31,
+      "columns": [
+        "navn",
+        "fodt",
+        "hjemmehorende",
+        "klasse",
+        "skjebne",
+        "livbat"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Liste_over_norske_passasjerer_på_«Titanic»",
+      "updated": "2026-12",
+      "size": 7624,
+      "files": {
+        "csv": {
+          "name": "no-norske-passasjerer-pa-titanic_NO.csv",
+          "size": 2191
+        },
+        "xlsx": {
+          "name": "no-norske-passasjerer-pa-titanic_NO.xlsx",
+          "size": 8291
         }
       }
     },
