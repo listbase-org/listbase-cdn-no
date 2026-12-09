@@ -1,0 +1,277 @@
+{
+  "id": "no-innsatte-i-fengsel-etter-fengslingstype",
+  "name": "Innsatte i norske fengsler etter fengslingstype 2002–2025",
+  "title": "Innsatte i norske fengsler etter fengslingstype 2002–2025",
+  "description": "Gjennomsnittlig antall innsatte i norske fengsler per år, totalt og per 100 000 innbyggere, fordelt på varetekt, fengselsdom i anstalt, forvaring og bøtesoning, 2002–2025. Kilde: SSB, tabell 10562.",
+  "category": "law",
+  "source": "https://www.ssb.no/statbank/table/10562",
+  "source_url": "https://www.ssb.no/statbank/table/10562",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "ar",
+      "label": "Ar",
+      "type": "number"
+    },
+    {
+      "key": "innsatte_alle",
+      "label": "Innsatte Alle",
+      "type": "number"
+    },
+    {
+      "key": "innsatte_per_100000_innbyggere",
+      "label": "Innsatte Per 100000 Innbyggere",
+      "type": "number"
+    },
+    {
+      "key": "innsatte_varetekt",
+      "label": "Innsatte Varetekt",
+      "type": "number"
+    },
+    {
+      "key": "innsatte_fengselsdom_anstalt",
+      "label": "Innsatte Fengselsdom Anstalt",
+      "type": "number"
+    },
+    {
+      "key": "innsatte_forvaring",
+      "label": "Innsatte Forvaring",
+      "type": "number"
+    },
+    {
+      "key": "innsatte_botesoning",
+      "label": "Innsatte Botesoning",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ar": 2002,
+      "innsatte_alle": 2832,
+      "innsatte_per_100000_innbyggere": 62.6,
+      "innsatte_varetekt": 666,
+      "innsatte_fengselsdom_anstalt": 2050,
+      "innsatte_forvaring": 64,
+      "innsatte_botesoning": 52
+    },
+    {
+      "ar": 2003,
+      "innsatte_alle": 2944,
+      "innsatte_per_100000_innbyggere": 64.7,
+      "innsatte_varetekt": 644,
+      "innsatte_fengselsdom_anstalt": 2194,
+      "innsatte_forvaring": 69,
+      "innsatte_botesoning": 38
+    },
+    {
+      "ar": 2004,
+      "innsatte_alle": 3028,
+      "innsatte_per_100000_innbyggere": 66.1,
+      "innsatte_varetekt": 618,
+      "innsatte_fengselsdom_anstalt": 2290,
+      "innsatte_forvaring": 72,
+      "innsatte_botesoning": 47
+    },
+    {
+      "ar": 2005,
+      "innsatte_alle": 3124,
+      "innsatte_per_100000_innbyggere": 67.8,
+      "innsatte_varetekt": 585,
+      "innsatte_fengselsdom_anstalt": 2354,
+      "innsatte_forvaring": 76,
+      "innsatte_botesoning": 109
+    },
+    {
+      "ar": 2006,
+      "innsatte_alle": 3250,
+      "innsatte_per_100000_innbyggere": 70,
+      "innsatte_varetekt": 572,
+      "innsatte_fengselsdom_anstalt": 2519,
+      "innsatte_forvaring": 75,
+      "innsatte_botesoning": 85
+    },
+    {
+      "ar": 2007,
+      "innsatte_alle": 3420,
+      "innsatte_per_100000_innbyggere": 73.1,
+      "innsatte_varetekt": 664,
+      "innsatte_fengselsdom_anstalt": 2594,
+      "innsatte_forvaring": 78,
+      "innsatte_botesoning": 84
+    },
+    {
+      "ar": 2008,
+      "innsatte_alle": 3387,
+      "innsatte_per_100000_innbyggere": 71.5,
+      "innsatte_varetekt": 731,
+      "innsatte_fengselsdom_anstalt": 2469,
+      "innsatte_forvaring": 76,
+      "innsatte_botesoning": 112
+    },
+    {
+      "ar": 2009,
+      "innsatte_alle": 3403,
+      "innsatte_per_100000_innbyggere": 70.9,
+      "innsatte_varetekt": 803,
+      "innsatte_fengselsdom_anstalt": 2423,
+      "innsatte_forvaring": 71,
+      "innsatte_botesoning": 106
+    },
+    {
+      "ar": 2010,
+      "innsatte_alle": 3624,
+      "innsatte_per_100000_innbyggere": 74.6,
+      "innsatte_varetekt": 993,
+      "innsatte_fengselsdom_anstalt": 2484,
+      "innsatte_forvaring": 71,
+      "innsatte_botesoning": 77
+    },
+    {
+      "ar": 2011,
+      "innsatte_alle": 3727,
+      "innsatte_per_100000_innbyggere": 75.7,
+      "innsatte_varetekt": 935,
+      "innsatte_fengselsdom_anstalt": 2639,
+      "innsatte_forvaring": 79,
+      "innsatte_botesoning": 74
+    },
+    {
+      "ar": 2012,
+      "innsatte_alle": 3684,
+      "innsatte_per_100000_innbyggere": 73.9,
+      "innsatte_varetekt": 947,
+      "innsatte_fengselsdom_anstalt": 2578,
+      "innsatte_forvaring": 83,
+      "innsatte_botesoning": 75
+    },
+    {
+      "ar": 2013,
+      "innsatte_alle": 3733,
+      "innsatte_per_100000_innbyggere": 73.9,
+      "innsatte_varetekt": 1030,
+      "innsatte_fengselsdom_anstalt": 2551,
+      "innsatte_forvaring": 85,
+      "innsatte_botesoning": 68
+    },
+    {
+      "ar": 2014,
+      "innsatte_alle": 3804,
+      "innsatte_per_100000_innbyggere": 74.5,
+      "innsatte_varetekt": 1051,
+      "innsatte_fengselsdom_anstalt": 2581,
+      "innsatte_forvaring": 88,
+      "innsatte_botesoning": 85
+    },
+    {
+      "ar": 2015,
+      "innsatte_alle": 3863,
+      "innsatte_per_100000_innbyggere": 74.8,
+      "innsatte_varetekt": 1003,
+      "innsatte_fengselsdom_anstalt": 2688,
+      "innsatte_forvaring": 93,
+      "innsatte_botesoning": 79
+    },
+    {
+      "ar": 2016,
+      "innsatte_alle": 3969,
+      "innsatte_per_100000_innbyggere": 76.1,
+      "innsatte_varetekt": 1005,
+      "innsatte_fengselsdom_anstalt": 2774,
+      "innsatte_forvaring": 89,
+      "innsatte_botesoning": 100
+    },
+    {
+      "ar": 2017,
+      "innsatte_alle": 3775,
+      "innsatte_per_100000_innbyggere": 71.8,
+      "innsatte_varetekt": 918,
+      "innsatte_fengselsdom_anstalt": 2666,
+      "innsatte_forvaring": 102,
+      "innsatte_botesoning": 90
+    },
+    {
+      "ar": 2018,
+      "innsatte_alle": 3542,
+      "innsatte_per_100000_innbyggere": 66.9,
+      "innsatte_varetekt": 844,
+      "innsatte_fengselsdom_anstalt": 2513,
+      "innsatte_forvaring": 112,
+      "innsatte_botesoning": 72
+    },
+    {
+      "ar": 2019,
+      "innsatte_alle": 3313,
+      "innsatte_per_100000_innbyggere": 62.2,
+      "innsatte_varetekt": 824,
+      "innsatte_fengselsdom_anstalt": 2340,
+      "innsatte_forvaring": 120,
+      "innsatte_botesoning": 30
+    },
+    {
+      "ar": 2020,
+      "innsatte_alle": 3030,
+      "innsatte_per_100000_innbyggere": 56.4,
+      "innsatte_varetekt": 745,
+      "innsatte_fengselsdom_anstalt": 2134,
+      "innsatte_forvaring": 131,
+      "innsatte_botesoning": 19
+    },
+    {
+      "ar": 2021,
+      "innsatte_alle": 3186,
+      "innsatte_per_100000_innbyggere": 59.1,
+      "innsatte_varetekt": 607,
+      "innsatte_fengselsdom_anstalt": 2417,
+      "innsatte_forvaring": 147,
+      "innsatte_botesoning": 15
+    },
+    {
+      "ar": 2022,
+      "innsatte_alle": 3184,
+      "innsatte_per_100000_innbyggere": 58.7,
+      "innsatte_varetekt": 631,
+      "innsatte_fengselsdom_anstalt": 2379,
+      "innsatte_forvaring": 158,
+      "innsatte_botesoning": 17
+    },
+    {
+      "ar": 2023,
+      "innsatte_alle": 3072,
+      "innsatte_per_100000_innbyggere": 56,
+      "innsatte_varetekt": 704,
+      "innsatte_fengselsdom_anstalt": 2208,
+      "innsatte_forvaring": 156,
+      "innsatte_botesoning": 4
+    },
+    {
+      "ar": 2024,
+      "innsatte_alle": 3106,
+      "innsatte_per_100000_innbyggere": 56,
+      "innsatte_varetekt": 776,
+      "innsatte_fengselsdom_anstalt": 2177,
+      "innsatte_forvaring": 145,
+      "innsatte_botesoning": 8
+    },
+    {
+      "ar": 2025,
+      "innsatte_alle": 3097,
+      "innsatte_per_100000_innbyggere": 55.4,
+      "innsatte_varetekt": 761,
+      "innsatte_fengselsdom_anstalt": 2176,
+      "innsatte_forvaring": 153,
+      "innsatte_botesoning": 7
+    }
+  ],
+  "meta": {
+    "title": "Innsatte i norske fengsler etter fengslingstype 2002–2025 - Free Download",
+    "description": "Gjennomsnittlig antall innsatte i norske fengsler per år, totalt og per 100 000 innbyggere, fordelt på varetekt, fengselsdom i anstalt, forvaring og bøtesoning, 2002–2025. Kilde: SSB, tabell 10562. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Innsatte i norske fengsler etter fengslingstype 2002–2025 | ListBase",
+    "seo_description": "Download Innsatte i norske fengsler etter fengslingstype 2002–2025 — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/10562"
+    ]
+  }
+}

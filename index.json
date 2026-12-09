@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-08T02:33:10.446Z",
-  "total_datasets": 558,
-  "total_records": 1213345,
+  "generated": "2026-12-09T02:32:07.791Z",
+  "total_datasets": 559,
+  "total_records": 1213369,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -6395,6 +6395,34 @@
         "xlsx": {
           "name": "no-hoyesterettsjustitiarius_NO.xlsx",
           "size": 7511
+        }
+      }
+    },
+    {
+      "id": "no-innsatte-i-fengsel-etter-fengslingstype",
+      "name": "Innsatte i norske fengsler etter fengslingstype 2002–2025",
+      "category": "law",
+      "record_count": 24,
+      "columns": [
+        "ar",
+        "innsatte_alle",
+        "innsatte_per_100000_innbyggere",
+        "innsatte_varetekt",
+        "innsatte_fengselsdom_anstalt",
+        "innsatte_forvaring",
+        "innsatte_botesoning"
+      ],
+      "source": "https://www.ssb.no/statbank/table/10562",
+      "updated": "2026-12",
+      "size": 8148,
+      "files": {
+        "csv": {
+          "name": "no-innsatte-i-fengsel-etter-fengslingstype_NO.csv",
+          "size": 1214
+        },
+        "xlsx": {
+          "name": "no-innsatte-i-fengsel-etter-fengslingstype_NO.xlsx",
+          "size": 7779
         }
       }
     },
