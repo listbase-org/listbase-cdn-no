@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-10T02:20:09.119Z",
-  "total_datasets": 562,
-  "total_records": 1213526,
+  "generated": "2026-12-10T02:20:18.601Z",
+  "total_datasets": 563,
+  "total_records": 1213544,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -7153,6 +7153,36 @@
         "xlsx": {
           "name": "no-valgdeltakelse-stortingsvalg-1829-2025_NO.xlsx",
           "size": 8029
+        }
+      }
+    },
+    {
+      "id": "no-velgernes-viktigste-saker-stortingsvalg",
+      "name": "Velgernes viktigste saker ved stortingsvalg 1997–2025",
+      "category": "politics",
+      "record_count": 18,
+      "columns": [
+        "sak",
+        "andel_velgere_1997_pct",
+        "andel_velgere_2001_pct",
+        "andel_velgere_2005_pct",
+        "andel_velgere_2009_pct",
+        "andel_velgere_2013_pct",
+        "andel_velgere_2017_pct",
+        "andel_velgere_2021_pct",
+        "andel_velgere_2025_pct"
+      ],
+      "source": "https://www.ssb.no/statbank/table/11660",
+      "updated": "2026-12",
+      "size": 8678,
+      "files": {
+        "csv": {
+          "name": "no-velgernes-viktigste-saker-stortingsvalg_NO.csv",
+          "size": 1207
+        },
+        "xlsx": {
+          "name": "no-velgernes-viktigste-saker-stortingsvalg_NO.xlsx",
+          "size": 7668
         }
       }
     },

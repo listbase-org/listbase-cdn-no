@@ -1,0 +1,269 @@
+{
+  "id": "no-velgernes-viktigste-saker-stortingsvalg",
+  "name": "Velgernes viktigste saker ved stortingsvalg 1997–2025",
+  "title": "Velgernes viktigste saker ved stortingsvalg 1997–2025",
+  "description": "Andel velgere (prosent) som oppga ulike politiske saker – som helse, skole, miljø og klima, innvandring og skatter – som viktigste sak for partivalget ved stortingsvalgene 1997–2025. Kilde: Statistisk sentralbyrå, valgundersøkelsen, tabell 11660. Verdien 0 kan for de tidligste valgene bety at saken ikke var et eget svaralternativ.",
+  "category": "politics",
+  "source": "https://www.ssb.no/statbank/table/11660",
+  "source_url": "https://www.ssb.no/statbank/table/11660",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "sak",
+      "label": "Sak",
+      "type": "string"
+    },
+    {
+      "key": "andel_velgere_1997_pct",
+      "label": "Andel Velgere 1997 Pct",
+      "type": "number"
+    },
+    {
+      "key": "andel_velgere_2001_pct",
+      "label": "Andel Velgere 2001 Pct",
+      "type": "number"
+    },
+    {
+      "key": "andel_velgere_2005_pct",
+      "label": "Andel Velgere 2005 Pct",
+      "type": "number"
+    },
+    {
+      "key": "andel_velgere_2009_pct",
+      "label": "Andel Velgere 2009 Pct",
+      "type": "number"
+    },
+    {
+      "key": "andel_velgere_2013_pct",
+      "label": "Andel Velgere 2013 Pct",
+      "type": "number"
+    },
+    {
+      "key": "andel_velgere_2017_pct",
+      "label": "Andel Velgere 2017 Pct",
+      "type": "number"
+    },
+    {
+      "key": "andel_velgere_2021_pct",
+      "label": "Andel Velgere 2021 Pct",
+      "type": "number"
+    },
+    {
+      "key": "andel_velgere_2025_pct",
+      "label": "Andel Velgere 2025 Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "sak": "Helse",
+      "andel_velgere_1997_pct": 30,
+      "andel_velgere_2001_pct": 22,
+      "andel_velgere_2005_pct": 15,
+      "andel_velgere_2009_pct": 19,
+      "andel_velgere_2013_pct": 23,
+      "andel_velgere_2017_pct": 12,
+      "andel_velgere_2021_pct": 15,
+      "andel_velgere_2025_pct": 18
+    },
+    {
+      "sak": "Skole og utdanning",
+      "andel_velgere_1997_pct": 14,
+      "andel_velgere_2001_pct": 34,
+      "andel_velgere_2005_pct": 32,
+      "andel_velgere_2009_pct": 29,
+      "andel_velgere_2013_pct": 22,
+      "andel_velgere_2017_pct": 17,
+      "andel_velgere_2021_pct": 11,
+      "andel_velgere_2025_pct": 10
+    },
+    {
+      "sak": "Samferdsel",
+      "andel_velgere_1997_pct": 0,
+      "andel_velgere_2001_pct": 0,
+      "andel_velgere_2005_pct": 3,
+      "andel_velgere_2009_pct": 8,
+      "andel_velgere_2013_pct": 15,
+      "andel_velgere_2017_pct": 8,
+      "andel_velgere_2021_pct": 3,
+      "andel_velgere_2025_pct": 2
+    },
+    {
+      "sak": "Miljø og klima",
+      "andel_velgere_1997_pct": 10,
+      "andel_velgere_2001_pct": 8,
+      "andel_velgere_2005_pct": 8,
+      "andel_velgere_2009_pct": 20,
+      "andel_velgere_2013_pct": 14,
+      "andel_velgere_2017_pct": 19,
+      "andel_velgere_2021_pct": 30,
+      "andel_velgere_2025_pct": 13
+    },
+    {
+      "sak": "Skatter og avgifter",
+      "andel_velgere_1997_pct": 9,
+      "andel_velgere_2001_pct": 34,
+      "andel_velgere_2005_pct": 17,
+      "andel_velgere_2009_pct": 15,
+      "andel_velgere_2013_pct": 14,
+      "andel_velgere_2017_pct": 17,
+      "andel_velgere_2021_pct": 18,
+      "andel_velgere_2025_pct": 25
+    },
+    {
+      "sak": "Eldreomsorg og pensjon",
+      "andel_velgere_1997_pct": 33,
+      "andel_velgere_2001_pct": 16,
+      "andel_velgere_2005_pct": 23,
+      "andel_velgere_2009_pct": 17,
+      "andel_velgere_2013_pct": 13,
+      "andel_velgere_2017_pct": 12,
+      "andel_velgere_2021_pct": 7,
+      "andel_velgere_2025_pct": 7
+    },
+    {
+      "sak": "Innvandring",
+      "andel_velgere_1997_pct": 6,
+      "andel_velgere_2001_pct": 4,
+      "andel_velgere_2005_pct": 6,
+      "andel_velgere_2009_pct": 16,
+      "andel_velgere_2013_pct": 12,
+      "andel_velgere_2017_pct": 23,
+      "andel_velgere_2021_pct": 7,
+      "andel_velgere_2025_pct": 11
+    },
+    {
+      "sak": "Barne- og familiepolitikk",
+      "andel_velgere_1997_pct": 16,
+      "andel_velgere_2001_pct": 14,
+      "andel_velgere_2005_pct": 13,
+      "andel_velgere_2009_pct": 6,
+      "andel_velgere_2013_pct": 8,
+      "andel_velgere_2017_pct": 5,
+      "andel_velgere_2021_pct": 6,
+      "andel_velgere_2025_pct": 8
+    },
+    {
+      "sak": "Økonomi, industri og sysselsetting",
+      "andel_velgere_1997_pct": 10,
+      "andel_velgere_2001_pct": 4,
+      "andel_velgere_2005_pct": 13,
+      "andel_velgere_2009_pct": 12,
+      "andel_velgere_2013_pct": 8,
+      "andel_velgere_2017_pct": 13,
+      "andel_velgere_2021_pct": 12,
+      "andel_velgere_2025_pct": 15
+    },
+    {
+      "sak": "Distriktspolitikk",
+      "andel_velgere_1997_pct": 7,
+      "andel_velgere_2001_pct": 7,
+      "andel_velgere_2005_pct": 9,
+      "andel_velgere_2009_pct": 5,
+      "andel_velgere_2013_pct": 7,
+      "andel_velgere_2017_pct": 12,
+      "andel_velgere_2021_pct": 14,
+      "andel_velgere_2025_pct": 5
+    },
+    {
+      "sak": "Offentlig-privat",
+      "andel_velgere_1997_pct": 2,
+      "andel_velgere_2001_pct": 2,
+      "andel_velgere_2005_pct": 4,
+      "andel_velgere_2009_pct": 3,
+      "andel_velgere_2013_pct": 5,
+      "andel_velgere_2017_pct": 4,
+      "andel_velgere_2021_pct": 2,
+      "andel_velgere_2025_pct": 5
+    },
+    {
+      "sak": "Sosial utjevning og fattigdom",
+      "andel_velgere_1997_pct": 10,
+      "andel_velgere_2001_pct": 5,
+      "andel_velgere_2005_pct": 6,
+      "andel_velgere_2009_pct": 3,
+      "andel_velgere_2013_pct": 3,
+      "andel_velgere_2017_pct": 4,
+      "andel_velgere_2021_pct": 16,
+      "andel_velgere_2025_pct": 8
+    },
+    {
+      "sak": "EU",
+      "andel_velgere_1997_pct": 0,
+      "andel_velgere_2001_pct": 0,
+      "andel_velgere_2005_pct": 3,
+      "andel_velgere_2009_pct": 1,
+      "andel_velgere_2013_pct": 0,
+      "andel_velgere_2017_pct": 1,
+      "andel_velgere_2021_pct": 1,
+      "andel_velgere_2025_pct": 3
+    },
+    {
+      "sak": "Energipolitikk",
+      "andel_velgere_1997_pct": 0,
+      "andel_velgere_2001_pct": 0,
+      "andel_velgere_2005_pct": 0,
+      "andel_velgere_2009_pct": 0,
+      "andel_velgere_2013_pct": 0,
+      "andel_velgere_2017_pct": 0,
+      "andel_velgere_2021_pct": 3,
+      "andel_velgere_2025_pct": 4
+    },
+    {
+      "sak": "Kriminalpolitikk",
+      "andel_velgere_1997_pct": 0,
+      "andel_velgere_2001_pct": 0,
+      "andel_velgere_2005_pct": 2,
+      "andel_velgere_2009_pct": 3,
+      "andel_velgere_2013_pct": 2,
+      "andel_velgere_2017_pct": 0,
+      "andel_velgere_2021_pct": 2,
+      "andel_velgere_2025_pct": 3
+    },
+    {
+      "sak": "Utenriks- og forsvarspolitikk",
+      "andel_velgere_1997_pct": 0,
+      "andel_velgere_2001_pct": 0,
+      "andel_velgere_2005_pct": 3,
+      "andel_velgere_2009_pct": 1,
+      "andel_velgere_2013_pct": 1,
+      "andel_velgere_2017_pct": 4,
+      "andel_velgere_2021_pct": 1,
+      "andel_velgere_2025_pct": 15
+    },
+    {
+      "sak": "Velferd",
+      "andel_velgere_1997_pct": 0,
+      "andel_velgere_2001_pct": 0,
+      "andel_velgere_2005_pct": 1,
+      "andel_velgere_2009_pct": 2,
+      "andel_velgere_2013_pct": 2,
+      "andel_velgere_2017_pct": 2,
+      "andel_velgere_2021_pct": 3,
+      "andel_velgere_2025_pct": 3
+    },
+    {
+      "sak": "Andre moralske spørsmål",
+      "andel_velgere_1997_pct": 0,
+      "andel_velgere_2001_pct": 0,
+      "andel_velgere_2005_pct": 2,
+      "andel_velgere_2009_pct": 3,
+      "andel_velgere_2013_pct": 2,
+      "andel_velgere_2017_pct": 4,
+      "andel_velgere_2021_pct": 3,
+      "andel_velgere_2025_pct": 2
+    }
+  ],
+  "meta": {
+    "title": "Velgernes viktigste saker ved stortingsvalg 1997–2025 - Free Download",
+    "description": "Andel velgere (prosent) som oppga ulike politiske saker – som helse, skole, miljø og klima, innvandring og skatter – som viktigste sak for partivalget ved stortingsvalgene 1997–2025. Kilde: Statistisk sentralbyrå, valgundersøkelsen, tabell 11660. Verdien 0 kan for de tidligste valgene bety at saken ikke var et eget svaralternativ. Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Velgernes viktigste saker ved stortingsvalg 1997–2025 | ListBase",
+    "seo_description": "Download Velgernes viktigste saker ved stortingsvalg 1997–2025 — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/11660"
+    ]
+  }
+}
