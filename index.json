@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-09T02:32:25.978Z",
-  "total_datasets": 561,
-  "total_records": 1213468,
+  "generated": "2026-12-10T02:20:09.119Z",
+  "total_datasets": 562,
+  "total_records": 1213526,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -7128,6 +7128,31 @@
         "xlsx": {
           "name": "no-utenriksministre_NO.xlsx",
           "size": 8478
+        }
+      }
+    },
+    {
+      "id": "no-valgdeltakelse-stortingsvalg-1829-2025",
+      "name": "Valgdeltakelse ved stortingsvalg 1829–2025",
+      "category": "politics",
+      "record_count": 58,
+      "columns": [
+        "valgaar",
+        "valgdeltakelse_totalt_pct",
+        "valgdeltakelse_kvinner_pct",
+        "valgdeltakelse_menn_pct"
+      ],
+      "source": "https://www.ssb.no/statbank/table/11590",
+      "updated": "2026-12",
+      "size": 10847,
+      "files": {
+        "csv": {
+          "name": "no-valgdeltakelse-stortingsvalg-1829-2025_NO.csv",
+          "size": 1585
+        },
+        "xlsx": {
+          "name": "no-valgdeltakelse-stortingsvalg-1829-2025_NO.xlsx",
+          "size": 8029
         }
       }
     },
