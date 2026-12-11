@@ -1,0 +1,1393 @@
+{
+  "id": "no-arlige-temperaturekstremer",
+  "name": "Årlige temperaturekstremer i Norge (1878–2025)",
+  "title": "Årlige temperaturekstremer i Norge (1878–2025)",
+  "description": "Høyeste og laveste målte temperatur i Norge hvert år, med målested og dato.",
+  "category": "science",
+  "source": "https://no.wikipedia.org/wiki/Årlige_temperaturekstremer_i_Norge",
+  "source_url": "https://no.wikipedia.org/wiki/Årlige_temperaturekstremer_i_Norge",
+  "updated": "2026-12",
+  "record_count": 148,
+  "columns": [
+    {
+      "key": "aar",
+      "label": "Aar",
+      "type": "number"
+    },
+    {
+      "key": "hoyeste_temp_c",
+      "label": "Hoyeste Temp C",
+      "type": "number"
+    },
+    {
+      "key": "hoyeste_sted",
+      "label": "Hoyeste Sted",
+      "type": "string"
+    },
+    {
+      "key": "hoyeste_dato",
+      "label": "Hoyeste Dato",
+      "type": "string"
+    },
+    {
+      "key": "laveste_temp_c",
+      "label": "Laveste Temp C",
+      "type": "number"
+    },
+    {
+      "key": "laveste_sted",
+      "label": "Laveste Sted",
+      "type": "string"
+    },
+    {
+      "key": "laveste_dato",
+      "label": "Laveste Dato",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "aar": 1878,
+      "hoyeste_temp_c": 32.2,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "29. juni",
+      "laveste_temp_c": -41.5,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "30. desember"
+    },
+    {
+      "aar": 1879,
+      "hoyeste_temp_c": 30,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "18. juni",
+      "laveste_temp_c": -43.2,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "11. januar"
+    },
+    {
+      "aar": 1880,
+      "hoyeste_temp_c": 31.5,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "18. juni",
+      "laveste_temp_c": -38.7,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "18. november"
+    },
+    {
+      "aar": 1881,
+      "hoyeste_temp_c": 28.3,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "2. juni",
+      "laveste_temp_c": -50.6,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "4. februar"
+    },
+    {
+      "aar": 1882,
+      "hoyeste_temp_c": 30.5,
+      "hoyeste_sted": "Brønnøysund, Nordland",
+      "hoyeste_dato": "17. juli",
+      "laveste_temp_c": -42.6,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "9. januar"
+    },
+    {
+      "aar": 1883,
+      "hoyeste_temp_c": 30.7,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "4. juli",
+      "laveste_temp_c": -38.3,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "14. januar"
+    },
+    {
+      "aar": 1884,
+      "hoyeste_temp_c": 31.6,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "6. juli",
+      "laveste_temp_c": -42.6,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "21. desember"
+    },
+    {
+      "aar": 1885,
+      "hoyeste_temp_c": 29.1,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "6. juli",
+      "laveste_temp_c": -51.3,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "31. desember"
+    },
+    {
+      "aar": 1886,
+      "hoyeste_temp_c": 30,
+      "hoyeste_sted": "Gjesvær, Finnmark",
+      "hoyeste_dato": "18. juli",
+      "laveste_temp_c": -51.4,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "1. januar"
+    },
+    {
+      "aar": 1887,
+      "hoyeste_temp_c": 33.2,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "1. juli",
+      "laveste_temp_c": -41.4,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "27. desember"
+    },
+    {
+      "aar": 1888,
+      "hoyeste_temp_c": 33.9,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "25. juni",
+      "laveste_temp_c": -45.1,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "4. mars"
+    },
+    {
+      "aar": 1889,
+      "hoyeste_temp_c": 34,
+      "hoyeste_sted": "Voss, Hordaland",
+      "hoyeste_dato": "5. juli",
+      "laveste_temp_c": -40.4,
+      "laveste_sted": "Hattfjelldal, Nordland",
+      "laveste_dato": "12. februar"
+    },
+    {
+      "aar": 1890,
+      "hoyeste_temp_c": 27.7,
+      "hoyeste_sted": "Holmestrand, Vestfold",
+      "hoyeste_dato": "18. juni",
+      "laveste_temp_c": -38,
+      "laveste_sted": "Kautokeino, Finnmark",
+      "laveste_dato": "25. november"
+    },
+    {
+      "aar": 1891,
+      "hoyeste_temp_c": 32.5,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "26. juni",
+      "laveste_temp_c": -38.7,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "5. januar"
+    },
+    {
+      "aar": 1892,
+      "hoyeste_temp_c": 29,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "29. juni",
+      "laveste_temp_c": -43.4,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "19. februar"
+    },
+    {
+      "aar": 1893,
+      "hoyeste_temp_c": 31,
+      "hoyeste_sted": "Voss, Hordaland",
+      "hoyeste_dato": "9. juli",
+      "laveste_temp_c": -49.4,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "13. januar"
+    },
+    {
+      "aar": 1894,
+      "hoyeste_temp_c": 32.4,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "7. juli",
+      "laveste_temp_c": -39.2,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "3. januar"
+    },
+    {
+      "aar": 1895,
+      "hoyeste_temp_c": 29.9,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "7. juni",
+      "laveste_temp_c": -41.4,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "13. februar"
+    },
+    {
+      "aar": 1896,
+      "hoyeste_temp_c": 33.5,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "12. juni",
+      "laveste_temp_c": -39.3,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "8. februar"
+    },
+    {
+      "aar": 1897,
+      "hoyeste_temp_c": 33.4,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "17. juli",
+      "laveste_temp_c": -43.1,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "8. februar"
+    },
+    {
+      "aar": 1898,
+      "hoyeste_temp_c": 29,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "11. juli",
+      "laveste_temp_c": -45.3,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "9. februar"
+    },
+    {
+      "aar": 1899,
+      "hoyeste_temp_c": 32.7,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "13. juli",
+      "laveste_temp_c": -40.3,
+      "laveste_sted": "Kautokeino, Finnmark",
+      "laveste_dato": "23. januar"
+    },
+    {
+      "aar": 1900,
+      "hoyeste_temp_c": 30.8,
+      "hoyeste_sted": "Trondheim, Sør-Trøndelag",
+      "hoyeste_dato": "13. juli",
+      "laveste_temp_c": -43.5,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "9. februar"
+    },
+    {
+      "aar": 1901,
+      "hoyeste_temp_c": 35,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "21. juli",
+      "laveste_temp_c": -43.1,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "3. desember"
+    },
+    {
+      "aar": 1902,
+      "hoyeste_temp_c": 31.9,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "26. juni",
+      "laveste_temp_c": -43.1,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "12. februar"
+    },
+    {
+      "aar": 1903,
+      "hoyeste_temp_c": 30,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "27. juli",
+      "laveste_temp_c": -38.3,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "27. november"
+    },
+    {
+      "aar": 1904,
+      "hoyeste_temp_c": 33.8,
+      "hoyeste_sted": "Ås, Akershus",
+      "hoyeste_dato": "29. juli",
+      "laveste_temp_c": -46.8,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "31. desember"
+    },
+    {
+      "aar": 1905,
+      "hoyeste_temp_c": 31,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "26. juni",
+      "laveste_temp_c": -45.8,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "8. januar"
+    },
+    {
+      "aar": 1906,
+      "hoyeste_temp_c": 33,
+      "hoyeste_sted": "Oppstryn, Sogn og Fjordane",
+      "hoyeste_dato": "31. juli",
+      "laveste_temp_c": -39,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "25. februar"
+    },
+    {
+      "aar": 1907,
+      "hoyeste_temp_c": 30,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "15. juli",
+      "laveste_temp_c": -39.3,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "25. desember"
+    },
+    {
+      "aar": 1908,
+      "hoyeste_temp_c": 29.9,
+      "hoyeste_sted": "Kristiansand, Vest-Agder",
+      "hoyeste_dato": "28. juni",
+      "laveste_temp_c": -43.5,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "10. januar"
+    },
+    {
+      "aar": 1909,
+      "hoyeste_temp_c": 29.1,
+      "hoyeste_sted": "Rena, Hedmark",
+      "hoyeste_dato": "17. juni",
+      "laveste_temp_c": -42,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "4. mars"
+    },
+    {
+      "aar": 1910,
+      "hoyeste_temp_c": 31,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "12. juni",
+      "laveste_temp_c": -41,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "14. november"
+    },
+    {
+      "aar": 1911,
+      "hoyeste_temp_c": 32.8,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "1. august",
+      "laveste_temp_c": -41.3,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "21. februar"
+    },
+    {
+      "aar": 1912,
+      "hoyeste_temp_c": 32.6,
+      "hoyeste_sted": "Trondheim, Sør-Trøndelag",
+      "hoyeste_dato": "13. juli",
+      "laveste_temp_c": -46.6,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "1. februar"
+    },
+    {
+      "aar": 1913,
+      "hoyeste_temp_c": 31.8,
+      "hoyeste_sted": "Ås, Akershus",
+      "hoyeste_dato": "3. juli",
+      "laveste_temp_c": -44.6,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "29. januar"
+    },
+    {
+      "aar": 1914,
+      "hoyeste_temp_c": 32.4,
+      "hoyeste_sted": "Karasjok, Finnmark",
+      "hoyeste_dato": "7. juli",
+      "laveste_temp_c": -50.4,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "13. januar"
+    },
+    {
+      "aar": 1915,
+      "hoyeste_temp_c": 30.6,
+      "hoyeste_sted": "Alta, Finnmark",
+      "hoyeste_dato": "28. juli",
+      "laveste_temp_c": -43,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "23. desember"
+    },
+    {
+      "aar": 1916,
+      "hoyeste_temp_c": 31,
+      "hoyeste_sted": "Ås, Akershus",
+      "hoyeste_dato": "25. juli",
+      "laveste_temp_c": -40,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "24. desember"
+    },
+    {
+      "aar": 1917,
+      "hoyeste_temp_c": 30.1,
+      "hoyeste_sted": "Trondheim, Sør-Trøndelag",
+      "hoyeste_dato": "2. august",
+      "laveste_temp_c": -46.7,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "6. januar"
+    },
+    {
+      "aar": 1918,
+      "hoyeste_temp_c": 28.6,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "3. juli",
+      "laveste_temp_c": -50,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "11. januar"
+    },
+    {
+      "aar": 1919,
+      "hoyeste_temp_c": 30.5,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "10. juli",
+      "laveste_temp_c": -43.9,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "24. desember"
+    },
+    {
+      "aar": 1920,
+      "hoyeste_temp_c": 34.3,
+      "hoyeste_sted": "Šihččajávri, Finnmark",
+      "hoyeste_dato": "23. juni",
+      "laveste_temp_c": -37.8,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "21. desember"
+    },
+    {
+      "aar": 1921,
+      "hoyeste_temp_c": 30.4,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "17. juli",
+      "laveste_temp_c": -40.5,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "29. januar"
+    },
+    {
+      "aar": 1922,
+      "hoyeste_temp_c": 29.8,
+      "hoyeste_sted": "Gjesvær, Finnmark",
+      "hoyeste_dato": "26. juli",
+      "laveste_temp_c": -41.8,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "5. februar"
+    },
+    {
+      "aar": 1923,
+      "hoyeste_temp_c": 31.1,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "8. juli",
+      "laveste_temp_c": -40.5,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "24. desember"
+    },
+    {
+      "aar": 1924,
+      "hoyeste_temp_c": 28.7,
+      "hoyeste_sted": "Šihččajávri, Finnmark",
+      "hoyeste_dato": "22. juli",
+      "laveste_temp_c": -46,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "28. januar"
+    },
+    {
+      "aar": 1925,
+      "hoyeste_temp_c": 33,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "22. juli",
+      "laveste_temp_c": -41,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "16. desember"
+    },
+    {
+      "aar": 1926,
+      "hoyeste_temp_c": 31.1,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "13. juli",
+      "laveste_temp_c": -42,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "20. februar"
+    },
+    {
+      "aar": 1927,
+      "hoyeste_temp_c": 30.3,
+      "hoyeste_sted": "Trondheim, Sør-Trøndelag",
+      "hoyeste_dato": "8. juli",
+      "laveste_temp_c": -38.4,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "28. desember"
+    },
+    {
+      "aar": 1928,
+      "hoyeste_temp_c": 27.1,
+      "hoyeste_sted": "Observatoriet, Oslo",
+      "hoyeste_dato": "15. juli",
+      "laveste_temp_c": -38,
+      "laveste_sted": "Hattfjelldal, Nordland",
+      "laveste_dato": "19. januar"
+    },
+    {
+      "aar": 1929,
+      "hoyeste_temp_c": 29.2,
+      "hoyeste_sted": "Notodden, Telemark",
+      "hoyeste_dato": "27. juli",
+      "laveste_temp_c": -39.6,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "21. januar"
+    },
+    {
+      "aar": 1930,
+      "hoyeste_temp_c": 31.5,
+      "hoyeste_sted": "Kirkenes, Finnmark",
+      "hoyeste_dato": "6. juli",
+      "laveste_temp_c": -39.8,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "3. februar"
+    },
+    {
+      "aar": 1931,
+      "hoyeste_temp_c": 30.4,
+      "hoyeste_sted": "Trondheim, Sør-Trøndelag",
+      "hoyeste_dato": "7. juli",
+      "laveste_temp_c": -38,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "21. januar"
+    },
+    {
+      "aar": 1932,
+      "hoyeste_temp_c": 29.5,
+      "hoyeste_sted": "Bygdøy, Oslo",
+      "hoyeste_dato": "11. juli",
+      "laveste_temp_c": -38.8,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "11. mars"
+    },
+    {
+      "aar": 1933,
+      "hoyeste_temp_c": 33.3,
+      "hoyeste_sted": "Fortun, Sogn og Fjordane",
+      "hoyeste_dato": "8. juli",
+      "laveste_temp_c": -39.8,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "16. februar"
+    },
+    {
+      "aar": 1934,
+      "hoyeste_temp_c": 30.7,
+      "hoyeste_sted": "Karasjok, Finnmark",
+      "hoyeste_dato": "15. juli",
+      "laveste_temp_c": -40.9,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "12. februar"
+    },
+    {
+      "aar": 1935,
+      "hoyeste_temp_c": 31.6,
+      "hoyeste_sted": "Bygdøy, Oslo",
+      "hoyeste_dato": "24. juni",
+      "laveste_temp_c": -40.5,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "6. februar"
+    },
+    {
+      "aar": 1936,
+      "hoyeste_temp_c": 31.4,
+      "hoyeste_sted": "Bygdøy, Oslo",
+      "hoyeste_dato": "22. juni",
+      "laveste_temp_c": -41.6,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "15. februar"
+    },
+    {
+      "aar": 1937,
+      "hoyeste_temp_c": 31.8,
+      "hoyeste_sted": "Engerdal, Hedmark",
+      "hoyeste_dato": "7. juli",
+      "laveste_temp_c": -41,
+      "laveste_sted": "Šihččajávri, Finnmark",
+      "laveste_dato": "26. februar"
+    },
+    {
+      "aar": 1938,
+      "hoyeste_temp_c": 30.9,
+      "hoyeste_sted": "Kongsberg, Buskerud",
+      "hoyeste_dato": "9. august",
+      "laveste_temp_c": -36.2,
+      "laveste_sted": "Kautokeino, Finnmark",
+      "laveste_dato": "22. desember"
+    },
+    {
+      "aar": 1939,
+      "hoyeste_temp_c": 31.7,
+      "hoyeste_sted": "Fagerlidal, Troms",
+      "hoyeste_dato": "20. juni",
+      "laveste_temp_c": -46,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "31. desember"
+    },
+    {
+      "aar": 1940,
+      "hoyeste_temp_c": 30.7,
+      "hoyeste_sted": "Gvarv, Telemark",
+      "hoyeste_dato": "20. juni",
+      "laveste_temp_c": -43.4,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "31. desember"
+    },
+    {
+      "aar": 1941,
+      "hoyeste_temp_c": 32.5,
+      "hoyeste_sted": "Vinstra, Oppland",
+      "hoyeste_dato": "11. juli",
+      "laveste_temp_c": -47.2,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "2. januar"
+    },
+    {
+      "aar": 1942,
+      "hoyeste_temp_c": 28.1,
+      "hoyeste_sted": "Gvarv, Telemark",
+      "hoyeste_dato": "28. august",
+      "laveste_temp_c": -44,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "26. januar"
+    },
+    {
+      "aar": 1943,
+      "hoyeste_temp_c": 31.1,
+      "hoyeste_sted": "Kongsberg, Buskerud",
+      "hoyeste_dato": "15. juli",
+      "laveste_temp_c": -42.7,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "1. januar"
+    },
+    {
+      "aar": 1944,
+      "hoyeste_temp_c": 31.2,
+      "hoyeste_sted": "Rena, Hedmark",
+      "hoyeste_dato": "9. juli",
+      "laveste_temp_c": -42,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "10. januar"
+    },
+    {
+      "aar": 1945,
+      "hoyeste_temp_c": 34.5,
+      "hoyeste_sted": "Stjørdal, Nord-Trøndelag",
+      "hoyeste_dato": "17. juli",
+      "laveste_temp_c": -37.1,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "30. november"
+    },
+    {
+      "aar": 1946,
+      "hoyeste_temp_c": 28.6,
+      "hoyeste_sted": "Rena, Hedmark",
+      "hoyeste_dato": "29. mai",
+      "laveste_temp_c": -43.2,
+      "laveste_sted": "Kautokeino, Finnmark",
+      "laveste_dato": "10. januar"
+    },
+    {
+      "aar": 1947,
+      "hoyeste_temp_c": 33.7,
+      "hoyeste_sted": "Blindern, Oslo",
+      "hoyeste_dato": "29. juni",
+      "laveste_temp_c": -47.2,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "25. desember"
+    },
+    {
+      "aar": 1948,
+      "hoyeste_temp_c": 33.6,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "31. juli",
+      "laveste_temp_c": -43.5,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "6. januar"
+    },
+    {
+      "aar": 1949,
+      "hoyeste_temp_c": 32.1,
+      "hoyeste_sted": "Kristiansand, Vest-Agder",
+      "hoyeste_dato": "11. juli",
+      "laveste_temp_c": -40.8,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "3. mars"
+    },
+    {
+      "aar": 1950,
+      "hoyeste_temp_c": 28,
+      "hoyeste_sted": "Kristiansand, Vest-Agder",
+      "hoyeste_dato": "6. juni",
+      "laveste_temp_c": -44.1,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "18. januar"
+    },
+    {
+      "aar": 1951,
+      "hoyeste_temp_c": 25.9,
+      "hoyeste_sted": "Kristiansand, Vest-Agder",
+      "hoyeste_dato": "5. juni",
+      "laveste_temp_c": -42,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "7. januar"
+    },
+    {
+      "aar": 1952,
+      "hoyeste_temp_c": 30.6,
+      "hoyeste_sted": "Vang, Hedmark",
+      "hoyeste_dato": "7. juli",
+      "laveste_temp_c": -36.9,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "27. januar"
+    },
+    {
+      "aar": 1953,
+      "hoyeste_temp_c": 31,
+      "hoyeste_sted": "Blindern, Oslo",
+      "hoyeste_dato": "28. juni",
+      "laveste_temp_c": -43.5,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "8. februar"
+    },
+    {
+      "aar": 1954,
+      "hoyeste_temp_c": 29.6,
+      "hoyeste_sted": "Alta, Finnmark",
+      "hoyeste_dato": "14. juli",
+      "laveste_temp_c": -39.9,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "23. januar"
+    },
+    {
+      "aar": 1955,
+      "hoyeste_temp_c": 34.2,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "30. juli",
+      "laveste_temp_c": -40.9,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "17. februar"
+    },
+    {
+      "aar": 1956,
+      "hoyeste_temp_c": 30.1,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "20. juni",
+      "laveste_temp_c": -42.7,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "28. januar"
+    },
+    {
+      "aar": 1957,
+      "hoyeste_temp_c": 31,
+      "hoyeste_sted": "Drag, Nordland",
+      "hoyeste_dato": "29. juli",
+      "laveste_temp_c": -41.5,
+      "laveste_sted": "Pasvik, Finnmark",
+      "laveste_dato": "14. mars"
+    },
+    {
+      "aar": 1958,
+      "hoyeste_temp_c": 32.2,
+      "hoyeste_sted": "Voss, Hordaland",
+      "hoyeste_dato": "3. juli",
+      "laveste_temp_c": -44.5,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "8. februar"
+    },
+    {
+      "aar": 1959,
+      "hoyeste_temp_c": 31.6,
+      "hoyeste_sted": "Vinger, Hedmark",
+      "hoyeste_dato": "28. juli",
+      "laveste_temp_c": -42,
+      "laveste_sted": "Kautokeino, Finnmark",
+      "laveste_dato": "21. januar"
+    },
+    {
+      "aar": 1960,
+      "hoyeste_temp_c": 32.1,
+      "hoyeste_sted": "Karpbukt, Finnmark",
+      "hoyeste_dato": "29. juli",
+      "laveste_temp_c": -42.5,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "20. februar"
+    },
+    {
+      "aar": 1961,
+      "hoyeste_temp_c": 30.4,
+      "hoyeste_sted": "Karasjok, Finnmark",
+      "hoyeste_dato": "16. juli",
+      "laveste_temp_c": -46.4,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "26. desember"
+    },
+    {
+      "aar": 1962,
+      "hoyeste_temp_c": 28.6,
+      "hoyeste_sted": "Valldal, Møre og Romsdal",
+      "hoyeste_dato": "11. juli",
+      "laveste_temp_c": -43,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "16. februar"
+    },
+    {
+      "aar": 1963,
+      "hoyeste_temp_c": 31.1,
+      "hoyeste_sted": "Vinstra, Oppland",
+      "hoyeste_dato": "4. juli",
+      "laveste_temp_c": -45.6,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "18. februar"
+    },
+    {
+      "aar": 1964,
+      "hoyeste_temp_c": 30.5,
+      "hoyeste_sted": "Brekke sluse, Østfold",
+      "hoyeste_dato": "14. juni",
+      "laveste_temp_c": -42.6,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "15. februar"
+    },
+    {
+      "aar": 1965,
+      "hoyeste_temp_c": 29.7,
+      "hoyeste_sted": "Snåsa, Nord-Trøndelag",
+      "hoyeste_dato": "22. juli",
+      "laveste_temp_c": -44,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "11. januar"
+    },
+    {
+      "aar": 1966,
+      "hoyeste_temp_c": 32.5,
+      "hoyeste_sted": "Gvarv, Telemark",
+      "hoyeste_dato": "17. juni",
+      "laveste_temp_c": -50,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "2. februar"
+    },
+    {
+      "aar": 1967,
+      "hoyeste_temp_c": 30.4,
+      "hoyeste_sted": "Kongsberg, Buskerud",
+      "hoyeste_dato": "16. juni",
+      "laveste_temp_c": -43.6,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "29. januar"
+    },
+    {
+      "aar": 1968,
+      "hoyeste_temp_c": 32.5,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "14. juni",
+      "laveste_temp_c": -41,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "5. januar"
+    },
+    {
+      "aar": 1969,
+      "hoyeste_temp_c": 33,
+      "hoyeste_sted": "Meråker, Nord-Trøndelag",
+      "hoyeste_dato": "1. august",
+      "laveste_temp_c": -42.6,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "21. desember"
+    },
+    {
+      "aar": 1970,
+      "hoyeste_temp_c": 35.6,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "20. juni",
+      "laveste_temp_c": -45,
+      "laveste_sted": "Pasvik, Finnmark",
+      "laveste_dato": "16. januar"
+    },
+    {
+      "aar": 1971,
+      "hoyeste_temp_c": 31.7,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "8. juli",
+      "laveste_temp_c": -44.2,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "28. februar"
+    },
+    {
+      "aar": 1972,
+      "hoyeste_temp_c": 33.1,
+      "hoyeste_sted": "Finnøy, Nordland",
+      "hoyeste_dato": "3. juli",
+      "laveste_temp_c": -36.5,
+      "laveste_sted": "Drevsjø, Hedmark",
+      "laveste_dato": "30. januar"
+    },
+    {
+      "aar": 1973,
+      "hoyeste_temp_c": 31.8,
+      "hoyeste_sted": "Alta lufthavn, Finnmark",
+      "hoyeste_dato": "8. juli",
+      "laveste_temp_c": -40,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "15. november"
+    },
+    {
+      "aar": 1974,
+      "hoyeste_temp_c": 31.6,
+      "hoyeste_sted": "Kirkenes lufthavn, Finnmark",
+      "hoyeste_dato": "19. juni",
+      "laveste_temp_c": -38.4,
+      "laveste_sted": "Pasvik, Finnmark",
+      "laveste_dato": "29. januar"
+    },
+    {
+      "aar": 1975,
+      "hoyeste_temp_c": 35,
+      "hoyeste_sted": "Staur forsøksgård, Hedmark",
+      "hoyeste_dato": "6. august",
+      "laveste_temp_c": -40.5,
+      "laveste_sted": "Pasvik, Finnmark",
+      "laveste_dato": "18. februar"
+    },
+    {
+      "aar": 1976,
+      "hoyeste_temp_c": 31.3,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "6. juli",
+      "laveste_temp_c": -45,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "10. januar"
+    },
+    {
+      "aar": 1977,
+      "hoyeste_temp_c": 33.2,
+      "hoyeste_sted": "Dalen, Telemark",
+      "hoyeste_dato": "10. juli",
+      "laveste_temp_c": -43.5,
+      "laveste_sted": "Kautokeino, Finnmark",
+      "laveste_dato": "24. januar"
+    },
+    {
+      "aar": 1978,
+      "hoyeste_temp_c": 30.7,
+      "hoyeste_sted": "Sola, Rogaland",
+      "hoyeste_dato": "31. juli",
+      "laveste_temp_c": -45.4,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "28. januar"
+    },
+    {
+      "aar": 1979,
+      "hoyeste_temp_c": 30,
+      "hoyeste_sted": "Prestebakke, Østfold",
+      "hoyeste_dato": "1. juni",
+      "laveste_temp_c": -46.1,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "1. januar"
+    },
+    {
+      "aar": 1980,
+      "hoyeste_temp_c": 31.5,
+      "hoyeste_sted": "Byglandsfjord, Aust-Agder",
+      "hoyeste_dato": "5. juni",
+      "laveste_temp_c": -45,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "25. januar"
+    },
+    {
+      "aar": 1981,
+      "hoyeste_temp_c": 29.2,
+      "hoyeste_sted": "Harran, Nord-Trøndelag",
+      "hoyeste_dato": "10. juli",
+      "laveste_temp_c": -44.6,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "19. januar"
+    },
+    {
+      "aar": 1982,
+      "hoyeste_temp_c": 35,
+      "hoyeste_sted": "Drammen, Buskerud",
+      "hoyeste_dato": "3. august",
+      "laveste_temp_c": -45.7,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "6. januar"
+    },
+    {
+      "aar": 1983,
+      "hoyeste_temp_c": 32.2,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "11. juli",
+      "laveste_temp_c": -38.8,
+      "laveste_sted": "Čoavddatmohkki, Finnmark",
+      "laveste_dato": "26. desember"
+    },
+    {
+      "aar": 1984,
+      "hoyeste_temp_c": 29.3,
+      "hoyeste_sted": "Fortun, Sogn og Fjordane",
+      "hoyeste_dato": "9. juli",
+      "laveste_temp_c": -40.2,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "26. januar"
+    },
+    {
+      "aar": 1985,
+      "hoyeste_temp_c": 30.5,
+      "hoyeste_sted": "Værnes, Nord-Trøndelag",
+      "hoyeste_dato": "6. juli",
+      "laveste_temp_c": -43.2,
+      "laveste_sted": "Šihččajávri, Finnmark",
+      "laveste_dato": "4. februar"
+    },
+    {
+      "aar": 1986,
+      "hoyeste_temp_c": 34.6,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "1. juli",
+      "laveste_temp_c": -42.7,
+      "laveste_sted": "Čoavddatmohkki, Finnmark",
+      "laveste_dato": "16. desember"
+    },
+    {
+      "aar": 1987,
+      "hoyeste_temp_c": 30.8,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "22. juli",
+      "laveste_temp_c": -47,
+      "laveste_sted": "Drevsjø, Hedmark",
+      "laveste_dato": "10. januar"
+    },
+    {
+      "aar": 1988,
+      "hoyeste_temp_c": 35.2,
+      "hoyeste_sted": "Fornebu, Akershus",
+      "hoyeste_dato": "27. juni",
+      "laveste_temp_c": -41.5,
+      "laveste_sted": "Pasvik, Finnmark",
+      "laveste_dato": "28. desember"
+    },
+    {
+      "aar": 1989,
+      "hoyeste_temp_c": 32.8,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "4. juli",
+      "laveste_temp_c": -40,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "15. desember"
+    },
+    {
+      "aar": 1990,
+      "hoyeste_temp_c": 31,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "3. august",
+      "laveste_temp_c": -42.4,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "12. januar"
+    },
+    {
+      "aar": 1991,
+      "hoyeste_temp_c": 34.6,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "7. juli",
+      "laveste_temp_c": -37.6,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "24. desember"
+    },
+    {
+      "aar": 1992,
+      "hoyeste_temp_c": 30.2,
+      "hoyeste_sted": "Fjærland, Sogn og Fjordane",
+      "hoyeste_dato": "11. juni",
+      "laveste_temp_c": -35.1,
+      "laveste_sted": "Øverbygd, Troms",
+      "laveste_dato": "10. januar"
+    },
+    {
+      "aar": 1993,
+      "hoyeste_temp_c": 29.8,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "10. juni",
+      "laveste_temp_c": -39,
+      "laveste_sted": "Šihččajávri, Finnmark",
+      "laveste_dato": "21. februar"
+    },
+    {
+      "aar": 1994,
+      "hoyeste_temp_c": 32.3,
+      "hoyeste_sted": "Værnes, Nord-Trøndelag",
+      "hoyeste_dato": "26. juli",
+      "laveste_temp_c": -39.6,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "29. januar"
+    },
+    {
+      "aar": 1995,
+      "hoyeste_temp_c": 33.6,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "25. juni",
+      "laveste_temp_c": -43.6,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "30. desember"
+    },
+    {
+      "aar": 1996,
+      "hoyeste_temp_c": 32.6,
+      "hoyeste_sted": "Saltdal, Nordland",
+      "hoyeste_dato": "11. august",
+      "laveste_temp_c": -40,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "2. januar"
+    },
+    {
+      "aar": 1997,
+      "hoyeste_temp_c": 31.5,
+      "hoyeste_sted": "Kongsberg, Buskerud",
+      "hoyeste_dato": "13. august",
+      "laveste_temp_c": -41.6,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "16. februar"
+    },
+    {
+      "aar": 1998,
+      "hoyeste_temp_c": 28.5,
+      "hoyeste_sted": "Tennevoll, Troms",
+      "hoyeste_dato": "13. juli",
+      "laveste_temp_c": -44.8,
+      "laveste_sted": "Šihččajávri, Finnmark",
+      "laveste_dato": "4. februar"
+    },
+    {
+      "aar": 1999,
+      "hoyeste_temp_c": 31.4,
+      "hoyeste_sted": "Banak, Finnmark",
+      "hoyeste_dato": "15. juli",
+      "laveste_temp_c": -51.2,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "28. januar"
+    },
+    {
+      "aar": 2000,
+      "hoyeste_temp_c": 30.2,
+      "hoyeste_sted": "Kirkenes lufthavn, Finnmark",
+      "hoyeste_dato": "19. juli",
+      "laveste_temp_c": -37.6,
+      "laveste_sted": "Čoavddatmohkki, Finnmark",
+      "laveste_dato": "29. januar"
+    },
+    {
+      "aar": 2001,
+      "hoyeste_temp_c": 31.5,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "5. juli",
+      "laveste_temp_c": -43.9,
+      "laveste_sted": "Drevsjø, Hedmark",
+      "laveste_dato": "4. februar"
+    },
+    {
+      "aar": 2002,
+      "hoyeste_temp_c": 32.5,
+      "hoyeste_sted": "Høylandet, Nord-Trøndelag",
+      "hoyeste_dato": "9. juni",
+      "laveste_temp_c": -40.6,
+      "laveste_sted": "Kautokeino, Finnmark",
+      "laveste_dato": "24. januar"
+    },
+    {
+      "aar": 2003,
+      "hoyeste_temp_c": 33.1,
+      "hoyeste_sted": "Nesbyen, Buskerud",
+      "hoyeste_dato": "10. august",
+      "laveste_temp_c": -42.5,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "1. februar"
+    },
+    {
+      "aar": 2004,
+      "hoyeste_temp_c": 32.4,
+      "hoyeste_sted": "Voss, Hordaland",
+      "hoyeste_dato": "11. august",
+      "laveste_temp_c": -37.5,
+      "laveste_sted": "Šihččajávri, Finnmark",
+      "laveste_dato": "10. februar"
+    },
+    {
+      "aar": 2005,
+      "hoyeste_temp_c": 32.1,
+      "hoyeste_sted": "Notodden lufthavn, Telemark",
+      "hoyeste_dato": "12. juli",
+      "laveste_temp_c": -39.4,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "2. mars"
+    },
+    {
+      "aar": 2006,
+      "hoyeste_temp_c": 32.2,
+      "hoyeste_sted": "Meråker, Nord-Trøndelag",
+      "hoyeste_dato": "12. juni",
+      "laveste_temp_c": -41.4,
+      "laveste_sted": "Čoavddatmohkki, Finnmark",
+      "laveste_dato": "3. mars"
+    },
+    {
+      "aar": 2007,
+      "hoyeste_temp_c": 32.1,
+      "hoyeste_sted": "Notodden lufthavn, Telemark",
+      "hoyeste_dato": "10. juni",
+      "laveste_temp_c": -39,
+      "laveste_sted": "Šihččajávri, Finnmark",
+      "laveste_dato": "13. februar"
+    },
+    {
+      "aar": 2008,
+      "hoyeste_temp_c": 33.8,
+      "hoyeste_sted": "Trysil vegstasjon, Hedmark",
+      "hoyeste_dato": "26. juli",
+      "laveste_temp_c": -38.7,
+      "laveste_sted": "Čoavddatmohkki, Finnmark",
+      "laveste_dato": "24. februar"
+    },
+    {
+      "aar": 2009,
+      "hoyeste_temp_c": 34.2,
+      "hoyeste_sted": "Gulsvik stasjon, Buskerud",
+      "hoyeste_dato": "3. juli",
+      "laveste_temp_c": -36.8,
+      "laveste_sted": "Røros, Sør-Trøndelag",
+      "laveste_dato": "18. desember"
+    },
+    {
+      "aar": 2010,
+      "hoyeste_temp_c": 28.7,
+      "hoyeste_sted": "Gvarv, Telemark",
+      "hoyeste_dato": "10. juli",
+      "laveste_temp_c": -42.4,
+      "laveste_sted": "Tynset, Hedmark",
+      "laveste_dato": "8. januar"
+    },
+    {
+      "aar": 2011,
+      "hoyeste_temp_c": 33.8,
+      "hoyeste_sted": "Saltdal, Nordland",
+      "hoyeste_dato": "11. juni",
+      "laveste_temp_c": -42.5,
+      "laveste_sted": "Čoavddatmohkki, Finnmark",
+      "laveste_dato": "17. februar"
+    },
+    {
+      "aar": 2012,
+      "hoyeste_temp_c": 31.1,
+      "hoyeste_sted": "Gvarv, Telemark",
+      "hoyeste_dato": "25. mai",
+      "laveste_temp_c": -39.7,
+      "laveste_sted": "Kautokeino, Finnmark",
+      "laveste_dato": "7. februar"
+    },
+    {
+      "aar": 2013,
+      "hoyeste_temp_c": 33.4,
+      "hoyeste_sted": "Byglandsfjord, Aust-Agder",
+      "hoyeste_dato": "21. juli",
+      "laveste_temp_c": -41.3,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "28. januar"
+    },
+    {
+      "aar": 2014,
+      "hoyeste_temp_c": 34.5,
+      "hoyeste_sted": "Gulsvik stasjon, Buskerud",
+      "hoyeste_dato": "23. juli",
+      "laveste_temp_c": -41.9,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "20. januar"
+    },
+    {
+      "aar": 2015,
+      "hoyeste_temp_c": 32.1,
+      "hoyeste_sted": "Brusdalsvatnet, Møre og Romsdal",
+      "hoyeste_dato": "2. juli",
+      "laveste_temp_c": -42,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "12. januar"
+    },
+    {
+      "aar": 2016,
+      "hoyeste_temp_c": 32.2,
+      "hoyeste_sted": "Brusdalsvatnet, Møre og Romsdal",
+      "hoyeste_dato": "21. juli",
+      "laveste_temp_c": -42.8,
+      "laveste_sted": "Šihččajávri, Finnmark",
+      "laveste_dato": "7. januar"
+    },
+    {
+      "aar": 2017,
+      "hoyeste_temp_c": 31.8,
+      "hoyeste_sted": "Nedre Eggedal, Buskerud",
+      "hoyeste_dato": "27. mai",
+      "laveste_temp_c": -42.4,
+      "laveste_sted": "Kautokeino, Finnmark",
+      "laveste_dato": "4. januar"
+    },
+    {
+      "aar": 2018,
+      "hoyeste_temp_c": 34.7,
+      "hoyeste_sted": "Åndalsnes, Møre og Romsdal",
+      "hoyeste_dato": "28. juli",
+      "laveste_temp_c": -42,
+      "laveste_sted": "Folldal, Hedmark",
+      "laveste_dato": "28. februar"
+    },
+    {
+      "aar": 2019,
+      "hoyeste_temp_c": 35,
+      "hoyeste_sted": "Mosjøen, Nordland",
+      "hoyeste_dato": "27. juli",
+      "laveste_temp_c": -41.2,
+      "laveste_sted": "Čoavddatmohkki, Finnmark",
+      "laveste_dato": "28. januar"
+    },
+    {
+      "aar": 2020,
+      "hoyeste_temp_c": 34.3,
+      "hoyeste_sted": "Værnes, Trøndelag",
+      "hoyeste_dato": "27. juni",
+      "laveste_temp_c": -43.3,
+      "laveste_sted": "Čoavddatmohkki, Troms og Finnmark",
+      "laveste_dato": "27. desember"
+    },
+    {
+      "aar": 2021,
+      "hoyeste_temp_c": 34.3,
+      "hoyeste_sted": "Banak, Finnmark",
+      "hoyeste_dato": "5. juli",
+      "laveste_temp_c": -38.6,
+      "laveste_sted": "Folldal, Innlandet",
+      "laveste_dato": "3. februar"
+    },
+    {
+      "aar": 2022,
+      "hoyeste_temp_c": 33.6,
+      "hoyeste_sted": "Lysebotn, Rogaland",
+      "hoyeste_dato": "28. juli",
+      "laveste_temp_c": -35.8,
+      "laveste_sted": "Karasjok, Finnmark",
+      "laveste_dato": "1. februar"
+    },
+    {
+      "aar": 2023,
+      "hoyeste_temp_c": 33.9,
+      "hoyeste_sted": "Gulsvik, Buskerud",
+      "hoyeste_dato": "15. juni",
+      "laveste_temp_c": -38.2,
+      "laveste_sted": "Kautokeino, Finnmark",
+      "laveste_dato": "7. januar"
+    },
+    {
+      "aar": 2024,
+      "hoyeste_temp_c": 32.1,
+      "hoyeste_sted": "Værnes, Trøndelag",
+      "hoyeste_dato": "27. juni",
+      "laveste_temp_c": -43.5,
+      "laveste_sted": "Kautokeino, Finnmark",
+      "laveste_dato": "4. januar"
+    },
+    {
+      "aar": 2025,
+      "hoyeste_temp_c": 34.9,
+      "hoyeste_sted": "Frosta, Trøndelag",
+      "hoyeste_dato": "17. juli",
+      "laveste_temp_c": -36.7,
+      "laveste_sted": "Čoavddatmohkki, Karasjok, Finnmark",
+      "laveste_dato": "4. februar"
+    }
+  ],
+  "meta": {
+    "title": "Årlige temperaturekstremer i Norge (1878–2025) - Free Download",
+    "description": "Høyeste og laveste målte temperatur i Norge hvert år, med målested og dato. Contains 148 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Årlige temperaturekstremer i Norge (1878–2025) | ListBase",
+    "seo_description": "Download Årlige temperaturekstremer i Norge (1878–2025) — 148 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 148 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Årlige_temperaturekstremer_i_Norge"
+    ]
+  }
+}

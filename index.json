@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-10T02:20:18.601Z",
-  "total_datasets": 563,
-  "total_records": 1213544,
+  "generated": "2026-12-11T02:22:49.704Z",
+  "total_datasets": 564,
+  "total_records": 1213692,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -13486,6 +13486,34 @@
         "xlsx": {
           "name": "no-vinmonopolet-rodvin_NO.xlsx",
           "size": 640349
+        }
+      }
+    },
+    {
+      "id": "no-arlige-temperaturekstremer",
+      "name": "Årlige temperaturekstremer i Norge (1878–2025)",
+      "category": "science",
+      "record_count": 148,
+      "columns": [
+        "aar",
+        "hoyeste_temp_c",
+        "hoyeste_sted",
+        "hoyeste_dato",
+        "laveste_temp_c",
+        "laveste_sted",
+        "laveste_dato"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Årlige_temperaturekstremer_i_Norge",
+      "updated": "2026-12",
+      "size": 39206,
+      "files": {
+        "csv": {
+          "name": "no-arlige-temperaturekstremer_NO.csv",
+          "size": 13415
+        },
+        "xlsx": {
+          "name": "no-arlige-temperaturekstremer_NO.xlsx",
+          "size": 13408
         }
       }
     },
