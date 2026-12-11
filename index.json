@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-11T02:22:49.704Z",
-  "total_datasets": 564,
-  "total_records": 1213692,
+  "generated": "2026-12-11T02:22:58.617Z",
+  "total_datasets": 565,
+  "total_records": 1213708,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -13816,6 +13816,34 @@
         "xlsx": {
           "name": "no-pattedyr_NO.xlsx",
           "size": 15517
+        }
+      }
+    },
+    {
+      "id": "no-temperaturrekorder-per-fylke",
+      "name": "Temperaturrekorder per fylke i Norge",
+      "category": "science",
+      "record_count": 16,
+      "columns": [
+        "fylke",
+        "hoyeste_temp_c",
+        "hoyeste_sted",
+        "hoyeste_dato",
+        "laveste_temp_c",
+        "laveste_sted",
+        "laveste_dato"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Norske_værrekorder",
+      "updated": "2026-12",
+      "size": 5835,
+      "files": {
+        "csv": {
+          "name": "no-temperaturrekorder-per-fylke_NO.csv",
+          "size": 1473
+        },
+        "xlsx": {
+          "name": "no-temperaturrekorder-per-fylke_NO.xlsx",
+          "size": 7888
         }
       }
     },

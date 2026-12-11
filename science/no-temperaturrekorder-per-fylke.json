@@ -1,0 +1,205 @@
+{
+  "id": "no-temperaturrekorder-per-fylke",
+  "name": "Temperaturrekorder per fylke i Norge",
+  "title": "Temperaturrekorder per fylke i Norge",
+  "description": "Høyeste og laveste målte temperatur i hvert norsk fylke, med målested og dato.",
+  "category": "science",
+  "source": "https://no.wikipedia.org/wiki/Norske_værrekorder",
+  "source_url": "https://no.wikipedia.org/wiki/Norske_værrekorder",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "fylke",
+      "label": "Fylke",
+      "type": "string"
+    },
+    {
+      "key": "hoyeste_temp_c",
+      "label": "Hoyeste Temp C",
+      "type": "number"
+    },
+    {
+      "key": "hoyeste_sted",
+      "label": "Hoyeste Sted",
+      "type": "string"
+    },
+    {
+      "key": "hoyeste_dato",
+      "label": "Hoyeste Dato",
+      "type": "string"
+    },
+    {
+      "key": "laveste_temp_c",
+      "label": "Laveste Temp C",
+      "type": "number"
+    },
+    {
+      "key": "laveste_sted",
+      "label": "Laveste Sted",
+      "type": "string"
+    },
+    {
+      "key": "laveste_dato",
+      "label": "Laveste Dato",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "fylke": "Østfold",
+      "hoyeste_temp_c": 34.2,
+      "hoyeste_sted": "Rygge flystasjon",
+      "hoyeste_dato": "3. august 1982",
+      "laveste_temp_c": -35.1,
+      "laveste_sted": "Melleby Indre Østfold",
+      "laveste_dato": "6. januar 2024"
+    },
+    {
+      "fylke": "Akershus",
+      "hoyeste_temp_c": 35.2,
+      "hoyeste_sted": "Fornebu",
+      "hoyeste_dato": "27. juni 1988",
+      "laveste_temp_c": -37.5,
+      "laveste_sted": "Vormsund",
+      "laveste_dato": "9. februar 1966"
+    },
+    {
+      "fylke": "Oslo",
+      "hoyeste_temp_c": 35,
+      "hoyeste_sted": "Observatoriet",
+      "hoyeste_dato": "21. juli 1901",
+      "laveste_temp_c": -31.1,
+      "laveste_sted": "Bjørnholt",
+      "laveste_dato": "5. januar 2024"
+    },
+    {
+      "fylke": "Innlandet",
+      "hoyeste_temp_c": 35,
+      "hoyeste_sted": "Staur forsøksgård",
+      "hoyeste_dato": "6. august 1975",
+      "laveste_temp_c": -47,
+      "laveste_sted": "Drevsjø",
+      "laveste_dato": "10. januar 1987"
+    },
+    {
+      "fylke": "Buskerud",
+      "hoyeste_temp_c": 35.6,
+      "hoyeste_sted": "Nesbyen",
+      "hoyeste_dato": "20. juni 1970",
+      "laveste_temp_c": -39.8,
+      "laveste_sted": "Dagali flyplass",
+      "laveste_dato": "7. januar 2010"
+    },
+    {
+      "fylke": "Vestfold",
+      "hoyeste_temp_c": 33.5,
+      "hoyeste_sted": "Galleberg i Sande",
+      "hoyeste_dato": "27. juli 2018",
+      "laveste_temp_c": -35.3,
+      "laveste_sted": "Lauvkollmyra i Sande",
+      "laveste_dato": "6. januar 2024"
+    },
+    {
+      "fylke": "Telemark",
+      "hoyeste_temp_c": 34.6,
+      "hoyeste_sted": "Vefall i Drangedal",
+      "hoyeste_dato": "20. juni 1970",
+      "laveste_temp_c": -37.8,
+      "laveste_sted": "Gvarv",
+      "laveste_dato": "9. februar 1966"
+    },
+    {
+      "fylke": "Agder",
+      "hoyeste_temp_c": 33.7,
+      "hoyeste_sted": "Byglandsfjord",
+      "hoyeste_dato": "1. juli 1986",
+      "laveste_temp_c": -38,
+      "laveste_sted": "Hovden",
+      "laveste_dato": "8. januar 1982"
+    },
+    {
+      "fylke": "Rogaland",
+      "hoyeste_temp_c": 34.6,
+      "hoyeste_sted": "Sauda",
+      "hoyeste_dato": "28. juli 2019",
+      "laveste_temp_c": -28.8,
+      "laveste_sted": "Høgaloft",
+      "laveste_dato": "10. januar 1987"
+    },
+    {
+      "fylke": "Vestland",
+      "hoyeste_temp_c": 34.8,
+      "hoyeste_sted": "Etne",
+      "hoyeste_dato": "26. juli 2019",
+      "laveste_temp_c": -39.6,
+      "laveste_sted": "Finse",
+      "laveste_dato": "7. januar 1982"
+    },
+    {
+      "fylke": "Møre og Romsdal",
+      "hoyeste_temp_c": 34.7,
+      "hoyeste_sted": "Åndalsnes",
+      "hoyeste_dato": "28. juli 2018",
+      "laveste_temp_c": -29.2,
+      "laveste_sted": "Aursjøen",
+      "laveste_dato": "9. februar 1966"
+    },
+    {
+      "fylke": "Trøndelag",
+      "hoyeste_temp_c": 35,
+      "hoyeste_sted": "Trondheim",
+      "hoyeste_dato": "22. juli 1901",
+      "laveste_temp_c": -50.4,
+      "laveste_sted": "Røros",
+      "laveste_dato": "13. januar 1914"
+    },
+    {
+      "fylke": "Nordland",
+      "hoyeste_temp_c": 35,
+      "hoyeste_sted": "Mosjøen",
+      "hoyeste_dato": "27. juli 2019",
+      "laveste_temp_c": -44.5,
+      "laveste_sted": "Svenningdal",
+      "laveste_dato": "30. desember 1978"
+    },
+    {
+      "fylke": "Troms",
+      "hoyeste_temp_c": 33.5,
+      "hoyeste_sted": "Bardufoss",
+      "hoyeste_dato": "18. juli 2018",
+      "laveste_temp_c": -44.1,
+      "laveste_sted": "Øverbygd",
+      "laveste_dato": "30. desember 1978"
+    },
+    {
+      "fylke": "Finnmark",
+      "hoyeste_temp_c": 34.3,
+      "hoyeste_sted": "Banak",
+      "hoyeste_dato": "5. juli 2021",
+      "laveste_temp_c": -51.4,
+      "laveste_sted": "Karasjok",
+      "laveste_dato": "1. januar 1886"
+    },
+    {
+      "fylke": "Svalbard",
+      "hoyeste_temp_c": 21.7,
+      "hoyeste_sted": "Longyearbyen",
+      "hoyeste_dato": "25. juli 2020",
+      "laveste_temp_c": -46,
+      "laveste_sted": "Longyearbyen",
+      "laveste_dato": "mars 1986"
+    }
+  ],
+  "meta": {
+    "title": "Temperaturrekorder per fylke i Norge - Free Download",
+    "description": "Høyeste og laveste målte temperatur i hvert norsk fylke, med målested og dato. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Temperaturrekorder per fylke i Norge | ListBase",
+    "seo_description": "Download Temperaturrekorder per fylke i Norge — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Norske_værrekorder"
+    ]
+  }
+}
