@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-14T02:31:39.693Z",
-  "total_datasets": 567,
-  "total_records": 1213812,
+  "generated": "2026-12-14T02:31:49.789Z",
+  "total_datasets": 568,
+  "total_records": 1213861,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -6839,6 +6839,29 @@
         "xlsx": {
           "name": "no-osm-natural-rock_NO.xlsx",
           "size": 19935
+        }
+      }
+    },
+    {
+      "id": "no-proysenprisen-vinnere",
+      "name": "Prøysenprisen – vinnere",
+      "category": "music",
+      "record_count": 49,
+      "columns": [
+        "aar",
+        "prisvinner"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Prøysenprisene",
+      "updated": "2026-12",
+      "size": 4870,
+      "files": {
+        "csv": {
+          "name": "no-proysenprisen-vinnere_NO.csv",
+          "size": 1251
+        },
+        "xlsx": {
+          "name": "no-proysenprisen-vinnere_NO.xlsx",
+          "size": 7919
         }
       }
     },
