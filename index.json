@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-14T02:31:30.473Z",
-  "total_datasets": 566,
-  "total_records": 1213768,
+  "generated": "2026-12-14T02:31:39.693Z",
+  "total_datasets": 567,
+  "total_records": 1213812,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -14264,6 +14264,30 @@
         "xlsx": {
           "name": "no-eliteserien-tilskuertall_NO.xlsx",
           "size": 7697
+        }
+      }
+    },
+    {
+      "id": "no-fearnleys-olympiske-aerespris-vinnere",
+      "name": "Fearnleys olympiske ærespris – vinnere",
+      "category": "sports",
+      "record_count": 44,
+      "columns": [
+        "leker",
+        "vinner",
+        "prestasjon"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Fearnleys_olympiske_ærespris",
+      "updated": "2026-12",
+      "size": 8040,
+      "files": {
+        "csv": {
+          "name": "no-fearnleys-olympiske-aerespris-vinnere_NO.csv",
+          "size": 3509
+        },
+        "xlsx": {
+          "name": "no-fearnleys-olympiske-aerespris-vinnere_NO.xlsx",
+          "size": 8834
         }
       }
     },
