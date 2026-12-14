@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-11T02:22:58.617Z",
-  "total_datasets": 565,
-  "total_records": 1213708,
+  "generated": "2026-12-14T02:31:30.473Z",
+  "total_datasets": 566,
+  "total_records": 1213768,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -14106,6 +14106,30 @@
         "xlsx": {
           "name": "no-veldedighetsbutikker_NO.xlsx",
           "size": 8885
+        }
+      }
+    },
+    {
+      "id": "no-egebergs-aerespris-vinnere",
+      "name": "Egebergs Ærespris – vinnere",
+      "category": "sports",
+      "record_count": 60,
+      "columns": [
+        "aar",
+        "utover",
+        "idretter"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Egebergs_Ærespris",
+      "updated": "2026-12",
+      "size": 8279,
+      "files": {
+        "csv": {
+          "name": "no-egebergs-aerespris-vinnere_NO.csv",
+          "size": 3215
+        },
+        "xlsx": {
+          "name": "no-egebergs-aerespris-vinnere_NO.xlsx",
+          "size": 8793
         }
       }
     },
