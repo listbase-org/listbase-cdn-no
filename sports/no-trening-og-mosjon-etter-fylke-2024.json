@@ -1,0 +1,196 @@
+{
+  "id": "no-trening-og-mosjon-etter-fylke-2024",
+  "name": "Trening og mosjon etter fylke (2024)",
+  "title": "Trening og mosjon etter fylke (2024)",
+  "description": "Andel personer (prosent) som siste 12 måneder har trent med idrettslag, alene, med venner eller familie, på treningsstudio, med gruppetrening eller deltatt i idrettskonkurranse, etter fylke i 2024 (SSB, tabell 13406).",
+  "category": "sports",
+  "source": "https://www.ssb.no/statbank/table/13406",
+  "source_url": "https://www.ssb.no/statbank/table/13406",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "fylke",
+      "label": "Fylke",
+      "type": "string"
+    },
+    {
+      "key": "idrettslag_pct",
+      "label": "Idrettslag Pct",
+      "type": "number"
+    },
+    {
+      "key": "alene_pct",
+      "label": "Alene Pct",
+      "type": "number"
+    },
+    {
+      "key": "venner_familie_pct",
+      "label": "Venner Familie Pct",
+      "type": "number"
+    },
+    {
+      "key": "treningsstudio_pct",
+      "label": "Treningsstudio Pct",
+      "type": "number"
+    },
+    {
+      "key": "gruppetrening_pct",
+      "label": "Gruppetrening Pct",
+      "type": "number"
+    },
+    {
+      "key": "idrettskonkurranse_pct",
+      "label": "Idrettskonkurranse Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "fylke": "Hele landet",
+      "idrettslag_pct": 11.4,
+      "alene_pct": 80,
+      "venner_familie_pct": 66.5,
+      "treningsstudio_pct": 42.2,
+      "gruppetrening_pct": 21.2,
+      "idrettskonkurranse_pct": 9.9
+    },
+    {
+      "fylke": "Østfold",
+      "idrettslag_pct": 7.9,
+      "alene_pct": 79.1,
+      "venner_familie_pct": 61.9,
+      "treningsstudio_pct": 36,
+      "gruppetrening_pct": 18.7,
+      "idrettskonkurranse_pct": 6.1
+    },
+    {
+      "fylke": "Akershus",
+      "idrettslag_pct": 12,
+      "alene_pct": 80.9,
+      "venner_familie_pct": 64.7,
+      "treningsstudio_pct": 43.1,
+      "gruppetrening_pct": 21,
+      "idrettskonkurranse_pct": 10.8
+    },
+    {
+      "fylke": "Oslo",
+      "idrettslag_pct": 11.2,
+      "alene_pct": 83.1,
+      "venner_familie_pct": 68.9,
+      "treningsstudio_pct": 56.8,
+      "gruppetrening_pct": 27.8,
+      "idrettskonkurranse_pct": 14.4
+    },
+    {
+      "fylke": "Innlandet",
+      "idrettslag_pct": 10.1,
+      "alene_pct": 77.4,
+      "venner_familie_pct": 64.7,
+      "treningsstudio_pct": 28.2,
+      "gruppetrening_pct": 14.3,
+      "idrettskonkurranse_pct": 8.8
+    },
+    {
+      "fylke": "Buskerud",
+      "idrettslag_pct": 9.9,
+      "alene_pct": 78.6,
+      "venner_familie_pct": 61.9,
+      "treningsstudio_pct": 33.3,
+      "gruppetrening_pct": 15.8,
+      "idrettskonkurranse_pct": 7.3
+    },
+    {
+      "fylke": "Vestfold",
+      "idrettslag_pct": 12.8,
+      "alene_pct": 76.7,
+      "venner_familie_pct": 64,
+      "treningsstudio_pct": 41.1,
+      "gruppetrening_pct": 18.8,
+      "idrettskonkurranse_pct": 11.3
+    },
+    {
+      "fylke": "Telemark",
+      "idrettslag_pct": 4.7,
+      "alene_pct": 71.4,
+      "venner_familie_pct": 56.1,
+      "treningsstudio_pct": 31.9,
+      "gruppetrening_pct": 17.9,
+      "idrettskonkurranse_pct": 5.8
+    },
+    {
+      "fylke": "Agder",
+      "idrettslag_pct": 11.9,
+      "alene_pct": 81.3,
+      "venner_familie_pct": 65.5,
+      "treningsstudio_pct": 42.5,
+      "gruppetrening_pct": 22.6,
+      "idrettskonkurranse_pct": 11.3
+    },
+    {
+      "fylke": "Rogaland",
+      "idrettslag_pct": 13.6,
+      "alene_pct": 80.4,
+      "venner_familie_pct": 66.2,
+      "treningsstudio_pct": 40.4,
+      "gruppetrening_pct": 24.6,
+      "idrettskonkurranse_pct": 11.5
+    },
+    {
+      "fylke": "Vestland",
+      "idrettslag_pct": 13.4,
+      "alene_pct": 81.1,
+      "venner_familie_pct": 72.4,
+      "treningsstudio_pct": 43.5,
+      "gruppetrening_pct": 21.6,
+      "idrettskonkurranse_pct": 9.5
+    },
+    {
+      "fylke": "Møre og Romsdal",
+      "idrettslag_pct": 10,
+      "alene_pct": 75.9,
+      "venner_familie_pct": 64,
+      "treningsstudio_pct": 39.4,
+      "gruppetrening_pct": 22.3,
+      "idrettskonkurranse_pct": 8
+    },
+    {
+      "fylke": "Trøndelag",
+      "idrettslag_pct": 13.5,
+      "alene_pct": 82.6,
+      "venner_familie_pct": 69.9,
+      "treningsstudio_pct": 47.1,
+      "gruppetrening_pct": 24,
+      "idrettskonkurranse_pct": 9.5
+    },
+    {
+      "fylke": "Nordland",
+      "idrettslag_pct": 7.5,
+      "alene_pct": 79.1,
+      "venner_familie_pct": 66.6,
+      "treningsstudio_pct": 38.4,
+      "gruppetrening_pct": 14.9,
+      "idrettskonkurranse_pct": 7.5
+    },
+    {
+      "fylke": "Troms",
+      "idrettslag_pct": 10.8,
+      "alene_pct": 80.6,
+      "venner_familie_pct": 68.8,
+      "treningsstudio_pct": 39.9,
+      "gruppetrening_pct": 19.6,
+      "idrettskonkurranse_pct": 5.8
+    }
+  ],
+  "meta": {
+    "title": "Trening og mosjon etter fylke (2024) - Free Download",
+    "description": "Andel personer (prosent) som siste 12 måneder har trent med idrettslag, alene, med venner eller familie, på treningsstudio, med gruppetrening eller deltatt i idrettskonkurranse, etter fylke i 2024 (SSB, tabell 13406). Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Trening og mosjon etter fylke (2024) | ListBase",
+    "seo_description": "Download Trening og mosjon etter fylke (2024) — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/13406"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-14T02:31:49.789Z",
-  "total_datasets": 568,
-  "total_records": 1213861,
+  "generated": "2026-12-15T02:19:56.159Z",
+  "total_datasets": 569,
+  "total_records": 1213876,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -14428,6 +14428,34 @@
         "xlsx": {
           "name": "no-sportsbutikker_NO.xlsx",
           "size": 18858
+        }
+      }
+    },
+    {
+      "id": "no-trening-og-mosjon-etter-fylke-2024",
+      "name": "Trening og mosjon etter fylke (2024)",
+      "category": "sports",
+      "record_count": 15,
+      "columns": [
+        "fylke",
+        "idrettslag_pct",
+        "alene_pct",
+        "venner_familie_pct",
+        "treningsstudio_pct",
+        "gruppetrening_pct",
+        "idrettskonkurranse_pct"
+      ],
+      "source": "https://www.ssb.no/statbank/table/13406",
+      "updated": "2026-12",
+      "size": 5572,
+      "files": {
+        "csv": {
+          "name": "no-trening-og-mosjon-etter-fylke-2024_NO.csv",
+          "size": 893
+        },
+        "xlsx": {
+          "name": "no-trening-og-mosjon-etter-fylke-2024_NO.xlsx",
+          "size": 7519
         }
       }
     },
