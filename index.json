@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-15T02:19:56.159Z",
-  "total_datasets": 569,
-  "total_records": 1213876,
+  "generated": "2026-12-15T02:20:04.378Z",
+  "total_datasets": 570,
+  "total_records": 1213891,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -13949,6 +13949,40 @@
         "xlsx": {
           "name": "no-fodte-og-dode-1900_NO.xlsx",
           "size": 7270
+        }
+      }
+    },
+    {
+      "id": "no-frivillig-innsats-etter-fylke-2025",
+      "name": "Frivillig innsats i organisasjoner etter fylke (2025)",
+      "category": "society",
+      "record_count": 15,
+      "columns": [
+        "fylke",
+        "i_alt_pct",
+        "idrettslag_pct",
+        "velforening_naermiljo_pct",
+        "kunst_kultur_pct",
+        "hobby_friluft_pct",
+        "skole_foreldreutvalg_pct",
+        "nodhjelp_bistand_pct",
+        "miljo_dyrevern_pct",
+        "helse_redning_pct",
+        "kirke_livssyn_pct",
+        "politisk_parti_pct",
+        "fagforening_pct"
+      ],
+      "source": "https://www.ssb.no/statbank/table/13812",
+      "updated": "2026-12",
+      "size": 9392,
+      "files": {
+        "csv": {
+          "name": "no-frivillig-innsats-etter-fylke-2025_NO.csv",
+          "size": 1526
+        },
+        "xlsx": {
+          "name": "no-frivillig-innsats-etter-fylke-2025_NO.xlsx",
+          "size": 8061
         }
       }
     },

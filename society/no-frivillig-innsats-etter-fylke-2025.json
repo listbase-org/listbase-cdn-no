@@ -1,0 +1,316 @@
+{
+  "id": "no-frivillig-innsats-etter-fylke-2025",
+  "name": "Frivillig innsats i organisasjoner etter fylke (2025)",
+  "title": "Frivillig innsats i organisasjoner etter fylke (2025)",
+  "description": "Andel personer (prosent) som har gjort frivillig innsats siste 12 måneder, i alt og etter type organisasjon (idrettslag, velforening, kultur, friluft, skole, nødhjelp, miljø, helse, kirke, politisk parti, fagforening), etter fylke i 2025 (SSB, tabell 13812).",
+  "category": "society",
+  "source": "https://www.ssb.no/statbank/table/13812",
+  "source_url": "https://www.ssb.no/statbank/table/13812",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "fylke",
+      "label": "Fylke",
+      "type": "string"
+    },
+    {
+      "key": "i_alt_pct",
+      "label": "I Alt Pct",
+      "type": "number"
+    },
+    {
+      "key": "idrettslag_pct",
+      "label": "Idrettslag Pct",
+      "type": "number"
+    },
+    {
+      "key": "velforening_naermiljo_pct",
+      "label": "Velforening Naermiljo Pct",
+      "type": "number"
+    },
+    {
+      "key": "kunst_kultur_pct",
+      "label": "Kunst Kultur Pct",
+      "type": "number"
+    },
+    {
+      "key": "hobby_friluft_pct",
+      "label": "Hobby Friluft Pct",
+      "type": "number"
+    },
+    {
+      "key": "skole_foreldreutvalg_pct",
+      "label": "Skole Foreldreutvalg Pct",
+      "type": "number"
+    },
+    {
+      "key": "nodhjelp_bistand_pct",
+      "label": "Nodhjelp Bistand Pct",
+      "type": "number"
+    },
+    {
+      "key": "miljo_dyrevern_pct",
+      "label": "Miljo Dyrevern Pct",
+      "type": "number"
+    },
+    {
+      "key": "helse_redning_pct",
+      "label": "Helse Redning Pct",
+      "type": "number"
+    },
+    {
+      "key": "kirke_livssyn_pct",
+      "label": "Kirke Livssyn Pct",
+      "type": "number"
+    },
+    {
+      "key": "politisk_parti_pct",
+      "label": "Politisk Parti Pct",
+      "type": "number"
+    },
+    {
+      "key": "fagforening_pct",
+      "label": "Fagforening Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "fylke": "Hele landet",
+      "i_alt_pct": 58.7,
+      "idrettslag_pct": 22.3,
+      "velforening_naermiljo_pct": 25.4,
+      "kunst_kultur_pct": 8.4,
+      "hobby_friluft_pct": 11.1,
+      "skole_foreldreutvalg_pct": 11.5,
+      "nodhjelp_bistand_pct": 5.3,
+      "miljo_dyrevern_pct": 2.7,
+      "helse_redning_pct": 4.4,
+      "kirke_livssyn_pct": 7.4,
+      "politisk_parti_pct": 2.3,
+      "fagforening_pct": 5.7
+    },
+    {
+      "fylke": "Østfold",
+      "i_alt_pct": 59.9,
+      "idrettslag_pct": 17.7,
+      "velforening_naermiljo_pct": 23.2,
+      "kunst_kultur_pct": 7.3,
+      "hobby_friluft_pct": 13,
+      "skole_foreldreutvalg_pct": 10.5,
+      "nodhjelp_bistand_pct": 7.2,
+      "miljo_dyrevern_pct": 3.2,
+      "helse_redning_pct": 4,
+      "kirke_livssyn_pct": 4.5,
+      "politisk_parti_pct": 1.8,
+      "fagforening_pct": 5.4
+    },
+    {
+      "fylke": "Akershus",
+      "i_alt_pct": 58.3,
+      "idrettslag_pct": 22.3,
+      "velforening_naermiljo_pct": 23.3,
+      "kunst_kultur_pct": 8.2,
+      "hobby_friluft_pct": 11.3,
+      "skole_foreldreutvalg_pct": 15.5,
+      "nodhjelp_bistand_pct": 5.5,
+      "miljo_dyrevern_pct": 1.9,
+      "helse_redning_pct": 3.8,
+      "kirke_livssyn_pct": 4,
+      "politisk_parti_pct": 3,
+      "fagforening_pct": 4.3
+    },
+    {
+      "fylke": "Oslo",
+      "i_alt_pct": 52.7,
+      "idrettslag_pct": 13.9,
+      "velforening_naermiljo_pct": 25.2,
+      "kunst_kultur_pct": 8.4,
+      "hobby_friluft_pct": 6,
+      "skole_foreldreutvalg_pct": 10.7,
+      "nodhjelp_bistand_pct": 6,
+      "miljo_dyrevern_pct": 2.3,
+      "helse_redning_pct": 3.2,
+      "kirke_livssyn_pct": 7.3,
+      "politisk_parti_pct": 1.3,
+      "fagforening_pct": 7.8
+    },
+    {
+      "fylke": "Innlandet",
+      "i_alt_pct": 58.5,
+      "idrettslag_pct": 26,
+      "velforening_naermiljo_pct": 26.1,
+      "kunst_kultur_pct": 9.5,
+      "hobby_friluft_pct": 12,
+      "skole_foreldreutvalg_pct": 11.8,
+      "nodhjelp_bistand_pct": 5.3,
+      "miljo_dyrevern_pct": 2.5,
+      "helse_redning_pct": 4.5,
+      "kirke_livssyn_pct": 7.5,
+      "politisk_parti_pct": 2.6,
+      "fagforening_pct": 6.2
+    },
+    {
+      "fylke": "Buskerud",
+      "i_alt_pct": 52.1,
+      "idrettslag_pct": 19.9,
+      "velforening_naermiljo_pct": 21.9,
+      "kunst_kultur_pct": 7,
+      "hobby_friluft_pct": 12.7,
+      "skole_foreldreutvalg_pct": 9.7,
+      "nodhjelp_bistand_pct": 5.3,
+      "miljo_dyrevern_pct": 2.5,
+      "helse_redning_pct": 3.7,
+      "kirke_livssyn_pct": 7,
+      "politisk_parti_pct": 3.2,
+      "fagforening_pct": 5.2
+    },
+    {
+      "fylke": "Vestfold",
+      "i_alt_pct": 60.5,
+      "idrettslag_pct": 22.3,
+      "velforening_naermiljo_pct": 21,
+      "kunst_kultur_pct": 11.4,
+      "hobby_friluft_pct": 15,
+      "skole_foreldreutvalg_pct": 9.9,
+      "nodhjelp_bistand_pct": 3.2,
+      "miljo_dyrevern_pct": 2.6,
+      "helse_redning_pct": 4.5,
+      "kirke_livssyn_pct": 7.6,
+      "politisk_parti_pct": 1.6,
+      "fagforening_pct": 5.9
+    },
+    {
+      "fylke": "Telemark",
+      "i_alt_pct": 53.9,
+      "idrettslag_pct": 19.9,
+      "velforening_naermiljo_pct": 22.8,
+      "kunst_kultur_pct": 9,
+      "hobby_friluft_pct": 14.2,
+      "skole_foreldreutvalg_pct": 11.6,
+      "nodhjelp_bistand_pct": 3.5,
+      "miljo_dyrevern_pct": 2,
+      "helse_redning_pct": 4.3,
+      "kirke_livssyn_pct": 6.4,
+      "politisk_parti_pct": 0.8,
+      "fagforening_pct": 5.9
+    },
+    {
+      "fylke": "Agder",
+      "i_alt_pct": 62.9,
+      "idrettslag_pct": 21.6,
+      "velforening_naermiljo_pct": 26.9,
+      "kunst_kultur_pct": 9.2,
+      "hobby_friluft_pct": 10.6,
+      "skole_foreldreutvalg_pct": 13,
+      "nodhjelp_bistand_pct": 2,
+      "miljo_dyrevern_pct": 2.8,
+      "helse_redning_pct": 5.3,
+      "kirke_livssyn_pct": 15.2,
+      "politisk_parti_pct": 2.5,
+      "fagforening_pct": 4
+    },
+    {
+      "fylke": "Rogaland",
+      "i_alt_pct": 58.9,
+      "idrettslag_pct": 23.8,
+      "velforening_naermiljo_pct": 25.2,
+      "kunst_kultur_pct": 6.9,
+      "hobby_friluft_pct": 12.7,
+      "skole_foreldreutvalg_pct": 12.3,
+      "nodhjelp_bistand_pct": 6.2,
+      "miljo_dyrevern_pct": 3.7,
+      "helse_redning_pct": 5.3,
+      "kirke_livssyn_pct": 9.8,
+      "politisk_parti_pct": 1.7,
+      "fagforening_pct": 5.2
+    },
+    {
+      "fylke": "Vestland",
+      "i_alt_pct": 65.5,
+      "idrettslag_pct": 26.3,
+      "velforening_naermiljo_pct": 30.6,
+      "kunst_kultur_pct": 9,
+      "hobby_friluft_pct": 11.8,
+      "skole_foreldreutvalg_pct": 13,
+      "nodhjelp_bistand_pct": 8.3,
+      "miljo_dyrevern_pct": 3.7,
+      "helse_redning_pct": 5.1,
+      "kirke_livssyn_pct": 8.5,
+      "politisk_parti_pct": 2.1,
+      "fagforening_pct": 6.5
+    },
+    {
+      "fylke": "Møre og Romsdal",
+      "i_alt_pct": 59.5,
+      "idrettslag_pct": 26.3,
+      "velforening_naermiljo_pct": 24.9,
+      "kunst_kultur_pct": 8.6,
+      "hobby_friluft_pct": 11.2,
+      "skole_foreldreutvalg_pct": 9,
+      "nodhjelp_bistand_pct": 3.8,
+      "miljo_dyrevern_pct": 1.9,
+      "helse_redning_pct": 3.9,
+      "kirke_livssyn_pct": 7.4,
+      "politisk_parti_pct": 4.2,
+      "fagforening_pct": 5.3
+    },
+    {
+      "fylke": "Trøndelag",
+      "i_alt_pct": 63.2,
+      "idrettslag_pct": 25.7,
+      "velforening_naermiljo_pct": 29.6,
+      "kunst_kultur_pct": 8,
+      "hobby_friluft_pct": 11,
+      "skole_foreldreutvalg_pct": 10.5,
+      "nodhjelp_bistand_pct": 3.8,
+      "miljo_dyrevern_pct": 1.7,
+      "helse_redning_pct": 6.1,
+      "kirke_livssyn_pct": 5.2,
+      "politisk_parti_pct": 1.9,
+      "fagforening_pct": 4.9
+    },
+    {
+      "fylke": "Nordland",
+      "i_alt_pct": 56.8,
+      "idrettslag_pct": 26.9,
+      "velforening_naermiljo_pct": 23.2,
+      "kunst_kultur_pct": 8.8,
+      "hobby_friluft_pct": 11.3,
+      "skole_foreldreutvalg_pct": 9.1,
+      "nodhjelp_bistand_pct": 3.9,
+      "miljo_dyrevern_pct": 4,
+      "helse_redning_pct": 3.2,
+      "kirke_livssyn_pct": 10.7,
+      "politisk_parti_pct": 4.2,
+      "fagforening_pct": 6.4
+    },
+    {
+      "fylke": "Troms",
+      "i_alt_pct": 53.3,
+      "idrettslag_pct": 22.1,
+      "velforening_naermiljo_pct": 23.2,
+      "kunst_kultur_pct": 5.7,
+      "hobby_friluft_pct": 7.7,
+      "skole_foreldreutvalg_pct": 8.1,
+      "nodhjelp_bistand_pct": 6,
+      "miljo_dyrevern_pct": 2.6,
+      "helse_redning_pct": 3.7,
+      "kirke_livssyn_pct": 6,
+      "politisk_parti_pct": 3.2,
+      "fagforening_pct": 5.5
+    }
+  ],
+  "meta": {
+    "title": "Frivillig innsats i organisasjoner etter fylke (2025) - Free Download",
+    "description": "Andel personer (prosent) som har gjort frivillig innsats siste 12 måneder, i alt og etter type organisasjon (idrettslag, velforening, kultur, friluft, skole, nødhjelp, miljø, helse, kirke, politisk parti, fagforening), etter fylke i 2025 (SSB, tabell 13812). Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Frivillig innsats i organisasjoner etter fylke (2025) | ListBase",
+    "seo_description": "Download Frivillig innsats i organisasjoner etter fylke (2025) — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 13 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.ssb.no/statbank/table/13812"
+    ]
+  }
+}
