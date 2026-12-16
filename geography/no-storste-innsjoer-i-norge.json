@@ -1,0 +1,1416 @@
+{
+  "id": "no-storste-innsjoer-i-norge",
+  "name": "Norges største innsjøer",
+  "title": "Norges største innsjøer",
+  "description": "Norges største innsjøer etter areal (km²), med fylke, høyde over havet og om innsjøen er regulert (Wikipedia).",
+  "category": "geography",
+  "source": "https://no.wikipedia.org/wiki/Liste_over_Norges_største_innsjøer",
+  "source_url": "https://no.wikipedia.org/wiki/Liste_over_Norges_største_innsjøer",
+  "updated": "2026-12",
+  "record_count": 170,
+  "columns": [
+    {
+      "key": "nr",
+      "label": "Nr",
+      "type": "number"
+    },
+    {
+      "key": "navn",
+      "label": "Navn",
+      "type": "string"
+    },
+    {
+      "key": "areal_km2",
+      "label": "Areal Km2",
+      "type": "number"
+    },
+    {
+      "key": "fylke",
+      "label": "Fylke",
+      "type": "string"
+    },
+    {
+      "key": "moh",
+      "label": "Moh",
+      "type": "number"
+    },
+    {
+      "key": "regulert",
+      "label": "Regulert",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nr": 1,
+      "navn": "Mjøsa",
+      "areal_km2": 365.19,
+      "fylke": "Innlandet, Akershus",
+      "moh": 123,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 2,
+      "navn": "Røssvatnet",
+      "areal_km2": 218.61,
+      "fylke": "Nordland",
+      "moh": 383,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 3,
+      "navn": "Femunden",
+      "areal_km2": 203.52,
+      "fylke": "Innlandet, Trøndelag",
+      "moh": 662,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 4,
+      "navn": "Randsfjorden",
+      "areal_km2": 139.23,
+      "fylke": "Innlandet, Akershus",
+      "moh": 135,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 5,
+      "navn": "Tyrifjorden",
+      "areal_km2": 138.56,
+      "fylke": "Buskerud",
+      "moh": "63–62",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 6,
+      "navn": "Snåsavatnet",
+      "areal_km2": 121.58,
+      "fylke": "Trøndelag",
+      "moh": 22,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 7,
+      "navn": "Tunnsjøen",
+      "areal_km2": 99,
+      "fylke": "Trøndelag",
+      "moh": 358,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 8,
+      "navn": "Limingen",
+      "areal_km2": 93.5,
+      "fylke": "Trøndelag",
+      "moh": 418,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 9,
+      "navn": "Møsvatnet",
+      "areal_km2": 89.74,
+      "fylke": "Telemark",
+      "moh": 919,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 10,
+      "navn": "Över-Uman",
+      "areal_km2": "84,47 (3,17)",
+      "fylke": "Nordland, Västerbotten (Sverige)",
+      "moh": 524,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 11,
+      "navn": "Øyeren",
+      "areal_km2": 84.31,
+      "fylke": "Akershus, Østfold",
+      "moh": 101,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 12,
+      "navn": "Blåsjø",
+      "areal_km2": 80.53,
+      "fylke": "Agder, Rogaland",
+      "moh": 1055,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 13,
+      "navn": "Altevatnet",
+      "areal_km2": 79.65,
+      "fylke": "Troms",
+      "moh": 489,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 14,
+      "navn": "Nisser",
+      "areal_km2": 76.3,
+      "fylke": "Telemark",
+      "moh": "244–247",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 15,
+      "navn": "Siiddasjávri",
+      "areal_km2": "71,91 (0,96)",
+      "fylke": "Nordland, Norrbotten (Sverige)",
+      "moh": 604,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 16,
+      "navn": "Iešjávri",
+      "areal_km2": 68.16,
+      "fylke": "Finnmark",
+      "moh": 391,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 17,
+      "navn": "Nesjøen/Esandsjøen",
+      "areal_km2": 65.42,
+      "fylke": "Trøndelag",
+      "moh": "709–732",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 18,
+      "navn": "Norsjø",
+      "areal_km2": 58.4,
+      "fylke": "Telemark",
+      "moh": 15,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 19,
+      "navn": "Selbusjøen",
+      "areal_km2": 58.26,
+      "fylke": "Trøndelag",
+      "moh": "152–158",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 20,
+      "navn": "Tinnsjå",
+      "areal_km2": 51.43,
+      "fylke": "Telemark",
+      "moh": "188–192",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 21,
+      "navn": "Hornindalsvatnet",
+      "areal_km2": 50.42,
+      "fylke": "Møre og Romsdal, Vestland",
+      "moh": 53,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 22,
+      "navn": "Fyresvatn",
+      "areal_km2": 49.63,
+      "fylke": "Telemark",
+      "moh": "275–280",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 23,
+      "navn": "Storsjøen (Rendalen)",
+      "areal_km2": 47.55,
+      "fylke": "Innlandet",
+      "moh": "248–252",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 24,
+      "navn": "Aursunden",
+      "areal_km2": 46.04,
+      "fylke": "Trøndelag",
+      "moh": "685–691",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 25,
+      "navn": "Storsjøen (Odalen)",
+      "areal_km2": 45.61,
+      "fylke": "Innlandet",
+      "moh": 129,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 26,
+      "navn": "Salvatnet",
+      "areal_km2": 44.77,
+      "fylke": "Trøndelag",
+      "moh": 9,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 27,
+      "navn": "Krøderen",
+      "areal_km2": 43.91,
+      "fylke": "Buskerud",
+      "moh": "130,59–133,19",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 28,
+      "navn": "Osensjøen",
+      "areal_km2": 43.32,
+      "fylke": "Innlandet",
+      "moh": "431–438",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 29,
+      "navn": "Storakersvatnet",
+      "areal_km2": 42.3,
+      "fylke": "Nordland",
+      "moh": 523,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 30,
+      "navn": "Balvatnet",
+      "areal_km2": 41.46,
+      "fylke": "Nordland",
+      "moh": 597,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 31,
+      "navn": "Bygdin",
+      "areal_km2": 39.89,
+      "fylke": "Innlandet",
+      "moh": "1 057,63",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 32,
+      "navn": "Namsvatnet",
+      "areal_km2": 39.38,
+      "fylke": "Trøndelag",
+      "moh": 455,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 33,
+      "navn": "Jølstravatnet",
+      "areal_km2": 39.01,
+      "fylke": "Vestland",
+      "moh": "207,35",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 34,
+      "navn": "Sperillen",
+      "areal_km2": 37.01,
+      "fylke": "Buskerud",
+      "moh": "150,25",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 35,
+      "navn": "Vansjø",
+      "areal_km2": 36.94,
+      "fylke": "Østfold",
+      "moh": "25,5",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 36,
+      "navn": "Totak",
+      "areal_km2": 36.59,
+      "fylke": "Telemark",
+      "moh": 687,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 37,
+      "navn": "Aursjøen",
+      "areal_km2": 36.38,
+      "fylke": "Innlandet, Møre og Romsdal",
+      "moh": 256,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 38,
+      "navn": "Rogen",
+      "areal_km2": "35,12 (0,85)",
+      "fylke": "Innlandet, Trøndelag, Jämtland (Sverige)",
+      "moh": 757,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 39,
+      "navn": "Stolsvatnet",
+      "areal_km2": 34.86,
+      "fylke": "Buskerud",
+      "moh": "1078–1091",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 40,
+      "navn": "Storrostavatnet",
+      "areal_km2": "34,24 (3,67)",
+      "fylke": "Troms, Norrbotten (Sverige)",
+      "moh": 680,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 42,
+      "navn": "Tyin",
+      "areal_km2": 33.02,
+      "fylke": "Innlandet, Vestland",
+      "moh": 1084,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 43,
+      "navn": "Byglandsfjorden",
+      "areal_km2": 32.79,
+      "fylke": "Agder",
+      "moh": 203,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 45,
+      "navn": "Hurdalssjøen",
+      "areal_km2": 32.31,
+      "fylke": "Akershus",
+      "moh": 176,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 46,
+      "navn": "Svartevatn-magasinet (Bykle)",
+      "areal_km2": 31.38,
+      "fylke": "Agder, Rogaland",
+      "moh": 899,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 47,
+      "navn": "Toke",
+      "areal_km2": 30.77,
+      "fylke": "Telemark",
+      "moh": "60,35",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 48,
+      "navn": "Songevatnet",
+      "areal_km2": 29.95,
+      "fylke": "Telemark",
+      "moh": 974,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 49,
+      "navn": "Rosskreppfjorden",
+      "areal_km2": 29.51,
+      "fylke": "Agder",
+      "moh": 929,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 50,
+      "navn": "Isteren",
+      "areal_km2": 28.97,
+      "fylke": "Innlandet",
+      "moh": 645,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 51,
+      "navn": "Kallvatnet",
+      "areal_km2": 28.61,
+      "fylke": "Nordland",
+      "moh": 564,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 52,
+      "navn": "Storglomvatnet",
+      "areal_km2": 28.59,
+      "fylke": "Nordland",
+      "moh": 585,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 53,
+      "navn": "Leinavatn",
+      "areal_km2": "28,32 (28,27)",
+      "fylke": "Troms, Norrbotten (Sverige)",
+      "moh": 491,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 54,
+      "navn": "Vinstre",
+      "areal_km2": 28.26,
+      "fylke": "Innlandet",
+      "moh": "1 031,7",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 55,
+      "navn": "Suldalsvatnet",
+      "areal_km2": 27.53,
+      "fylke": "Rogaland",
+      "moh": 68,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 56,
+      "navn": "Eikeren",
+      "areal_km2": 27.02,
+      "fylke": "Vestfold, Buskerud",
+      "moh": 19,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 57,
+      "navn": "Bandak",
+      "areal_km2": 26.4,
+      "fylke": "Telemark",
+      "moh": 72,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 58,
+      "navn": "Langvatnet (Rana)",
+      "areal_km2": 26.38,
+      "fylke": "Nordland",
+      "moh": "43,7",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 59,
+      "navn": "Lundevatnet",
+      "areal_km2": 25.93,
+      "fylke": "Rogaland, Agder",
+      "moh": "48,5",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 60,
+      "navn": "Feren",
+      "areal_km2": 25.88,
+      "fylke": "Trøndelag",
+      "moh": 401,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 61,
+      "navn": "Tunhovdfjorden",
+      "areal_km2": 25.3,
+      "fylke": "Buskerud",
+      "moh": 734,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 62,
+      "navn": "Strandavatnet (Hol)",
+      "areal_km2": 23.75,
+      "fylke": "Buskerud",
+      "moh": 978,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 63,
+      "navn": "Stuorajávri (Kautokeino)",
+      "areal_km2": 23.71,
+      "fylke": "Finnmark",
+      "moh": 371,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 64,
+      "navn": "Eikesdalsvatnet",
+      "areal_km2": 23.15,
+      "fylke": "Møre og Romsdal",
+      "moh": 22,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 65,
+      "navn": "Oppstrynsvatnet",
+      "areal_km2": 22.87,
+      "fylke": "Vestland",
+      "moh": 29,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 66,
+      "navn": "Gresvatnet",
+      "areal_km2": "22,63 (18,67)",
+      "fylke": "Nordland, Västerbotten (Sverige)",
+      "moh": 598,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 67,
+      "navn": "Breimsvatnet",
+      "areal_km2": 22.52,
+      "fylke": "Vestland",
+      "moh": 61,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 68,
+      "navn": "Farris",
+      "areal_km2": 21.8,
+      "fylke": "Vestfold, Telemark",
+      "moh": 23,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 69,
+      "navn": "Leksdalsvatnet",
+      "areal_km2": 21.73,
+      "fylke": "Trøndelag",
+      "moh": 70,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 70,
+      "navn": "Sølensjøen",
+      "areal_km2": 21.66,
+      "fylke": "Innlandet",
+      "moh": 688,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 71,
+      "navn": "Rengen",
+      "areal_km2": "21,49 (15,72)",
+      "fylke": "Trøndelag, Jämtland (Sverige)",
+      "moh": 345,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 72,
+      "navn": "Bangsjøan",
+      "areal_km2": 21.07,
+      "fylke": "Trøndelag",
+      "moh": 315,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 73,
+      "navn": "Gjevillvatnet",
+      "areal_km2": 20.9,
+      "fylke": "Trøndelag",
+      "moh": "660,8",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 74,
+      "navn": "Mår",
+      "areal_km2": 20.5,
+      "fylke": "Telemark, Buskerud",
+      "moh": 1121,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 75,
+      "navn": "Kalhovdfjorden",
+      "areal_km2": 20.39,
+      "fylke": "Telemark",
+      "moh": 1087,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 76,
+      "navn": "Pålsbufjorden",
+      "areal_km2": 19.55,
+      "fylke": "Buskerud",
+      "moh": 749,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 77,
+      "navn": "Flåvatn",
+      "areal_km2": 19.48,
+      "fylke": "Telemark",
+      "moh": 72,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 78,
+      "navn": "Laksjøen",
+      "areal_km2": 19.2,
+      "fylke": "Trøndelag",
+      "moh": 398,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 79,
+      "navn": "Sandvatnet/Kaldfjorden/Øyvatnet",
+      "areal_km2": 19.18,
+      "fylke": "Innlandet",
+      "moh": 1019,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 80,
+      "navn": "Sirdalsvatnet",
+      "areal_km2": 19.11,
+      "fylke": "Agder",
+      "moh": "49,5",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 81,
+      "navn": "Kvesjøen",
+      "areal_km2": 19.09,
+      "fylke": "Trøndelag",
+      "moh": 320,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 82,
+      "navn": "Geavdnjajávri",
+      "areal_km2": 18.85,
+      "fylke": "Troms",
+      "moh": 540,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 83,
+      "navn": "Store Le",
+      "areal_km2": "18,83 (15,43)",
+      "fylke": "Østfold, Värmland (Sverige)",
+      "moh": 102,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 84,
+      "navn": "Bjornesfjorden",
+      "areal_km2": 18.55,
+      "fylke": "Buskerud",
+      "moh": 1224,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 85,
+      "navn": "Vangsmjøse",
+      "areal_km2": 18.25,
+      "fylke": "Innlandet",
+      "moh": "465,7",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 86,
+      "navn": "Veitastrondsvatnet",
+      "areal_km2": 17.95,
+      "fylke": "Vestland",
+      "moh": 170,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 87,
+      "navn": "Vegår",
+      "areal_km2": 17.7,
+      "fylke": "Agder",
+      "moh": 189,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 88,
+      "navn": "Gautelisvatnet",
+      "areal_km2": "17,67 (17,66)",
+      "fylke": "Nordland",
+      "moh": 858,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 89,
+      "navn": "Klistervatnet/Bjørnevatnet",
+      "areal_km2": "17,20 (12,75)",
+      "fylke": "Finnmark",
+      "moh": 21,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 90,
+      "navn": "Lenglingen",
+      "areal_km2": 16.9,
+      "fylke": "Trøndelag",
+      "moh": 354,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 91,
+      "navn": "Gjevsjøen",
+      "areal_km2": "16,77 (7,35)",
+      "fylke": "Trøndelag, Jämtland (Sverige)",
+      "moh": 450,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 92,
+      "navn": "Nyhellermagasinet",
+      "areal_km2": 16.74,
+      "fylke": "Vestland, Buskerud",
+      "moh": 1438,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 93,
+      "navn": "Seljordsvatn",
+      "areal_km2": 16.52,
+      "fylke": "Telemark",
+      "moh": "116,13",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 94,
+      "navn": "Rødenessjøen",
+      "areal_km2": 16.42,
+      "fylke": "Østfold",
+      "moh": 118,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 95,
+      "navn": "Langvatnet (Sør-Varanger)",
+      "areal_km2": "16,40 (8,29)",
+      "fylke": "Finnmark, Murmansk (Russland)",
+      "moh": 52,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 96,
+      "navn": "Flævatn",
+      "areal_km2": 16.39,
+      "fylke": "Buskerud",
+      "moh": 1109,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 97,
+      "navn": "Nesvatn",
+      "areal_km2": 16.38,
+      "fylke": "Telemark",
+      "moh": 510,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 98,
+      "navn": "Majavatnet",
+      "areal_km2": 15.99,
+      "fylke": "Nordland",
+      "moh": 310,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 99,
+      "navn": "Røgden",
+      "areal_km2": "15,97 (14,88)",
+      "fylke": "Innlandet, Värmland",
+      "moh": 279,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 100,
+      "navn": "Kvifjorden",
+      "areal_km2": 15.87,
+      "fylke": "Telemark",
+      "moh": 715,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 102,
+      "navn": "Storvatnet (Indre Fosen)",
+      "areal_km2": 15.78,
+      "fylke": "Trøndelag",
+      "moh": "131,9",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 103,
+      "navn": "Gjende",
+      "areal_km2": 15.62,
+      "fylke": "Innlandet",
+      "moh": 984,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 104,
+      "navn": "Savalen",
+      "areal_km2": 15.37,
+      "fylke": "Innlandet",
+      "moh": "707,5",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 105,
+      "navn": "Vråvatn",
+      "areal_km2": 15.21,
+      "fylke": "Telemark",
+      "moh": 248,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 106,
+      "navn": "Takvatnet",
+      "areal_km2": 15.19,
+      "fylke": "Troms",
+      "moh": 215,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 107,
+      "navn": "Sandsjøen",
+      "areal_km2": 15.07,
+      "fylke": "Trøndelag",
+      "moh": 410,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 108,
+      "navn": "Store Måsvannet",
+      "areal_km2": 14.89,
+      "fylke": "Finnmark",
+      "moh": 207,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 109,
+      "navn": "Rien",
+      "areal_km2": 14.87,
+      "fylke": "Trøndelag",
+      "moh": 748,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 110,
+      "navn": "Vågåvatnet",
+      "areal_km2": 14.76,
+      "fylke": "Innlandet",
+      "moh": 362,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 111,
+      "navn": "Store Urevatn",
+      "areal_km2": 14.61,
+      "fylke": "Agder",
+      "moh": 1175,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 112,
+      "navn": "Vatndalsvatnet",
+      "areal_km2": 14.42,
+      "fylke": "Agder",
+      "moh": 840,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 113,
+      "navn": "Fjergen",
+      "areal_km2": 14.41,
+      "fylke": "Trøndelag",
+      "moh": 514,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 114,
+      "navn": "Langvatnet (Narvik)",
+      "areal_km2": 14.36,
+      "fylke": "Nordland",
+      "moh": 672,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 115,
+      "navn": "Øymarksjøen",
+      "areal_km2": 14.33,
+      "fylke": "Østfold",
+      "moh": "108,57",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 116,
+      "navn": "Jonsvatnet",
+      "areal_km2": 14.26,
+      "fylke": "Trøndelag",
+      "moh": 148,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 117,
+      "navn": "Unkervatnet",
+      "areal_km2": 14.01,
+      "fylke": "Nordland",
+      "moh": 321,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 118,
+      "navn": "Langvatnet (Sørfold)",
+      "areal_km2": 13.97,
+      "fylke": "Nordland",
+      "moh": 622,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 120,
+      "navn": "Forsvatnet",
+      "areal_km2": 13.63,
+      "fylke": "Nordland",
+      "moh": 620,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 121,
+      "navn": "Skogsfjordvatnet",
+      "areal_km2": 13.62,
+      "fylke": "Troms",
+      "moh": 20,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 122,
+      "navn": "Halnefjorden",
+      "areal_km2": 13.61,
+      "fylke": "Buskerud",
+      "moh": "1 129,25",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 123,
+      "navn": "Tisleifjorden",
+      "areal_km2": 13.44,
+      "fylke": "Buskerud, Innlandet",
+      "moh": "820,57",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 124,
+      "navn": "Einavatnet",
+      "areal_km2": 13.79,
+      "fylke": "Innlandet",
+      "moh": "398,36",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 125,
+      "navn": "Steinbusjøen",
+      "areal_km2": 13.52,
+      "fylke": "Innlandet",
+      "moh": "1 211,2",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 126,
+      "navn": "Skasen",
+      "areal_km2": 13.41,
+      "fylke": "Innlandet",
+      "moh": 266,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 127,
+      "navn": "Heddalsvatnet",
+      "areal_km2": 13.39,
+      "fylke": "Telemark",
+      "moh": 16,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 128,
+      "navn": "Kviteseidvatnet",
+      "areal_km2": 13.34,
+      "fylke": "Telemark",
+      "moh": 72,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 129,
+      "navn": "Holden (Steinkjer)",
+      "areal_km2": 13.31,
+      "fylke": "Trøndelag",
+      "moh": "300,6",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 130,
+      "navn": "Lille Rostavatn",
+      "areal_km2": 13.26,
+      "fylke": "Troms",
+      "moh": 102,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 131,
+      "navn": "Strondafjorden",
+      "areal_km2": 13.24,
+      "fylke": "Buskerud",
+      "moh": "355,27",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 132,
+      "navn": "Rødungen (Ål, Nore og Uvdal)",
+      "areal_km2": 13.1,
+      "fylke": "Buskerud",
+      "moh": 958,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 133,
+      "navn": "Lyngsvatnet",
+      "areal_km2": 13.01,
+      "fylke": "Rogaland",
+      "moh": "686,4",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 134,
+      "navn": "Storfjorden/Flyvatnet (Vestre Slidre)",
+      "areal_km2": 12.92,
+      "fylke": "Innlandet",
+      "moh": "859,4",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 135,
+      "navn": "Follsjå",
+      "areal_km2": 12.87,
+      "fylke": "Telemark",
+      "moh": "224,2",
+      "regulert": "Nei"
+    },
+    {
+      "nr": 136,
+      "navn": "Øgderen/Hemnessjøen",
+      "areal_km2": 12.8,
+      "fylke": "Østfold, Akershus",
+      "moh": "133,5",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 137,
+      "navn": "Tesse",
+      "areal_km2": 12.78,
+      "fylke": "Innlandet",
+      "moh": "854,4",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 138,
+      "navn": "Sisovatnet",
+      "areal_km2": 12.78,
+      "fylke": "Nordland",
+      "moh": 671,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 139,
+      "navn": "Sønstevatn",
+      "areal_km2": 12.77,
+      "fylke": "Buskerud",
+      "moh": 1060,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 140,
+      "navn": "Møkeren",
+      "areal_km2": 12.67,
+      "fylke": "Innlandet",
+      "moh": 176,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 141,
+      "navn": "Bleikvatnet",
+      "areal_km2": 12.59,
+      "fylke": "Nordland",
+      "moh": "407,5",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 142,
+      "navn": "Ustevatn",
+      "areal_km2": 12.4,
+      "fylke": "Buskerud",
+      "moh": 985,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 143,
+      "navn": "Ellenvatnet",
+      "areal_km2": "12,36 (12,26)",
+      "fylke": "Finnmark",
+      "moh": 121,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 143,
+      "navn": "Ørsdalsvatnet",
+      "areal_km2": 12.22,
+      "fylke": "Rogaland",
+      "moh": 64,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 144,
+      "navn": "Buolbmátjávri",
+      "areal_km2": "12,12 (2,65)",
+      "fylke": "Finnmark",
+      "moh": 14,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 145,
+      "navn": "Setten",
+      "areal_km2": 11.97,
+      "fylke": "Akershus",
+      "moh": "167,24",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 146,
+      "navn": "Åraksfjorden",
+      "areal_km2": 11.96,
+      "fylke": "Agder",
+      "moh": 203,
+      "regulert": "Ja"
+    },
+    {
+      "nr": 147,
+      "navn": "Reinoksvatnet",
+      "areal_km2": 11.805,
+      "fylke": "Nordland",
+      "moh": "615–680",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 149,
+      "navn": "Børsvatnet",
+      "areal_km2": 11.65,
+      "fylke": "Nordland",
+      "moh": "85–89",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 150,
+      "navn": "Storefjorden (Gloppen)",
+      "areal_km2": 11.53,
+      "fylke": "Vestland",
+      "moh": "123–125",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 151,
+      "navn": "Engeren",
+      "areal_km2": 11.49,
+      "fylke": "Innlandet",
+      "moh": 473,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 152,
+      "navn": "Slidrefjorden",
+      "areal_km2": 11.46,
+      "fylke": "Innlandet",
+      "moh": "363–366",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 153,
+      "navn": "Lomivatnet",
+      "areal_km2": 11.43,
+      "fylke": "Nordland",
+      "moh": "649–708",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 154,
+      "navn": "Guolasjávri",
+      "areal_km2": 11.37,
+      "fylke": "Troms",
+      "moh": "752–772",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 155,
+      "navn": "Langesjøen",
+      "areal_km2": 11.07,
+      "fylke": "Buskerud",
+      "moh": 1206,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 156,
+      "navn": "Gøystavatnet",
+      "areal_km2": 11,
+      "fylke": "Telemark",
+      "moh": "1075–1087",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 157,
+      "navn": "Øvervatnet (Fauske)",
+      "areal_km2": 10.987,
+      "fylke": "Nordland",
+      "moh": 1,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 158,
+      "navn": "Nordmannslågen",
+      "areal_km2": 10.96,
+      "fylke": "Vestland",
+      "moh": 1244,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 159,
+      "navn": "Heammujávri",
+      "areal_km2": 10.94,
+      "fylke": "Finnmark",
+      "moh": 302,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 160,
+      "navn": "Holmavatnet (Suldal, Vinje)",
+      "areal_km2": 10.817,
+      "fylke": "Rogaland, Telemark",
+      "moh": "1048–1058",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 161,
+      "navn": "Femsjøen",
+      "areal_km2": 10.734,
+      "fylke": "Østfold",
+      "moh": "78,5–79,5",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 162,
+      "navn": "Fustvatnet",
+      "areal_km2": 10.71,
+      "fylke": "Nordland",
+      "moh": 38,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 163,
+      "navn": "Nedre Fiplingvatnet",
+      "areal_km2": 10.62,
+      "fylke": "Nordland",
+      "moh": 364,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 164,
+      "navn": "Ånøya",
+      "areal_km2": 10.58,
+      "fylke": "Trøndelag",
+      "moh": "147,5–150",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 165,
+      "navn": "Lovatnet",
+      "areal_km2": 10.53,
+      "fylke": "Vestland",
+      "moh": 52,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 166,
+      "navn": "Sysenvatnet",
+      "areal_km2": 10.47,
+      "fylke": "Vestland",
+      "moh": "874–940",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 167,
+      "navn": "Napevatnet",
+      "areal_km2": 10.46,
+      "fylke": "Telemark",
+      "moh": "487–512",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 168,
+      "navn": "Gråsjøen",
+      "areal_km2": 10.415,
+      "fylke": "Møre og Romsdal",
+      "moh": "430–483",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 169,
+      "navn": "Finnfjordvatnet",
+      "areal_km2": 10.39,
+      "fylke": "Troms",
+      "moh": 23,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 170,
+      "navn": "Nattvatnet/Idjajávri",
+      "areal_km2": 10.27,
+      "fylke": "Finnmark",
+      "moh": 277,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 171,
+      "navn": "Haukedalsvatnet",
+      "areal_km2": 10.26,
+      "fylke": "Vestland",
+      "moh": 297,
+      "regulert": "Nei"
+    },
+    {
+      "nr": 172,
+      "navn": "Samsjøen",
+      "areal_km2": 10.16,
+      "fylke": "Trøndelag",
+      "moh": "473–487",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 191,
+      "navn": "Ørteren",
+      "areal_km2": 8.9559,
+      "fylke": "Buskerud",
+      "moh": "1134–1147",
+      "regulert": "Ja"
+    },
+    {
+      "nr": 192,
+      "navn": "Nelaug",
+      "areal_km2": 8.92,
+      "fylke": "Agder",
+      "moh": "137–140",
+      "regulert": "Ja"
+    }
+  ],
+  "meta": {
+    "title": "Norges største innsjøer - Free Download",
+    "description": "Norges største innsjøer etter areal (km²), med fylke, høyde over havet og om innsjøen er regulert (Wikipedia). Contains 170 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Norges største innsjøer | ListBase",
+    "seo_description": "Download Norges største innsjøer — 170 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 170 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Liste_over_Norges_største_innsjøer"
+    ]
+  }
+}

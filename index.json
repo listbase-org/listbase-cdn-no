@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-15T02:20:04.378Z",
-  "total_datasets": 570,
-  "total_records": 1213891,
+  "generated": "2026-12-16T02:14:53.944Z",
+  "total_datasets": 571,
+  "total_records": 1214061,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 41
+      "dataset_count": 42
     },
     {
       "id": "health",
@@ -5102,6 +5102,33 @@
         "xlsx": {
           "name": "no-skianlegg_NO.xlsx",
           "size": 8582
+        }
+      }
+    },
+    {
+      "id": "no-storste-innsjoer-i-norge",
+      "name": "Norges største innsjøer",
+      "category": "geography",
+      "record_count": 170,
+      "columns": [
+        "nr",
+        "navn",
+        "areal_km2",
+        "fylke",
+        "moh",
+        "regulert"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Liste_over_Norges_største_innsjøer",
+      "updated": "2026-12",
+      "size": 28780,
+      "files": {
+        "csv": {
+          "name": "no-storste-innsjoer-i-norge_NO.csv",
+          "size": 9477
+        },
+        "xlsx": {
+          "name": "no-storste-innsjoer-i-norge_NO.xlsx",
+          "size": 14170
         }
       }
     },
