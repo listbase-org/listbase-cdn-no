@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-16T02:14:53.944Z",
-  "total_datasets": 571,
-  "total_records": 1214061,
+  "generated": "2026-12-16T02:19:07.689Z",
+  "total_datasets": 572,
+  "total_records": 1214161,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 42
+      "dataset_count": 43
     },
     {
       "id": "health",
@@ -5129,6 +5129,34 @@
         "xlsx": {
           "name": "no-storste-innsjoer-i-norge_NO.xlsx",
           "size": 14170
+        }
+      }
+    },
+    {
+      "id": "no-storste-oyer-i-norge",
+      "name": "Norges største øyer",
+      "category": "geography",
+      "record_count": 100,
+      "columns": [
+        "rang",
+        "navn",
+        "areal_km2",
+        "fylke",
+        "kommuner",
+        "hoyeste_punkt",
+        "hoyde_m"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Liste_over_norske_øyer",
+      "updated": "2026-12",
+      "size": 22025,
+      "files": {
+        "csv": {
+          "name": "no-storste-oyer-i-norge_NO.csv",
+          "size": 7031
+        },
+        "xlsx": {
+          "name": "no-storste-oyer-i-norge_NO.xlsx",
+          "size": 12228
         }
       }
     },

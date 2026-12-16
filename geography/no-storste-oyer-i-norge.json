@@ -1,0 +1,961 @@
+{
+  "id": "no-storste-oyer-i-norge",
+  "name": "Norges største øyer",
+  "title": "Norges største øyer",
+  "description": "De 100 største øyene i Fastlands-Norge etter areal (km²), med fylke, folketall, kommuner og høyeste punkt (Wikipedia).",
+  "category": "geography",
+  "source": "https://no.wikipedia.org/wiki/Liste_over_norske_øyer",
+  "source_url": "https://no.wikipedia.org/wiki/Liste_over_norske_øyer",
+  "updated": "2026-12",
+  "record_count": 100,
+  "columns": [
+    {
+      "key": "rang",
+      "label": "Rang",
+      "type": "number"
+    },
+    {
+      "key": "navn",
+      "label": "Navn",
+      "type": "string"
+    },
+    {
+      "key": "areal_km2",
+      "label": "Areal Km2",
+      "type": "number"
+    },
+    {
+      "key": "fylke",
+      "label": "Fylke",
+      "type": "string"
+    },
+    {
+      "key": "kommuner",
+      "label": "Kommuner",
+      "type": "string"
+    },
+    {
+      "key": "hoyeste_punkt",
+      "label": "Hoyeste Punkt",
+      "type": "string"
+    },
+    {
+      "key": "hoyde_m",
+      "label": "Hoyde M",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rang": 1,
+      "navn": "Hinnøya",
+      "areal_km2": 2204.49,
+      "fylke": "Nordland, Troms",
+      "kommuner": "Andøy, Hadsel, Harstad, Kvæfjord, Lødingen, Sortland, Tjeldsund, Vågan",
+      "hoyeste_punkt": "Møysalen",
+      "hoyde_m": 1262
+    },
+    {
+      "rang": 2,
+      "navn": "Senja",
+      "areal_km2": 1589.35,
+      "fylke": "Troms",
+      "kommuner": "Senja",
+      "hoyeste_punkt": "Breidtinden",
+      "hoyde_m": 985
+    },
+    {
+      "rang": 3,
+      "navn": "Langøya",
+      "areal_km2": 866.87,
+      "fylke": "Nordland",
+      "kommuner": "Bø samt Øksnes, Sortland, Hadsel",
+      "hoyeste_punkt": "Snøkolla",
+      "hoyde_m": 763
+    },
+    {
+      "rang": 4,
+      "navn": "Sørøya",
+      "areal_km2": 811.52,
+      "fylke": "Finnmark",
+      "kommuner": "Hasvik samt Hammerfest",
+      "hoyeste_punkt": "Komagaksla",
+      "hoyde_m": 659
+    },
+    {
+      "rang": 5,
+      "navn": "Kvaløya",
+      "areal_km2": 737.02,
+      "fylke": "Troms",
+      "kommuner": "Tromsø",
+      "hoyeste_punkt": "Store Blåmann",
+      "hoyde_m": 1044
+    },
+    {
+      "rang": 6,
+      "navn": "Ringvassøya",
+      "areal_km2": 660.84,
+      "fylke": "Troms",
+      "kommuner": "Karlsøy, Tromsø",
+      "hoyeste_punkt": "Soltind",
+      "hoyde_m": 1051
+    },
+    {
+      "rang": 7,
+      "navn": "Seiland",
+      "areal_km2": 583.65,
+      "fylke": "Finnmark",
+      "kommuner": "Alta, Hammerfest",
+      "hoyeste_punkt": "Seilandstuva",
+      "hoyde_m": 1079
+    },
+    {
+      "rang": 8,
+      "navn": "Hitra",
+      "areal_km2": 568.72,
+      "fylke": "Trøndelag",
+      "kommuner": "Hitra",
+      "hoyeste_punkt": "Mørkdalstuva",
+      "hoyde_m": 345
+    },
+    {
+      "rang": 9,
+      "navn": "Austvågøya",
+      "areal_km2": 530.06,
+      "fylke": "Nordland",
+      "kommuner": "Hadsel, Vågan",
+      "hoyeste_punkt": "Higravstind",
+      "hoyde_m": 1146
+    },
+    {
+      "rang": 10,
+      "navn": "Andøya",
+      "areal_km2": 489.67,
+      "fylke": "Nordland",
+      "kommuner": "Andøy",
+      "hoyeste_punkt": "Kvasstinden",
+      "hoyde_m": 705
+    },
+    {
+      "rang": 11,
+      "navn": "Magerøya",
+      "areal_km2": 435.47,
+      "fylke": "Finnmark",
+      "kommuner": "Nordkapp",
+      "hoyeste_punkt": "Gråkollfjellet",
+      "hoyde_m": 417
+    },
+    {
+      "rang": 12,
+      "navn": "Vestvågøya",
+      "areal_km2": 413.28,
+      "fylke": "Nordland",
+      "kommuner": "Vestvågøy",
+      "hoyeste_punkt": "Himmeltindan",
+      "hoyde_m": 964
+    },
+    {
+      "rang": 13,
+      "navn": "Kvaløya",
+      "areal_km2": 336.17,
+      "fylke": "Finnmark",
+      "kommuner": "Hammerfest",
+      "hoyeste_punkt": "Svartfjellet",
+      "hoyde_m": 630
+    },
+    {
+      "rang": 14,
+      "navn": "Osterøy",
+      "areal_km2": 330.16,
+      "fylke": "Vestland",
+      "kommuner": "Osterøy samt Vaksdal",
+      "hoyeste_punkt": "Høgafjellet",
+      "hoyde_m": 869
+    },
+    {
+      "rang": 15,
+      "navn": "Arnøya",
+      "areal_km2": 275.65,
+      "fylke": "Troms",
+      "kommuner": "Skjervøy",
+      "hoyeste_punkt": "Arnøyhøgda",
+      "hoyde_m": 1170
+    },
+    {
+      "rang": 16,
+      "navn": "Stjernøya",
+      "areal_km2": 245.03,
+      "fylke": "Finnmark",
+      "kommuner": "Alta, Hasvik, Loppa",
+      "hoyeste_punkt": "Kjerringa",
+      "hoyde_m": 960
+    },
+    {
+      "rang": 17,
+      "navn": "Stord",
+      "areal_km2": 241.33,
+      "fylke": "Vestland",
+      "kommuner": "Fitjar, Stord",
+      "hoyeste_punkt": "Mehammarsåta",
+      "hoyde_m": 749
+    },
+    {
+      "rang": 18,
+      "navn": "Vanna (Vannøya)",
+      "areal_km2": 227.3,
+      "fylke": "Troms",
+      "kommuner": "Karlsøy",
+      "hoyeste_punkt": "Vanntinden",
+      "hoyde_m": 1033
+    },
+    {
+      "rang": 19,
+      "navn": "Smøla",
+      "areal_km2": 215.78,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Smøla",
+      "hoyeste_punkt": "Nelvikberget",
+      "hoyde_m": 63.6
+    },
+    {
+      "rang": 20,
+      "navn": "Tysnesøya",
+      "areal_km2": 198.31,
+      "fylke": "Vestland",
+      "kommuner": "Tysnes",
+      "hoyeste_punkt": "Tysnessåto",
+      "hoyde_m": 752
+    },
+    {
+      "rang": 21,
+      "navn": "Tjeldøya",
+      "areal_km2": 187.88,
+      "fylke": "Troms",
+      "kommuner": "Tjeldsund",
+      "hoyeste_punkt": "Trollfjellet",
+      "hoyde_m": 1010
+    },
+    {
+      "rang": 22,
+      "navn": "Moskenesøya",
+      "areal_km2": 184.48,
+      "fylke": "Nordland",
+      "kommuner": "Flakstad, Moskenes",
+      "hoyeste_punkt": "Hermannsdalstinden",
+      "hoyde_m": 1029
+    },
+    {
+      "rang": 23,
+      "navn": "Karmøy",
+      "areal_km2": 177.9,
+      "fylke": "Rogaland",
+      "kommuner": "Karmøy",
+      "hoyeste_punkt": "Søre Sålefjell",
+      "hoyde_m": 132
+    },
+    {
+      "rang": 24,
+      "navn": "Sotra",
+      "areal_km2": 175.9,
+      "fylke": "Vestland",
+      "kommuner": "Øygarden",
+      "hoyeste_punkt": "Liatårnet",
+      "hoyde_m": 341
+    },
+    {
+      "rang": 25,
+      "navn": "Hareidlandet",
+      "areal_km2": 165.28,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Hareid, Ulstein",
+      "hoyeste_punkt": "Blåtinden",
+      "hoyde_m": 697
+    },
+    {
+      "rang": 26,
+      "navn": "Averøya",
+      "areal_km2": 160.57,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Averøy",
+      "hoyeste_punkt": "Mekknøken",
+      "hoyde_m": 751
+    },
+    {
+      "rang": 27,
+      "navn": "Alsta",
+      "areal_km2": 158.54,
+      "fylke": "Nordland",
+      "kommuner": "Alstahaug, Leirfjord",
+      "hoyeste_punkt": "Botnkrona",
+      "hoyde_m": 1072
+    },
+    {
+      "rang": 28,
+      "navn": "Bremangerlandet",
+      "areal_km2": 152.95,
+      "fylke": "Vestland",
+      "kommuner": "Bremanger",
+      "hoyeste_punkt": "Hornelen",
+      "hoyde_m": 860
+    },
+    {
+      "rang": 29,
+      "navn": "Frøya",
+      "areal_km2": 151.47,
+      "fylke": "Trøndelag",
+      "kommuner": "Frøya",
+      "hoyeste_punkt": "Besselvassheia",
+      "hoyde_m": 76
+    },
+    {
+      "rang": 30,
+      "navn": "Reinøya",
+      "areal_km2": 148.62,
+      "fylke": "Troms",
+      "kommuner": "Karlsøy",
+      "hoyeste_punkt": "Reinskartinden",
+      "hoyde_m": 883
+    },
+    {
+      "rang": 31,
+      "navn": "Otterøya",
+      "areal_km2": 143.04,
+      "fylke": "Trøndelag",
+      "kommuner": "Namsos",
+      "hoyeste_punkt": "Tømmervikfjellet",
+      "hoyde_m": 446
+    },
+    {
+      "rang": 32,
+      "navn": "Ertvågsøya",
+      "areal_km2": 139.3,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Aure",
+      "hoyeste_punkt": "Korsbekkfjellet",
+      "hoyde_m": 694
+    },
+    {
+      "rang": 33,
+      "navn": "Dønna",
+      "areal_km2": 138.03,
+      "fylke": "Nordland",
+      "kommuner": "Dønna",
+      "hoyeste_punkt": "Dønnamannen",
+      "hoyde_m": 856
+    },
+    {
+      "rang": 34,
+      "navn": "Gurskøya",
+      "areal_km2": 137.11,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Herøy, Sande",
+      "hoyeste_punkt": "Sollia",
+      "hoyde_m": 661
+    },
+    {
+      "rang": 35,
+      "navn": "Andørja",
+      "areal_km2": 135.17,
+      "fylke": "Troms",
+      "kommuner": "Ibestad",
+      "hoyeste_punkt": "Langlitinden",
+      "hoyde_m": 1276
+    },
+    {
+      "rang": 36,
+      "navn": "Skogerøya",
+      "areal_km2": 126.46,
+      "fylke": "Finnmark",
+      "kommuner": "Sør-Varanger",
+      "hoyeste_punkt": "Skogerøytoppen",
+      "hoyde_m": 445
+    },
+    {
+      "rang": 37,
+      "navn": "Sula",
+      "areal_km2": 115.81,
+      "fylke": "Vestland",
+      "kommuner": "Solund",
+      "hoyeste_punkt": "Krakhellenipa",
+      "hoyde_m": 569
+    },
+    {
+      "rang": 38,
+      "navn": "Vega",
+      "areal_km2": 111,
+      "fylke": "Nordland",
+      "kommuner": "Vega",
+      "hoyeste_punkt": "Trollvasstinden",
+      "hoyde_m": 801
+    },
+    {
+      "rang": 39,
+      "navn": "Flakstadøya",
+      "areal_km2": 108.6,
+      "fylke": "Nordland",
+      "kommuner": "Flakstad",
+      "hoyeste_punkt": "Stjerntinden",
+      "hoyde_m": 934
+    },
+    {
+      "rang": 40,
+      "navn": "Uksenøya",
+      "areal_km2": 107.89,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Ålesund",
+      "hoyeste_punkt": "Meraftafjellet",
+      "hoyde_m": 576
+    },
+    {
+      "rang": 41,
+      "navn": "Grytøya",
+      "areal_km2": 107.57,
+      "fylke": "Troms",
+      "kommuner": "Harstad",
+      "hoyeste_punkt": "Nona",
+      "hoyde_m": 1012
+    },
+    {
+      "rang": 42,
+      "navn": "Rolla",
+      "areal_km2": 105.71,
+      "fylke": "Troms",
+      "kommuner": "Ibestad",
+      "hoyeste_punkt": "Drangen Stortinden",
+      "hoyde_m": 1022
+    },
+    {
+      "rang": 43,
+      "navn": "Sandhornøya",
+      "areal_km2": 102.91,
+      "fylke": "Nordland",
+      "kommuner": "Gildeskål",
+      "hoyeste_punkt": "Sandhornet",
+      "hoyde_m": 993
+    },
+    {
+      "rang": 44,
+      "navn": "Hadseløya",
+      "areal_km2": 102.34,
+      "fylke": "Nordland",
+      "kommuner": "Hadsel",
+      "hoyeste_punkt": "Lamlitinden",
+      "hoyde_m": 657
+    },
+    {
+      "rang": 45,
+      "navn": "Bømlo",
+      "areal_km2": 102.12,
+      "fylke": "Vestland",
+      "kommuner": "Bømlo",
+      "hoyeste_punkt": "Siggjo",
+      "hoyde_m": 474
+    },
+    {
+      "rang": 46,
+      "navn": "Radøy",
+      "areal_km2": 101.32,
+      "fylke": "Vestland",
+      "kommuner": "Alver",
+      "hoyeste_punkt": "Morkefjellet",
+      "hoyde_m": 217
+    },
+    {
+      "rang": 47,
+      "navn": "Askøy",
+      "areal_km2": 89.33,
+      "fylke": "Vestland",
+      "kommuner": "Askøy",
+      "hoyeste_punkt": "Kolbeinsvarden",
+      "hoyde_m": 231
+    },
+    {
+      "rang": 48,
+      "navn": "Austra",
+      "areal_km2": 89.18,
+      "fylke": "Trøndelag, Nordland",
+      "kommuner": "Bindal, Leka, Nærøysund",
+      "hoyeste_punkt": "Romsskåla",
+      "hoyde_m": 588
+    },
+    {
+      "rang": 49,
+      "navn": "Holsnøy",
+      "areal_km2": 89.14,
+      "fylke": "Vestland",
+      "kommuner": "Alver",
+      "hoyeste_punkt": "Eldsfjellet",
+      "hoyde_m": 324
+    },
+    {
+      "rang": 50,
+      "navn": "Rolvsøya",
+      "areal_km2": 89.14,
+      "fylke": "Finnmark",
+      "kommuner": "Måsøy",
+      "hoyeste_punkt": "Valfjordnæringen",
+      "hoyde_m": 363
+    },
+    {
+      "rang": 51,
+      "navn": "Tustna",
+      "areal_km2": 87.55,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Aure",
+      "hoyeste_punkt": "Skarven",
+      "hoyde_m": 896
+    },
+    {
+      "rang": 52,
+      "navn": "Kågen",
+      "areal_km2": 85.62,
+      "fylke": "Troms",
+      "kommuner": "Skjervøy",
+      "hoyeste_punkt": "Store Kågtinden",
+      "hoyde_m": 1230
+    },
+    {
+      "rang": 53,
+      "navn": "Nord-Kvaløya",
+      "areal_km2": 85.22,
+      "fylke": "Troms",
+      "kommuner": "Karlsøy",
+      "hoyeste_punkt": "Storalangen",
+      "hoyde_m": 736
+    },
+    {
+      "rang": 54,
+      "navn": "Ytter-Vikna",
+      "areal_km2": 85.1,
+      "fylke": "Trøndelag",
+      "kommuner": "Nærøysund",
+      "hoyeste_punkt": "Vattafjellet",
+      "hoyde_m": 173
+    },
+    {
+      "rang": 55,
+      "navn": "Rebbenesøya",
+      "areal_km2": 81.93,
+      "fylke": "Troms",
+      "kommuner": "Karlsøy, Tromsø",
+      "hoyeste_punkt": "Geittinden",
+      "hoyde_m": 689
+    },
+    {
+      "rang": 56,
+      "navn": "Uløya",
+      "areal_km2": 77.91,
+      "fylke": "Troms",
+      "kommuner": "Nordreisa, Skjervøy",
+      "hoyeste_punkt": "Blåtinden",
+      "hoyde_m": 1142
+    },
+    {
+      "rang": 57,
+      "navn": "Otrøya",
+      "areal_km2": 76.14,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Molde",
+      "hoyeste_punkt": "Oppstadhornet",
+      "hoyde_m": 737
+    },
+    {
+      "rang": 58,
+      "navn": "Inner-Vikna",
+      "areal_km2": 74.61,
+      "fylke": "Trøndelag",
+      "kommuner": "Nærøysund",
+      "hoyeste_punkt": "Vattatuvo",
+      "hoyde_m": 162
+    },
+    {
+      "rang": 59,
+      "navn": "Engeløya",
+      "areal_km2": 69.25,
+      "fylke": "Nordland",
+      "kommuner": "Steigen",
+      "hoyeste_punkt": "Trohornet",
+      "hoyde_m": 649
+    },
+    {
+      "rang": 60,
+      "navn": "Finnøya",
+      "areal_km2": 67.88,
+      "fylke": "Nordland",
+      "kommuner": "Hamarøy",
+      "hoyeste_punkt": "Straumfjellet",
+      "hoyde_m": 436
+    },
+    {
+      "rang": 61,
+      "navn": "Bømlo",
+      "areal_km2": 67.78,
+      "fylke": "Vestland",
+      "kommuner": "Bømlo",
+      "hoyeste_punkt": "",
+      "hoyde_m": ""
+    },
+    {
+      "rang": 62,
+      "navn": "Frei",
+      "areal_km2": 63.08,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Kristiansund",
+      "hoyeste_punkt": "Freikollen",
+      "hoyde_m": 629
+    },
+    {
+      "rang": 63,
+      "navn": "Vågsøy",
+      "areal_km2": 62.36,
+      "fylke": "Vestland",
+      "kommuner": "Kinn",
+      "hoyeste_punkt": "Veten",
+      "hoyde_m": 613
+    },
+    {
+      "rang": 64,
+      "navn": "Skardsøya",
+      "areal_km2": 60.88,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Aure",
+      "hoyeste_punkt": "Bjørnskardliknubben",
+      "hoyde_m": 390
+    },
+    {
+      "rang": 65,
+      "navn": "Sula",
+      "areal_km2": 58.24,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Sula",
+      "hoyeste_punkt": "Vardane (Sula)",
+      "hoyde_m": 776
+    },
+    {
+      "rang": 66,
+      "navn": "Ombo",
+      "areal_km2": 57.51,
+      "fylke": "Rogaland",
+      "kommuner": "Stavanger",
+      "hoyeste_punkt": "Bandåsen",
+      "hoyde_m": 515
+    },
+    {
+      "rang": 67,
+      "navn": "Mellom-Vikna",
+      "areal_km2": 57.43,
+      "fylke": "Trøndelag",
+      "kommuner": "Nærøysund",
+      "hoyeste_punkt": "Dragstinden",
+      "hoyde_m": 157
+    },
+    {
+      "rang": 68,
+      "navn": "Kvingra",
+      "areal_km2": 57.3,
+      "fylke": "Trøndelag",
+      "kommuner": "Nærøysund",
+      "hoyeste_punkt": "Skiftningspynten",
+      "hoyde_m": 375
+    },
+    {
+      "rang": 69,
+      "navn": "Leka",
+      "areal_km2": 56.41,
+      "fylke": "Trøndelag",
+      "kommuner": "Leka",
+      "hoyeste_punkt": "Vattin",
+      "hoyde_m": 418
+    },
+    {
+      "rang": 70,
+      "navn": "Jøa",
+      "areal_km2": 55.13,
+      "fylke": "Trøndelag",
+      "kommuner": "Namsos",
+      "hoyeste_punkt": "Moldvikfjellet",
+      "hoyde_m": 297
+    },
+    {
+      "rang": 71,
+      "navn": "Dyrøya",
+      "areal_km2": 52.33,
+      "fylke": "Troms",
+      "kommuner": "Dyrøy",
+      "hoyeste_punkt": "Bergsheia",
+      "hoyde_m": 563
+    },
+    {
+      "rang": 72,
+      "navn": "Huftarøy",
+      "areal_km2": 49.53,
+      "fylke": "Vestland",
+      "kommuner": "Austevoll",
+      "hoyeste_punkt": "Loddo",
+      "hoyde_m": 243.5
+    },
+    {
+      "rang": 73,
+      "navn": "Tomma",
+      "areal_km2": 48.69,
+      "fylke": "Nordland",
+      "kommuner": "Nesna",
+      "hoyeste_punkt": "Tommskjevelen",
+      "hoyde_m": 922
+    },
+    {
+      "rang": 74,
+      "navn": "Gossa",
+      "areal_km2": 46.58,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Aukra",
+      "hoyeste_punkt": "Jærmannburet",
+      "hoyde_m": 99
+    },
+    {
+      "rang": 75,
+      "navn": "Gimsøya",
+      "areal_km2": 46.43,
+      "fylke": "Nordland",
+      "kommuner": "Vågan",
+      "hoyeste_punkt": "Svarttinden",
+      "hoyde_m": 767
+    },
+    {
+      "rang": 76,
+      "navn": "Varaldsøy",
+      "areal_km2": 45.93,
+      "fylke": "Vestland",
+      "kommuner": "Kvinnherad",
+      "hoyeste_punkt": "Øyefjellet",
+      "hoyde_m": 599
+    },
+    {
+      "rang": 77,
+      "navn": "Nøtterøy",
+      "areal_km2": 44.07,
+      "fylke": "Vestfold",
+      "kommuner": "Færder samt Tønsberg",
+      "hoyeste_punkt": "Vetan",
+      "hoyde_m": 99
+    },
+    {
+      "rang": 78,
+      "navn": "Silda",
+      "areal_km2": 43.18,
+      "fylke": "Finnmark",
+      "kommuner": "Loppa",
+      "hoyeste_punkt": "Sunnáčohkka",
+      "hoyde_m": 628
+    },
+    {
+      "rang": 79,
+      "navn": "Helgøya",
+      "areal_km2": 42.82,
+      "fylke": "Troms",
+      "kommuner": "Karlsøy",
+      "hoyeste_punkt": "Storheia",
+      "hoyde_m": 486
+    },
+    {
+      "rang": 80,
+      "navn": "Rennesøy",
+      "areal_km2": 40.86,
+      "fylke": "Rogaland",
+      "kommuner": "Stavanger",
+      "hoyeste_punkt": "Rennesøyhornet",
+      "hoyde_m": 233
+    },
+    {
+      "rang": 81,
+      "navn": "Hjelmsøya",
+      "areal_km2": 38.31,
+      "fylke": "Finnmark",
+      "kommuner": "Måsøy",
+      "hoyeste_punkt": "Geitingsryggen",
+      "hoyde_m": 374
+    },
+    {
+      "rang": 82,
+      "navn": "Atløyna",
+      "areal_km2": 38.26,
+      "fylke": "Vestland",
+      "kommuner": "Askvoll",
+      "hoyeste_punkt": "Skredvarden",
+      "hoyde_m": 635
+    },
+    {
+      "rang": 83,
+      "navn": "Elvalandet",
+      "areal_km2": 38.18,
+      "fylke": "Trøndelag",
+      "kommuner": "Namsos",
+      "hoyeste_punkt": "Strandfjellet",
+      "hoyde_m": 317
+    },
+    {
+      "rang": 84,
+      "navn": "Halsnøya",
+      "areal_km2": 37.92,
+      "fylke": "Vestland",
+      "kommuner": "Kvinnherad",
+      "hoyeste_punkt": "Ravnakulten",
+      "hoyde_m": 291
+    },
+    {
+      "rang": 85,
+      "navn": "Reksteren",
+      "areal_km2": 37.2,
+      "fylke": "Vestland",
+      "kommuner": "Tysnes",
+      "hoyeste_punkt": "Dalstuva",
+      "hoyde_m": 336
+    },
+    {
+      "rang": 86,
+      "navn": "Stabblandet",
+      "areal_km2": 36.62,
+      "fylke": "Møre og Romsdal",
+      "kommuner": "Aure",
+      "hoyeste_punkt": "Innerbergsalen",
+      "hoyde_m": 908
+    },
+    {
+      "rang": 87,
+      "navn": "Laukøya",
+      "areal_km2": 35.82,
+      "fylke": "Troms",
+      "kommuner": "Skjervøy",
+      "hoyeste_punkt": "Langnestinden",
+      "hoyde_m": 821
+    },
+    {
+      "rang": 88,
+      "navn": "Stormolla",
+      "areal_km2": 35.16,
+      "fylke": "Nordland",
+      "kommuner": "Vågan",
+      "hoyeste_punkt": "Heggedalstind",
+      "hoyde_m": 751
+    },
+    {
+      "rang": 89,
+      "navn": "Handnesøya",
+      "areal_km2": 34.32,
+      "fylke": "Nordland",
+      "kommuner": "Nesna",
+      "hoyeste_punkt": "Grønlitinden",
+      "hoyde_m": 599
+    },
+    {
+      "rang": 90,
+      "navn": "Lindesnes",
+      "areal_km2": 33.53,
+      "fylke": "Agder",
+      "kommuner": "Lindesnes",
+      "hoyeste_punkt": "Midtbøknipen",
+      "hoyde_m": 214
+    },
+    {
+      "rang": 91,
+      "navn": "Ytre Sula",
+      "areal_km2": 32.3,
+      "fylke": "Vestland",
+      "kommuner": "Solund",
+      "hoyeste_punkt": "Håfjellet",
+      "hoyde_m": 202
+    },
+    {
+      "rang": 92,
+      "navn": "Skogsøya",
+      "areal_km2": 32.25,
+      "fylke": "Nordland",
+      "kommuner": "Øksnes",
+      "hoyeste_punkt": "Stigkollen",
+      "hoyde_m": 707
+    },
+    {
+      "rang": 93,
+      "navn": "Sandøyna",
+      "areal_km2": 31.91,
+      "fylke": "Vestland",
+      "kommuner": "Gulen",
+      "hoyeste_punkt": "Midtbøfjellet",
+      "hoyde_m": 245
+    },
+    {
+      "rang": 94,
+      "navn": "Vestre Bokn",
+      "areal_km2": 30.99,
+      "fylke": "Rogaland",
+      "kommuner": "Bokn",
+      "hoyeste_punkt": "Boknafjellet",
+      "hoyde_m": 293
+    },
+    {
+      "rang": 95,
+      "navn": "Landegode",
+      "areal_km2": 30.75,
+      "fylke": "Nordland",
+      "kommuner": "Bodø",
+      "hoyeste_punkt": "Rypdalstinden",
+      "hoyde_m": 802
+    },
+    {
+      "rang": 96,
+      "navn": "Kirkøy",
+      "areal_km2": 30.04,
+      "fylke": "Østfold",
+      "kommuner": "Hvaler",
+      "hoyeste_punkt": "Botneveten",
+      "hoyde_m": 70
+    },
+    {
+      "rang": 97,
+      "navn": "Straumøya",
+      "areal_km2": 29.5,
+      "fylke": "Nordland",
+      "kommuner": "Bodø",
+      "hoyeste_punkt": "Rangsetnakken",
+      "hoyde_m": 255
+    },
+    {
+      "rang": 98,
+      "navn": "Tromøya",
+      "areal_km2": 28.34,
+      "fylke": "Agder",
+      "kommuner": "Arendal",
+      "hoyeste_punkt": "Vardåsen",
+      "hoyde_m": 95
+    },
+    {
+      "rang": 99,
+      "navn": "Ytterøy",
+      "areal_km2": 27.88,
+      "fylke": "Trøndelag",
+      "kommuner": "Levanger",
+      "hoyeste_punkt": "Korshylla",
+      "hoyde_m": 215
+    },
+    {
+      "rang": 100,
+      "navn": "Fosnøyna",
+      "areal_km2": 26.66,
+      "fylke": "Vestland",
+      "kommuner": "Austrheim",
+      "hoyeste_punkt": "Jamnhaugen",
+      "hoyde_m": 58
+    }
+  ],
+  "meta": {
+    "title": "Norges største øyer - Free Download",
+    "description": "De 100 største øyene i Fastlands-Norge etter areal (km²), med fylke, folketall, kommuner og høyeste punkt (Wikipedia). Contains 100 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Norges største øyer | ListBase",
+    "seo_description": "Download Norges største øyer — 100 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 100 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Liste_over_norske_øyer"
+    ]
+  }
+}
