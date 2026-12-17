@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-16T02:19:07.689Z",
-  "total_datasets": 572,
-  "total_records": 1214161,
+  "generated": "2026-12-17T02:16:56.337Z",
+  "total_datasets": 573,
+  "total_records": 1214251,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 21
+      "dataset_count": 22
     }
   ],
   "datasets": [
@@ -16573,6 +16573,30 @@
         "xlsx": {
           "name": "no-vikingskip_NO.xlsx",
           "size": 16087
+        }
+      }
+    },
+    {
+      "id": "no-gamle-norske-maaleenheter",
+      "name": "Gamle norske måleenheter",
+      "category": "units",
+      "record_count": 90,
+      "columns": [
+        "enhet",
+        "kategori",
+        "beskrivelse"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Norske_m%C3%A5leenheter",
+      "updated": "2026-12",
+      "size": 13380,
+      "files": {
+        "csv": {
+          "name": "no-gamle-norske-maaleenheter_NO.csv",
+          "size": 5687
+        },
+        "xlsx": {
+          "name": "no-gamle-norske-maaleenheter_NO.xlsx",
+          "size": 10378
         }
       }
     },

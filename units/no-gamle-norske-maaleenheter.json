@@ -1,0 +1,491 @@
+{
+  "id": "no-gamle-norske-maaleenheter",
+  "name": "Gamle norske måleenheter",
+  "title": "Gamle norske måleenheter",
+  "description": "Tradisjonelle norske enheter for lengde, areal, volum, vekt, penger og tall (alen, favn, mål, tønne, skippund, speciedaler m.fl.) med omregning og forklaring.",
+  "category": "units",
+  "source": "https://no.wikipedia.org/wiki/Norske_m%C3%A5leenheter",
+  "source_url": "https://no.wikipedia.org/wiki/Norske_m%C3%A5leenheter",
+  "updated": "2026-12",
+  "record_count": 90,
+  "columns": [
+    {
+      "key": "enhet",
+      "label": "Enhet",
+      "type": "string"
+    },
+    {
+      "key": "kategori",
+      "label": "Kategori",
+      "type": "string"
+    },
+    {
+      "key": "beskrivelse",
+      "label": "Beskrivelse",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "enhet": "Skruppel",
+      "kategori": "Lengde",
+      "beskrivelse": "¹⁄₁₂ linje (duodesimal, ca 0,18 mm), ⅒ linje (desimal)."
+    },
+    {
+      "enhet": "Linje",
+      "kategori": "Lengde",
+      "beskrivelse": "¹⁄₁₂ tomme (duodesimal, ca 2,18 mm), ⅒ tomme (desimal)."
+    },
+    {
+      "enhet": "Tomme",
+      "kategori": "Lengde",
+      "beskrivelse": "¹⁄₁₂ fot (duodesimal, ca. 26,1 mm), ⅒ fot (desimal). Erstattet av engelsk tomme (2,54 cm) i dagligtale i på 1970-tallet."
+    },
+    {
+      "enhet": "Fot",
+      "kategori": "Lengde",
+      "beskrivelse": "½ alen, eller 31,37 cm. (Fra 1824). Erstattet av engelsk fot (30,48 cm) i dagligtale i på 1970-tallet."
+    },
+    {
+      "enhet": "Alen",
+      "kategori": "Lengde",
+      "beskrivelse": "2 fot, eller omtrent 627,48 mm. (Fra 1824. Flere lokale varianter var i bruk)"
+    },
+    {
+      "enhet": "Favn",
+      "kategori": "Lengde",
+      "beskrivelse": "3 alen, 6 fot eller omtrent 1,882 m."
+    },
+    {
+      "enhet": "Stang, Rode",
+      "kategori": "Lengde",
+      "beskrivelse": "5 alen, eller omtrent 3,1374 m."
+    },
+    {
+      "enhet": "Lås",
+      "kategori": "Lengde",
+      "beskrivelse": "15 favner, eller omtrent 28,2 m."
+    },
+    {
+      "enhet": "Fjerdingsvei",
+      "kategori": "Lengde",
+      "beskrivelse": "En kvart landmil, eller omtrent 2,82 km."
+    },
+    {
+      "enhet": "Landmil, norsk mil",
+      "kategori": "Lengde",
+      "beskrivelse": "18 000 alen, eller omtrent 11,295 km. (Inntil 1862. Flere varianter var i bruk)"
+    },
+    {
+      "enhet": "Rast",
+      "kategori": "Lengde",
+      "beskrivelse": "Omtrent 9 km. (Før 1541. Regnet som passende distanse før rast ved gange) Kaffekok – Noenlunde tilsvarende en rast. Samisk lengdeenhet."
+    },
+    {
+      "enhet": "Steinkast",
+      "kategori": "Lengde",
+      "beskrivelse": "Omtrent 25 favner, eller 47,050 m."
+    },
+    {
+      "enhet": "Palme (Palm)",
+      "kategori": "Lengde",
+      "beskrivelse": "8,86 cm. (Omkrets av rundtre, benyttes for tømmer og skipsmaster men også brukt innen bergverk)"
+    },
+    {
+      "enhet": "Kabellengde",
+      "kategori": "Lengde",
+      "beskrivelse": "185,2 m eventuelt ⅒ nautisk mil (100 favner)"
+    },
+    {
+      "enhet": "Viku siofar (uge siøes)",
+      "kategori": "Lengde",
+      "beskrivelse": "ca. 6 nautiske mil eller 11,11 km (ett skift ved årene)"
+    },
+    {
+      "enhet": "En dags roing",
+      "kategori": "Lengde",
+      "beskrivelse": "½ tylft viku sjofar, 6 viku sjofar = 66,66 km"
+    },
+    {
+      "enhet": "Halv døger sigling",
+      "kategori": "Lengde",
+      "beskrivelse": "1 tylft viku sjofar, 12 viku sjofar = 133,32 km"
+    },
+    {
+      "enhet": "Ett døger sigling",
+      "kategori": "Lengde",
+      "beskrivelse": "2 tylfter viku sjofar, 266,64 km"
+    },
+    {
+      "enhet": "Kvartmil",
+      "kategori": "Lengde",
+      "beskrivelse": "10 kabellengder, eller 1 852 m (Eventuelt en kvart sjømil)"
+    },
+    {
+      "enhet": "Sjømil, Damskipsmil",
+      "kategori": "Lengde",
+      "beskrivelse": "3 950 favner, ca. 7 435 m"
+    },
+    {
+      "enhet": "Geografisk mil",
+      "kategori": "Lengde",
+      "beskrivelse": "7 421 m (Definert som 1/15 ekvatorialgrad)"
+    },
+    {
+      "enhet": "Kvadratrode",
+      "kategori": "Areal",
+      "beskrivelse": "Omtrent 9,84 m²."
+    },
+    {
+      "enhet": "Mål",
+      "kategori": "Areal",
+      "beskrivelse": "100 kvadratrode, eller omtrent 984 m². (I dag tilsvarer et mål 1 000 m²)"
+    },
+    {
+      "enhet": "Tønneland",
+      "kategori": "Areal",
+      "beskrivelse": "4 mål, eller omtrent 3 936 m²."
+    },
+    {
+      "enhet": "Peil",
+      "kategori": "Volum",
+      "beskrivelse": "¼ Potte"
+    },
+    {
+      "enhet": "Pott",
+      "kategori": "Volum",
+      "beskrivelse": "ca 0,965 liter"
+    },
+    {
+      "enhet": "Kanne",
+      "kategori": "Volum",
+      "beskrivelse": "2 Potter, ca 1,93 liter"
+    },
+    {
+      "enhet": "Åttingkar",
+      "kategori": "Volum",
+      "beskrivelse": "⅛ Skjeppe, 2 ¼ Potter, 2,17 liter (mye brukt for korn)"
+    },
+    {
+      "enhet": "Fjerdingkar",
+      "kategori": "Volum",
+      "beskrivelse": "¼ Skjeppe, 4,5 Potter, ca 4,34 liter"
+    },
+    {
+      "enhet": "Setting",
+      "kategori": "Volum",
+      "beskrivelse": "⅙ Fjerding, 9 Potter, ca 8,7 liter"
+    },
+    {
+      "enhet": "Åtting",
+      "kategori": "Volum",
+      "beskrivelse": "⅛ Tønne, ca 16,4 liter (betyr en åttendel, av en korntønne)"
+    },
+    {
+      "enhet": "Skjeppe",
+      "kategori": "Volum",
+      "beskrivelse": "9 Kanner, ½ Fjerding, ca 17,4 liter (men kan være større, enkelte ganger 24 l og andre ganger helt opp til 36 l)"
+    },
+    {
+      "enhet": "Fjerding, Kvarter",
+      "kategori": "Volum",
+      "beskrivelse": "2 Skjepper, ca 34,8 liter (betyr en fjerdedel, av en korntønne)"
+    },
+    {
+      "enhet": "Tønne, Korntønne",
+      "kategori": "Volum",
+      "beskrivelse": "4 Fjerdinger, også definert som 4,5 fot³, ca 138,9 liter (fra 1824 i Norge, fra 1683 var der 139,4 l)"
+    },
+    {
+      "enhet": "Favn (tømmer)",
+      "kategori": "Volum",
+      "beskrivelse": "1 alen ganger 1 favn, eller omtrent 2,232m³ (brukes også i dag for å måle ved )"
+    },
+    {
+      "enhet": "Alminnelig Lest, Kommerselest",
+      "kategori": "Volum",
+      "beskrivelse": "12 Tønner eller 2,1 registertonn"
+    },
+    {
+      "enhet": "Lest Salt/Steinkull",
+      "kategori": "Volum",
+      "beskrivelse": "18 Tønner I trevirke tilsvarte en kommerslest 163 kubikkfot skåret trelast eller 130 kubikkfot rundtømmer, tilsvarende 5 m 3 ."
+    },
+    {
+      "enhet": "Støp",
+      "kategori": "Volum",
+      "beskrivelse": "2 Kanner, ca 3,86 liter"
+    },
+    {
+      "enhet": "Anker",
+      "kategori": "Volum",
+      "beskrivelse": "10 Støp, ¼ ame, ca 36,25 liter"
+    },
+    {
+      "enhet": "Tønne, Sildetønne, Fisketønne",
+      "kategori": "Volum",
+      "beskrivelse": "3 Ankere, også definert som 3,75 fot³, ca 116 liter"
+    },
+    {
+      "enhet": "Ame",
+      "kategori": "Volum",
+      "beskrivelse": "4 Ankere, 40 Kanner, ca 145 liter"
+    },
+    {
+      "enhet": "Oksehode",
+      "kategori": "Volum",
+      "beskrivelse": "2 Tønner, 6 Ankere, 240 potter, ca 232 liter (vin, brennevin)"
+    },
+    {
+      "enhet": "Pipe",
+      "kategori": "Volum",
+      "beskrivelse": "2 Oksehoder, 3 Amer, 12 anker, ca 463 liter (vin, brennevin)"
+    },
+    {
+      "enhet": "Fat",
+      "kategori": "Volum",
+      "beskrivelse": "2 Piper, 4 Oksehoder, 6 Amer, 8 tønner, ca 926 liter"
+    },
+    {
+      "enhet": "Stykkfat",
+      "kategori": "Volum",
+      "beskrivelse": "Varierende, fra 5 Oksehoder til 10–11 Amer"
+    },
+    {
+      "enhet": "Barrel (sild)",
+      "kategori": "Volum",
+      "beskrivelse": "1200 stk."
+    },
+    {
+      "enhet": "Lest (sild)",
+      "kategori": "Volum",
+      "beskrivelse": "12 Barrel, 14 400 stk."
+    },
+    {
+      "enhet": "Gran",
+      "kategori": "Vekt",
+      "beskrivelse": "¹⁄₁₆ Æs, 3,8 mg"
+    },
+    {
+      "enhet": "Æs",
+      "kategori": "Vekt",
+      "beskrivelse": "¹⁄₁₆ Ort, 60,9 mg, også kalt Nürenberggran"
+    },
+    {
+      "enhet": "Ort",
+      "kategori": "Vekt",
+      "beskrivelse": "0,974 g"
+    },
+    {
+      "enhet": "Kvintin",
+      "kategori": "Vekt",
+      "beskrivelse": "4 Ort, 3,9 g"
+    },
+    {
+      "enhet": "Lodd",
+      "kategori": "Vekt",
+      "beskrivelse": "4 Kvintin, 15,6 g"
+    },
+    {
+      "enhet": "Unse",
+      "kategori": "Vekt",
+      "beskrivelse": "2 Lodd, 31,2 g"
+    },
+    {
+      "enhet": "Mark",
+      "kategori": "Vekt",
+      "beskrivelse": "8 Unser, ca 249,4 g"
+    },
+    {
+      "enhet": "Pund, Stålpund",
+      "kategori": "Vekt",
+      "beskrivelse": "2 Marker, ca 498 g"
+    },
+    {
+      "enhet": "Bismerpund",
+      "kategori": "Vekt",
+      "beskrivelse": "12 Pund, eller omtrent 5,98 kg"
+    },
+    {
+      "enhet": "Lispund",
+      "kategori": "Vekt",
+      "beskrivelse": "16 Pund, ca. 8 kg"
+    },
+    {
+      "enhet": "Spann (korn)",
+      "kategori": "Vekt",
+      "beskrivelse": "18 Pund, ca. 9 kg"
+    },
+    {
+      "enhet": "Laup, Spann (smør)",
+      "kategori": "Vekt",
+      "beskrivelse": "Rundt 15-16 kg"
+    },
+    {
+      "enhet": "Våg",
+      "kategori": "Vekt",
+      "beskrivelse": "3 Bismerpund, ca. 17,9 kg"
+    },
+    {
+      "enhet": "Skippund",
+      "kategori": "Vekt",
+      "beskrivelse": "20 Lispund, ca. 159,4 kg"
+    },
+    {
+      "enhet": "Gren",
+      "kategori": "Gull-/sølv-vekt",
+      "beskrivelse": "⅓ Gran"
+    },
+    {
+      "enhet": "Gran",
+      "kategori": "Gull-/sølv-vekt",
+      "beskrivelse": "¼ Karat (gull), ⅙ Lodd (sølv)"
+    },
+    {
+      "enhet": "Karat",
+      "kategori": "Gull-/sølv-vekt",
+      "beskrivelse": "¹⁄₂₄ Mark (gull)"
+    },
+    {
+      "enhet": "Skilling",
+      "kategori": "Penger",
+      "beskrivelse": "¹⁄₂₄ Ort, 10 ÷ 3 = 3,33 øre"
+    },
+    {
+      "enhet": "Ort",
+      "kategori": "Penger",
+      "beskrivelse": "⅕ Spesidaler, 80 øre"
+    },
+    {
+      "enhet": "Mark",
+      "kategori": "Penger",
+      "beskrivelse": "⅔ Ort, 53,3 øre"
+    },
+    {
+      "enhet": "Daler",
+      "kategori": "Penger",
+      "beskrivelse": "3 mark, 1,6 kroner (på slutten av 1500-tallet 4 mark, fra 1625 var det 6 mark)"
+    },
+    {
+      "enhet": "Slettedaler",
+      "kategori": "Penger",
+      "beskrivelse": "4 mark, 2,13 kroner"
+    },
+    {
+      "enhet": "Speciedaler",
+      "kategori": "Penger",
+      "beskrivelse": "5 Ort, 4 kroner"
+    },
+    {
+      "enhet": "Par",
+      "kategori": "Tallord",
+      "beskrivelse": "2"
+    },
+    {
+      "enhet": "Deger",
+      "kategori": "Tallord",
+      "beskrivelse": "10"
+    },
+    {
+      "enhet": "Dusin, Tylft",
+      "kategori": "Tallord",
+      "beskrivelse": "12"
+    },
+    {
+      "enhet": "Snes",
+      "kategori": "Tallord",
+      "beskrivelse": "2 Deger, 20"
+    },
+    {
+      "enhet": "Stieg",
+      "kategori": "Tallord",
+      "beskrivelse": "20"
+    },
+    {
+      "enhet": "Simmer",
+      "kategori": "Tallord",
+      "beskrivelse": "2 Snes, 40"
+    },
+    {
+      "enhet": "Skokk",
+      "kategori": "Tallord",
+      "beskrivelse": "3 Snes, 60"
+    },
+    {
+      "enhet": "Keg (fisk)",
+      "kategori": "Tallord",
+      "beskrivelse": "3 Snes, 60"
+    },
+    {
+      "enhet": "Øll (Ol)",
+      "kategori": "Tallord",
+      "beskrivelse": "4 Snes, 80"
+    },
+    {
+      "enhet": "Storthundre",
+      "kategori": "Tallord",
+      "beskrivelse": "120"
+    },
+    {
+      "enhet": "Gross",
+      "kategori": "Tallord",
+      "beskrivelse": "12 Dusin, 144"
+    },
+    {
+      "enhet": "Storgross",
+      "kategori": "Tallord",
+      "beskrivelse": "12 Gross, 1 728"
+    },
+    {
+      "enhet": "Stortusen, Stabel (plank)",
+      "kategori": "Tallord",
+      "beskrivelse": "10 Storehundreder, 1 200"
+    },
+    {
+      "enhet": "Bok (trykkpapir)",
+      "kategori": "Mengdemål av Papir og Tekstil",
+      "beskrivelse": "24 Ark"
+    },
+    {
+      "enhet": "Bok (skriftpapir)",
+      "kategori": "Mengdemål av Papir og Tekstil",
+      "beskrivelse": "25 Ark"
+    },
+    {
+      "enhet": "Ris",
+      "kategori": "Mengdemål av Papir og Tekstil",
+      "beskrivelse": "20 Bøker"
+    },
+    {
+      "enhet": "Pakke (vevd stoffer eller tøy)",
+      "kategori": "Mengdemål av Papir og Tekstil",
+      "beskrivelse": "16-25 stk"
+    },
+    {
+      "enhet": "Balle ( papir )",
+      "kategori": "Mengdemål av Papir og Tekstil",
+      "beskrivelse": "10 Ris"
+    },
+    {
+      "enhet": "Balle ( tekstil )",
+      "kategori": "Mengdemål av Papir og Tekstil",
+      "beskrivelse": "ca. 10 m"
+    },
+    {
+      "enhet": "Balle ( lerret )",
+      "kategori": "Mengdemål av Papir og Tekstil",
+      "beskrivelse": "ca. 9 m"
+    }
+  ],
+  "meta": {
+    "title": "Gamle norske måleenheter - Free Download",
+    "description": "Tradisjonelle norske enheter for lengde, areal, volum, vekt, penger og tall (alen, favn, mål, tønne, skippund, speciedaler m.fl.) med omregning og forklaring. Contains 90 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Gamle norske måleenheter | ListBase",
+    "seo_description": "Download Gamle norske måleenheter — 90 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 90 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Norske_m%C3%A5leenheter"
+    ]
+  }
+}
