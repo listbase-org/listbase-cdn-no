@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-17T02:16:56.337Z",
-  "total_datasets": 573,
-  "total_records": 1214251,
+  "generated": "2026-12-17T02:21:38.515Z",
+  "total_datasets": 574,
+  "total_records": 1214369,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -13865,6 +13865,31 @@
         "xlsx": {
           "name": "no-forskningsinstitutter_NO.xlsx",
           "size": 8232
+        }
+      }
+    },
+    {
+      "id": "no-grunnstoffer",
+      "name": "Liste over grunnstoffer",
+      "category": "science",
+      "record_count": 118,
+      "columns": [
+        "atomnummer",
+        "navn",
+        "symbol",
+        "atommasse"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Liste_over_grunnstoffer",
+      "updated": "2026-12",
+      "size": 14496,
+      "files": {
+        "csv": {
+          "name": "no-grunnstoffer_NO.csv",
+          "size": 3326
+        },
+        "xlsx": {
+          "name": "no-grunnstoffer_NO.xlsx",
+          "size": 10646
         }
       }
     },
