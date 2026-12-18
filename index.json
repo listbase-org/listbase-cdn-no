@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-17T02:21:38.515Z",
-  "total_datasets": 574,
-  "total_records": 1214369,
+  "generated": "2026-12-18T02:19:53.904Z",
+  "total_datasets": 575,
+  "total_records": 1214395,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -1966,6 +1966,31 @@
         "xlsx": {
           "name": "no-nettselskap_NO.xlsx",
           "size": 10911
+        }
+      }
+    },
+    {
+      "id": "no-obx-indeksen-selskaper",
+      "name": "Selskaper i OBX-indeksen på Oslo Børs",
+      "category": "economy",
+      "record_count": 26,
+      "columns": [
+        "company",
+        "sector",
+        "ticker",
+        "index_weight_pct"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4863,
+      "files": {
+        "csv": {
+          "name": "no-obx-indeksen-selskaper_NO.csv",
+          "size": 1147
+        },
+        "xlsx": {
+          "name": "no-obx-indeksen-selskaper_NO.xlsx",
+          "size": 7749
         }
       }
     },
