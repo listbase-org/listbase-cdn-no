@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-18T02:19:53.904Z",
-  "total_datasets": 575,
-  "total_records": 1214395,
+  "generated": "2026-12-18T02:20:05.482Z",
+  "total_datasets": 576,
+  "total_records": 1214413,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -1940,6 +1940,32 @@
         "xlsx": {
           "name": "no-manedslonn-etter-yrke-2025_NO.xlsx",
           "size": 10104
+        }
+      }
+    },
+    {
+      "id": "no-naringsministre",
+      "name": "Norges næringsministre",
+      "category": "economy",
+      "record_count": 18,
+      "columns": [
+        "name",
+        "term_start",
+        "term_end",
+        "party",
+        "government"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4546,
+      "files": {
+        "csv": {
+          "name": "no-naringsministre_NO.csv",
+          "size": 1334
+        },
+        "xlsx": {
+          "name": "no-naringsministre_NO.xlsx",
+          "size": 7575
         }
       }
     },
