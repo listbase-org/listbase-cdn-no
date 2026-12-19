@@ -1,0 +1,403 @@
+{
+  "id": "no-hurtigruten-anlopshavner-nordgaende",
+  "name": "Hurtigrutens anløpshavner nordgående (Bergen–Kirkenes)",
+  "title": "Hurtigrutens anløpshavner nordgående (Bergen–Kirkenes)",
+  "description": "Seilingsplan for Hurtigruten nordgående fra Bergen til Kirkenes, med reisedag, anløpshavn, ankomst- og avgangstid, liggetid og seilingsdistanse.",
+  "category": "tourism",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 38,
+  "columns": [
+    {
+      "key": "day",
+      "label": "Day",
+      "type": "number"
+    },
+    {
+      "key": "port",
+      "label": "Port",
+      "type": "string"
+    },
+    {
+      "key": "arrival",
+      "label": "Arrival",
+      "type": "string"
+    },
+    {
+      "key": "departure",
+      "label": "Departure",
+      "type": "string"
+    },
+    {
+      "key": "stay",
+      "label": "Stay",
+      "type": "string"
+    },
+    {
+      "key": "sailing_distance",
+      "label": "Sailing Distance",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "day": "1",
+      "port": "Bergen",
+      "arrival": "-",
+      "departure": "20:30",
+      "stay": "5:45",
+      "sailing_distance": "88 nm/163 km",
+      "note": "Start for nordgående/Sydligste anløp"
+    },
+    {
+      "day": "2",
+      "port": "Florø",
+      "arrival": "02:45",
+      "departure": "03:00",
+      "stay": "0:15",
+      "sailing_distance": "28 nm/52 km",
+      "note": "Vestligste anløp"
+    },
+    {
+      "day": "2",
+      "port": "Måløy",
+      "arrival": "15:15",
+      "departure": "15:30",
+      "stay": "0:15",
+      "sailing_distance": "39 nm/72 km",
+      "note": ""
+    },
+    {
+      "day": "2",
+      "port": "Torvik",
+      "arrival": "08:20",
+      "departure": "08:30",
+      "stay": "0:10",
+      "sailing_distance": "15 nm/28 km",
+      "note": ""
+    },
+    {
+      "day": "2",
+      "port": "Ålesund",
+      "arrival": "09:45/-",
+      "departure": "10:00/-",
+      "stay": "0:15/-",
+      "sailing_distance": "62 nm/115 km",
+      "note": "Anløp juni-oktober"
+    },
+    {
+      "day": "2",
+      "port": "Geiranger",
+      "arrival": "14:25/-",
+      "departure": "14:45/-",
+      "stay": "0:20/-",
+      "sailing_distance": "62 nm/115 km",
+      "note": "Anløp juni-august"
+    },
+    {
+      "day": "2",
+      "port": "Hjørundfjorden",
+      "arrival": "12:15/-",
+      "departure": "15:45/-",
+      "stay": "3:30/-",
+      "sailing_distance": "",
+      "note": "Anløp september-oktober"
+    },
+    {
+      "day": "2",
+      "port": "Ålesund",
+      "arrival": "09:45",
+      "departure": "20:00",
+      "stay": "10:15",
+      "sailing_distance": "35 nm/65 km",
+      "note": "Anløp november-mai"
+    },
+    {
+      "day": "2",
+      "port": "Molde",
+      "arrival": "22:35",
+      "departure": "23:05",
+      "stay": "0:30",
+      "sailing_distance": "48 nm/89 km",
+      "note": ""
+    },
+    {
+      "day": "3",
+      "port": "Kristiansund",
+      "arrival": "02:45",
+      "departure": "03:00",
+      "stay": "0:15",
+      "sailing_distance": "91 nm/169 km",
+      "note": ""
+    },
+    {
+      "day": "3",
+      "port": "Trondheim",
+      "arrival": "09:45",
+      "departure": "12:45",
+      "stay": "3:00",
+      "sailing_distance": "125 nm/232 km",
+      "note": "Lengste etappe"
+    },
+    {
+      "day": "3",
+      "port": "Rørvik",
+      "arrival": "21:40",
+      "departure": "22:00",
+      "stay": "0:20",
+      "sailing_distance": "46 nm/85 km",
+      "note": ""
+    },
+    {
+      "day": "4",
+      "port": "Brønnøysund",
+      "arrival": "01:35",
+      "departure": "01:45",
+      "stay": "0:10",
+      "sailing_distance": "36 nm/67 km",
+      "note": ""
+    },
+    {
+      "day": "4",
+      "port": "Sandnessjøen",
+      "arrival": "04:35",
+      "departure": "04:50",
+      "stay": "0:15",
+      "sailing_distance": "15 nm/28 km",
+      "note": "Korteste etappe"
+    },
+    {
+      "day": "4",
+      "port": "Nesna",
+      "arrival": "06:00",
+      "departure": "06:10",
+      "stay": "0:10",
+      "sailing_distance": "51 nm/94 km",
+      "note": ""
+    },
+    {
+      "day": "4",
+      "port": "Polarsirkelen",
+      "arrival": "ca 07:50",
+      "departure": "-",
+      "stay": "-",
+      "sailing_distance": "-",
+      "note": "Intet anløp. Skipet blåser i fløyten ved passering."
+    },
+    {
+      "day": "4",
+      "port": "Ørnes",
+      "arrival": "10:00",
+      "departure": "10:10",
+      "stay": "0:10",
+      "sailing_distance": "39 nm/72 km",
+      "note": ""
+    },
+    {
+      "day": "4",
+      "port": "Bodø",
+      "arrival": "13:05",
+      "departure": "15:20",
+      "stay": "2:15",
+      "sailing_distance": "55 nm/102 km",
+      "note": ""
+    },
+    {
+      "day": "4",
+      "port": "Stamsund",
+      "arrival": "19:15",
+      "departure": "19:40",
+      "stay": "0:25",
+      "sailing_distance": "20 nm/37 km",
+      "note": ""
+    },
+    {
+      "day": "4",
+      "port": "Svolvær",
+      "arrival": "21:20",
+      "departure": "22:15",
+      "stay": "0:55",
+      "sailing_distance": "35 nm/65 km",
+      "note": ""
+    },
+    {
+      "day": "5",
+      "port": "Stokmarknes",
+      "arrival": "01:30",
+      "departure": "01:40",
+      "stay": "0:10",
+      "sailing_distance": "15 nm/28 km",
+      "note": ""
+    },
+    {
+      "day": "5",
+      "port": "Sortland",
+      "arrival": "02:55",
+      "departure": "03:10",
+      "stay": "0:15",
+      "sailing_distance": "18 nm/33 km",
+      "note": ""
+    },
+    {
+      "day": "5",
+      "port": "Risøyhamn",
+      "arrival": "04:35",
+      "departure": "04:50",
+      "stay": "0:15",
+      "sailing_distance": "27 nm/50 km",
+      "note": ""
+    },
+    {
+      "day": "5",
+      "port": "Harstad",
+      "arrival": "07:10",
+      "departure": "07:45",
+      "stay": "0:35",
+      "sailing_distance": "44 nm/81 km",
+      "note": ""
+    },
+    {
+      "day": "5",
+      "port": "Finnsnes",
+      "arrival": "11:00",
+      "departure": "11:30",
+      "stay": "0:30",
+      "sailing_distance": "37 nm/69 km",
+      "note": ""
+    },
+    {
+      "day": "5",
+      "port": "Tromsø",
+      "arrival": "14:15",
+      "departure": "18:15",
+      "stay": "4:00",
+      "sailing_distance": "53 nm/98 km",
+      "note": ""
+    },
+    {
+      "day": "5",
+      "port": "Skjervøy",
+      "arrival": "22:10",
+      "departure": "22:25",
+      "stay": "0:15",
+      "sailing_distance": "45 nm/83 km",
+      "note": ""
+    },
+    {
+      "day": "6",
+      "port": "Øksfjord",
+      "arrival": "01:50",
+      "departure": "02:00",
+      "stay": "0:10",
+      "sailing_distance": "41 nm/76 km",
+      "note": ""
+    },
+    {
+      "day": "6",
+      "port": "Hammerfest",
+      "arrival": "05:05",
+      "departure": "05:45",
+      "stay": "0:40",
+      "sailing_distance": "37 nm/69 km",
+      "note": ""
+    },
+    {
+      "day": "6",
+      "port": "Havøysund",
+      "arrival": "08:30",
+      "departure": "08:45",
+      "stay": "0:15",
+      "sailing_distance": "28 nm/52 km",
+      "note": ""
+    },
+    {
+      "day": "6",
+      "port": "Honningsvåg",
+      "arrival": "10:55",
+      "departure": "14:30",
+      "stay": "3:35",
+      "sailing_distance": "29 nm/59 km",
+      "note": "Skipet går ikke nord om Nordkapp, men passasjerer busses dit."
+    },
+    {
+      "day": "6",
+      "port": "Kjøllefjord",
+      "arrival": "16:40",
+      "departure": "17:00",
+      "stay": "0:20",
+      "sailing_distance": "26 nm/48 km",
+      "note": ""
+    },
+    {
+      "day": "6",
+      "port": "Mehamn",
+      "arrival": "18:55",
+      "departure": "19:15",
+      "stay": "0:20",
+      "sailing_distance": "36 nm/67 km",
+      "note": "Nordligste anløp"
+    },
+    {
+      "day": "6",
+      "port": "Berlevåg",
+      "arrival": "22:00",
+      "departure": "22:10",
+      "stay": "0:10",
+      "sailing_distance": "23 nm/43 km",
+      "note": ""
+    },
+    {
+      "day": "7",
+      "port": "Båtsfjord",
+      "arrival": "00:00",
+      "departure": "00:30",
+      "stay": "0:30",
+      "sailing_distance": "39 nm/72 km",
+      "note": ""
+    },
+    {
+      "day": "7",
+      "port": "Vardø",
+      "arrival": "03:30",
+      "departure": "03:45",
+      "stay": "0:15",
+      "sailing_distance": "42 nm/78 km",
+      "note": "Østligste anløp"
+    },
+    {
+      "day": "7",
+      "port": "Vadsø",
+      "arrival": "06:55",
+      "departure": "07:10",
+      "stay": "0:15",
+      "sailing_distance": "24 nm/44 km",
+      "note": "Anløpes kun på nordgående"
+    },
+    {
+      "day": "7",
+      "port": "Kirkenes",
+      "arrival": "09:00",
+      "departure": "-",
+      "stay": "3:30",
+      "sailing_distance": "-",
+      "note": "Siste anløp for nordgående"
+    }
+  ],
+  "meta": {
+    "title": "Hurtigrutens anløpshavner nordgående (Bergen–Kirkenes) - Free Download",
+    "description": "Seilingsplan for Hurtigruten nordgående fra Bergen til Kirkenes, med reisedag, anløpshavn, ankomst- og avgangstid, liggetid og seilingsdistanse. Contains 38 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hurtigrutens anløpshavner nordgående (Bergen–Kirkenes) | ListBase",
+    "seo_description": "Download Hurtigrutens anløpshavner nordgående (Bergen–Kirkenes) — 38 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 38 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

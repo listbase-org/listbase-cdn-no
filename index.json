@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-18T02:20:05.482Z",
-  "total_datasets": 576,
-  "total_records": 1214413,
+  "generated": "2026-12-19T02:11:50.773Z",
+  "total_datasets": 580,
+  "total_records": 1214676,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -82,15 +82,15 @@
     },
     {
       "id": "tech",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -6164,6 +6164,30 @@
         "xlsx": {
           "name": "no-norske-passasjerer-pa-titanic_NO.xlsx",
           "size": 8291
+        }
+      }
+    },
+    {
+      "id": "no-aviser-etter-malform",
+      "name": "Norske aviser etter målform",
+      "category": "language",
+      "record_count": 79,
+      "columns": [
+        "newspaper",
+        "malform",
+        "note"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9155,
+      "files": {
+        "csv": {
+          "name": "no-aviser-etter-malform_NO.csv",
+          "size": 2740
+        },
+        "xlsx": {
+          "name": "no-aviser-etter-malform_NO.xlsx",
+          "size": 8580
         }
       }
     },
@@ -14892,6 +14916,29 @@
       }
     },
     {
+      "id": "no-lokalradiostasjoner",
+      "name": "Norske lokalradiostasjoner",
+      "category": "tech",
+      "record_count": 119,
+      "columns": [
+        "station",
+        "description"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 14536,
+      "files": {
+        "csv": {
+          "name": "no-lokalradiostasjoner_NO.csv",
+          "size": 7196
+        },
+        "xlsx": {
+          "name": "no-lokalradiostasjoner_NO.xlsx",
+          "size": 11150
+        }
+      }
+    },
+    {
       "id": "no-nedetid-mobilnettet",
       "name": "Nedetid i mobilnettet i Norge",
       "category": "tech",
@@ -14939,6 +14986,30 @@
         "xlsx": {
           "name": "no-osm-amenity-ferry-terminal_NO.xlsx",
           "size": 40114
+        }
+      }
+    },
+    {
+      "id": "no-almanakk-for-norge-artikler",
+      "name": "Artikler i Almanakk for Norge etter år",
+      "category": "time",
+      "record_count": 27,
+      "columns": [
+        "year",
+        "author",
+        "title"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5065,
+      "files": {
+        "csv": {
+          "name": "no-almanakk-for-norge-artikler_NO.csv",
+          "size": 2094
+        },
+        "xlsx": {
+          "name": "no-almanakk-for-norge-artikler_NO.xlsx",
+          "size": 8306
         }
       }
     },
@@ -15329,6 +15400,34 @@
         "xlsx": {
           "name": "no-hotellovernattinger-per-region-2025_NO.xlsx",
           "size": 38150
+        }
+      }
+    },
+    {
+      "id": "no-hurtigruten-anlopshavner-nordgaende",
+      "name": "Hurtigrutens anløpshavner nordgående (Bergen–Kirkenes)",
+      "category": "tourism",
+      "record_count": 38,
+      "columns": [
+        "day",
+        "port",
+        "arrival",
+        "departure",
+        "stay",
+        "sailing_distance",
+        "note"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9485,
+      "files": {
+        "csv": {
+          "name": "no-hurtigruten-anlopshavner-nordgaende_NO.csv",
+          "size": 2536
+        },
+        "xlsx": {
+          "name": "no-hurtigruten-anlopshavner-nordgaende_NO.xlsx",
+          "size": 8874
         }
       }
     },

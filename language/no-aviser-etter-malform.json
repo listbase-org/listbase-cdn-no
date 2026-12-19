@@ -1,0 +1,436 @@
+{
+  "id": "no-aviser-etter-malform",
+  "name": "Norske aviser etter målform",
+  "title": "Norske aviser etter målform",
+  "description": "Norske aviser gruppert etter redaksjonell målform: bokmål, nynorsk, riksmål, ingen bestemt målpreferanse eller uklassifisert.",
+  "category": "language",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 79,
+  "columns": [
+    {
+      "key": "newspaper",
+      "label": "Newspaper",
+      "type": "string"
+    },
+    {
+      "key": "malform",
+      "label": "Malform",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "newspaper": "BA",
+      "malform": "Bokmål",
+      "note": "Bergensavisen; radikalt bokmål"
+    },
+    {
+      "newspaper": "Dagbladet",
+      "malform": "Bokmål",
+      "note": ""
+    },
+    {
+      "newspaper": "Verdens Gang",
+      "malform": "Bokmål",
+      "note": ""
+    },
+    {
+      "newspaper": "Dagsavisen",
+      "malform": "Bokmål",
+      "note": ""
+    },
+    {
+      "newspaper": "Avisa Møre",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Bygdanytt",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Bømlo-nytt",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Bø blad",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Dag og tid",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Driva",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Firda",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Firdaposten",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Firda tidend",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Fjuken",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Framtida",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Grannar",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Grenda",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Hallingdølen",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Hardanger folkeblad",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Hordaland",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Kvinnheringen",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Marsteinen",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Nordhordland",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Os & Fusaposten",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Ostringen",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Ryfylke",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Samningen",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Setesdølen",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Sirdølen",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Sogn avis",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Strilen",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Suldalsposten",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Synste Møre",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Tysnes",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Vaksdalposten",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Vest-Telemark blad",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Vikebladet vestposten",
+      "malform": "Nynorsk",
+      "note": ""
+    },
+    {
+      "newspaper": "Aftenposten",
+      "malform": "Riksmål",
+      "note": "morgennummeret; skiftet fra Riksmålsordlisten av 1952 til Det norske akademis rettskrivning av 1986 i 1990, og videre til moderat bokmål i 2006"
+    },
+    {
+      "newspaper": "Aftenposten aften",
+      "malform": "Riksmål",
+      "note": "ikke lengre egen utgave"
+    },
+    {
+      "newspaper": "Budstikka",
+      "malform": "Riksmål",
+      "note": ""
+    },
+    {
+      "newspaper": "Dagens næringsliv",
+      "malform": "Riksmål",
+      "note": ""
+    },
+    {
+      "newspaper": "Ordet",
+      "malform": "Riksmål",
+      "note": ""
+    },
+    {
+      "newspaper": "Bergens tidende",
+      "malform": "Ingen målpreferanse",
+      "note": ""
+    },
+    {
+      "newspaper": "Friheten",
+      "malform": "Ingen målpreferanse",
+      "note": ""
+    },
+    {
+      "newspaper": "Klassekampen",
+      "malform": "Ingen målpreferanse",
+      "note": ""
+    },
+    {
+      "newspaper": "Morgenbladet",
+      "malform": "Ingen målpreferanse",
+      "note": ""
+    },
+    {
+      "newspaper": "Nationen",
+      "malform": "Ingen målpreferanse",
+      "note": ""
+    },
+    {
+      "newspaper": "Ny Tid",
+      "malform": "Ingen målpreferanse",
+      "note": ""
+    },
+    {
+      "newspaper": "Panorama",
+      "malform": "Ingen målpreferanse",
+      "note": ""
+    },
+    {
+      "newspaper": "Romsdals budstikke",
+      "malform": "Ingen målpreferanse",
+      "note": ""
+    },
+    {
+      "newspaper": "Stavanger aftenblad",
+      "malform": "Ingen målpreferanse",
+      "note": ""
+    },
+    {
+      "newspaper": "Sunnmørsposten",
+      "malform": "Ingen målpreferanse",
+      "note": ""
+    },
+    {
+      "newspaper": "Vårt land",
+      "malform": "Ingen målpreferanse",
+      "note": ""
+    },
+    {
+      "newspaper": "Avisen Agder",
+      "malform": "Ingen målpreferanse",
+      "note": ""
+    },
+    {
+      "newspaper": "Adresseavisen",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Agderposten",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Avisa Nordland",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Bladet Tromsø",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Brønnøysunds avis",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Demokraten",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Finnmark dagblad",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Framtid i nord",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Fredriksstad blad",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Fædrelandsvennen",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Glåmdalen",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Gudbrandsdølen dagningen",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Hamar arbeiderblad",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Hamar dagblad",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Harstad tidende",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Lofotposten",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Namdalsavisa",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Nettavisen",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Nordlys",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Ringerikes blad",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Svalbardposten",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Oppland arbeiderblad",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Tidens krav",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Troms folkeblad",
+      "malform": "Uklassifisert",
+      "note": ""
+    },
+    {
+      "newspaper": "Trønder-avisa",
+      "malform": "Uklassifisert",
+      "note": ""
+    }
+  ],
+  "meta": {
+    "title": "Norske aviser etter målform - Free Download",
+    "description": "Norske aviser gruppert etter redaksjonell målform: bokmål, nynorsk, riksmål, ingen bestemt målpreferanse eller uklassifisert. Contains 79 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Norske aviser etter målform | ListBase",
+    "seo_description": "Download Norske aviser etter målform — 79 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 79 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
