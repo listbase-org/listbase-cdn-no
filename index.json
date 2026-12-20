@@ -1,12 +1,12 @@
 {
   "lang": "no",
-  "generated": "2026-12-19T02:11:50.773Z",
-  "total_datasets": 580,
-  "total_records": 1214676,
+  "generated": "2026-12-20T02:15:40.768Z",
+  "total_datasets": 583,
+  "total_records": 1214817,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -361,6 +361,28 @@
         "xlsx": {
           "name": "no-lofotfisket-fartoy-etter-redskap_NO.xlsx",
           "size": 7011
+        }
+      }
+    },
+    {
+      "id": "no-norske-kuraser",
+      "name": "Norske kuraser",
+      "category": "agriculture",
+      "record_count": 9,
+      "columns": [
+        "breed"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Kategori:Norske_kuraser",
+      "updated": "2026-12",
+      "size": 1646,
+      "files": {
+        "csv": {
+          "name": "no-norske-kuraser_NO.csv",
+          "size": 196
+        },
+        "xlsx": {
+          "name": "no-norske-kuraser_NO.xlsx",
+          "size": 6808
         }
       }
     },
@@ -4016,6 +4038,28 @@
       }
     },
     {
+      "id": "no-norsk-tradisjonsmat",
+      "name": "Norsk tradisjonsmat",
+      "category": "food",
+      "record_count": 57,
+      "columns": [
+        "dish"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Kategori:Norsk_tradisjonsmat",
+      "updated": "2026-12",
+      "size": 3501,
+      "files": {
+        "csv": {
+          "name": "no-norsk-tradisjonsmat_NO.csv",
+          "size": 741
+        },
+        "xlsx": {
+          "name": "no-norsk-tradisjonsmat_NO.xlsx",
+          "size": 7513
+        }
+      }
+    },
+    {
       "id": "no-restauranter",
       "name": "Restauranter i Norge",
       "category": "food",
@@ -6164,6 +6208,28 @@
         "xlsx": {
           "name": "no-norske-passasjerer-pa-titanic_NO.xlsx",
           "size": 8291
+        }
+      }
+    },
+    {
+      "id": "no-slag-i-norge",
+      "name": "Slag og kamper i Norge",
+      "category": "history",
+      "record_count": 75,
+      "columns": [
+        "battle"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Kategori:Slag_i_Norge",
+      "updated": "2026-12",
+      "size": 5232,
+      "files": {
+        "csv": {
+          "name": "no-slag-i-norge_NO.csv",
+          "size": 1846
+        },
+        "xlsx": {
+          "name": "no-slag-i-norge_NO.xlsx",
+          "size": 7985
         }
       }
     },
