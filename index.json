@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-21T02:21:54.990Z",
-  "total_datasets": 585,
-  "total_records": 1214902,
+  "generated": "2026-12-21T02:22:03.406Z",
+  "total_datasets": 586,
+  "total_records": 1215002,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -6304,6 +6304,31 @@
         "xlsx": {
           "name": "no-aviser-etter-malform_NO.xlsx",
           "size": 8580
+        }
+      }
+    },
+    {
+      "id": "no-dobbeltnavn",
+      "name": "Norske dobbeltnavn",
+      "category": "language",
+      "record_count": 100,
+      "columns": [
+        "type",
+        "rank",
+        "name",
+        "count"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11860,
+      "files": {
+        "csv": {
+          "name": "no-dobbeltnavn_NO.csv",
+          "size": 3745
+        },
+        "xlsx": {
+          "name": "no-dobbeltnavn_NO.xlsx",
+          "size": 9173
         }
       }
     },

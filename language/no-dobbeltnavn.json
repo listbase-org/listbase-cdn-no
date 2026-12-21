@@ -1,0 +1,646 @@
+{
+  "id": "no-dobbeltnavn",
+  "name": "Norske dobbeltnavn",
+  "title": "Norske dobbeltnavn",
+  "description": "De vanligste norske doble fornavnene for menn og kvinner, med rangering og antall personer.",
+  "category": "language",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 100,
+  "columns": [
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "count",
+      "label": "Count",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "type": "mannsnavn",
+      "rank": 1,
+      "name": "Jan Erik",
+      "count": 5603
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 2,
+      "name": "Ole Kristian",
+      "count": 2461
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 3,
+      "name": "Per Arne",
+      "count": 2454
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 4,
+      "name": "Svein Erik",
+      "count": 2304
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 5,
+      "name": "Hans Petter",
+      "count": 2175
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 6,
+      "name": "Lars Erik",
+      "count": 2069
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 7,
+      "name": "Ole Martin",
+      "count": 2067
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 8,
+      "name": "Kjell Arne",
+      "count": 2049
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 9,
+      "name": "Per Kristian",
+      "count": 1717
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 10,
+      "name": "Kim Andre",
+      "count": 1669
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 11,
+      "name": "Bjørn Erik",
+      "count": 1658
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 12,
+      "name": "Tor Arne",
+      "count": 1513
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 13,
+      "name": "Hans Kristian",
+      "count": 1468
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 14,
+      "name": "Odd Arne",
+      "count": 1404
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 15,
+      "name": "Jan Ove",
+      "count": 1332
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 16,
+      "name": "Tom Erik",
+      "count": 1264
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 17,
+      "name": "Ole Petter",
+      "count": 1263
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 18,
+      "name": "Jan Tore",
+      "count": 1245
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 19,
+      "name": "Per Olav",
+      "count": 1209
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 20,
+      "name": "Jan Olav",
+      "count": 1197
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 21,
+      "name": "Ole Johan",
+      "count": 1177
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 22,
+      "name": "Svein Arne",
+      "count": 1155
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 23,
+      "name": "Bjørn Tore",
+      "count": 1135
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 24,
+      "name": "Per Erik",
+      "count": 1134
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 25,
+      "name": "Ole Christian",
+      "count": 1129
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 26,
+      "name": "Hans Christian",
+      "count": 1118
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 27,
+      "name": "Per Christian",
+      "count": 1068
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 28,
+      "name": "Jan Egil",
+      "count": 1057
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 29,
+      "name": "Svein Olav",
+      "count": 1041
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 30,
+      "name": "Jan Petter",
+      "count": 1024
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 31,
+      "name": "Knut Erik",
+      "count": 1020
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 32,
+      "name": "Tor Erik",
+      "count": 1017
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 33,
+      "name": "Per Gunnar",
+      "count": 991
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 34,
+      "name": "Per Ivar",
+      "count": 976
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 35,
+      "name": "Ole Andreas",
+      "count": 969
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 36,
+      "name": "Hans Jørgen",
+      "count": 964
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 37,
+      "name": "Stein Erik",
+      "count": 948
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 38,
+      "name": "Hans Olav",
+      "count": 926
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 39,
+      "name": "Geir Arne",
+      "count": 920
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 40,
+      "name": "Knut Arne",
+      "count": 908
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 41,
+      "name": "Lars Petter",
+      "count": 903
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 42,
+      "name": "Jan Helge",
+      "count": 897
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 43,
+      "name": "Ole Jørgen",
+      "count": 896
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 44,
+      "name": "Bjørn Olav",
+      "count": 894
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 45,
+      "name": "Lars Kristian",
+      "count": 888
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 46,
+      "name": "Jan Inge",
+      "count": 856
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 47,
+      "name": "Jan Ivar",
+      "count": 795
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 48,
+      "name": "Jan Gunnar",
+      "count": 793
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 49,
+      "name": "Ole Morten",
+      "count": 789
+    },
+    {
+      "type": "mannsnavn",
+      "rank": 50,
+      "name": "Geir Ove",
+      "count": 781
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 1,
+      "name": "Anne Marie",
+      "count": 5613
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 2,
+      "name": "Anne Lise",
+      "count": 4966
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 3,
+      "name": "Inger Johanne",
+      "count": 4137
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 4,
+      "name": "Ann Kristin",
+      "count": 3465
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 5,
+      "name": "Inger Marie",
+      "count": 3280
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 6,
+      "name": "Inger Lise",
+      "count": 3249
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 7,
+      "name": "Else Marie",
+      "count": 2909
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 8,
+      "name": "Anne Karin",
+      "count": 2445
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 9,
+      "name": "Anne Grethe",
+      "count": 2056
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 10,
+      "name": "Anne Berit",
+      "count": 1922
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 11,
+      "name": "Anne Grete",
+      "count": 1858
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 12,
+      "name": "May Britt",
+      "count": 1827
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 13,
+      "name": "Ida Marie",
+      "count": 1625
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 14,
+      "name": "Anne Marit",
+      "count": 1413
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 15,
+      "name": "Anne Kristin",
+      "count": 1408
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 16,
+      "name": "Ellen Marie",
+      "count": 1387
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 17,
+      "name": "Anne Margrethe",
+      "count": 1368
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 18,
+      "name": "Anne Sofie",
+      "count": 1088
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 19,
+      "name": "Anne Kristine",
+      "count": 1079
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 20,
+      "name": "Anne Britt",
+      "count": 1008
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 21,
+      "name": "Anne Mette",
+      "count": 994
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 22,
+      "name": "Ann Helen",
+      "count": 984
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 23,
+      "name": "Ingrid Marie",
+      "count": 945
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 24,
+      "name": "Inger Helene",
+      "count": 897
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 25,
+      "name": "Anne Elisabeth",
+      "count": 882
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 26,
+      "name": "Kart Anne",
+      "count": 869
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 27,
+      "name": "Anne Kari",
+      "count": 864
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 28,
+      "name": "Inger Elisabeth",
+      "count": 825
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 29,
+      "name": "Eva Marie",
+      "count": 791
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 30,
+      "name": "Ann Karin",
+      "count": 781
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 31,
+      "name": "Silje Marie",
+      "count": 767
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 32,
+      "name": "Anne Mari",
+      "count": 738
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 33,
+      "name": "Solveig Marie",
+      "count": 719
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 34,
+      "name": "Anne Brit",
+      "count": 715
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 35,
+      "name": "Anne Maria",
+      "count": 715
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 36,
+      "name": "Åse Marie",
+      "count": 706
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 37,
+      "name": "Hilde Kristin",
+      "count": 691
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 38,
+      "name": "Anne Helene",
+      "count": 681
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 39,
+      "name": "Marit Synnøve",
+      "count": 679
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 40,
+      "name": "Astrid Marie",
+      "count": 677
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 41,
+      "name": "Anne Cathrine",
+      "count": 673
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 42,
+      "name": "Liv Marit",
+      "count": 658
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 43,
+      "name": "Inger Margrethe",
+      "count": 657
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 44,
+      "name": "Anna Marie",
+      "count": 645
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 45,
+      "name": "Trine Lise",
+      "count": 640
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 46,
+      "name": "Else Karin",
+      "count": 627
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 47,
+      "name": "Inger Karin",
+      "count": 623
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 48,
+      "name": "Karen Marie",
+      "count": 617
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 49,
+      "name": "Hilde Marie",
+      "count": 617
+    },
+    {
+      "type": "kvinnenavn",
+      "rank": 50,
+      "name": "Liv Karin",
+      "count": 612
+    }
+  ],
+  "meta": {
+    "title": "Norske dobbeltnavn - Free Download",
+    "description": "De vanligste norske doble fornavnene for menn og kvinner, med rangering og antall personer. Contains 100 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Norske dobbeltnavn | ListBase",
+    "seo_description": "Download Norske dobbeltnavn — 100 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 100 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
