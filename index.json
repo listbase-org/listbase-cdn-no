@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-21T02:21:45.275Z",
-  "total_datasets": 584,
-  "total_records": 1214830,
+  "generated": "2026-12-21T02:21:54.990Z",
+  "total_datasets": 585,
+  "total_records": 1214902,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -3667,6 +3667,33 @@
         "xlsx": {
           "name": "no-lysaker-banker_NO.xlsx",
           "size": 6905
+        }
+      }
+    },
+    {
+      "id": "no-norske-pengesedler",
+      "name": "Norske pengesedler",
+      "category": "finance",
+      "record_count": 72,
+      "columns": [
+        "series",
+        "denomination",
+        "printed",
+        "invalid_from",
+        "front_motif",
+        "back_motif"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 25044,
+      "files": {
+        "csv": {
+          "name": "no-norske-pengesedler_NO.csv",
+          "size": 13732
+        },
+        "xlsx": {
+          "name": "no-norske-pengesedler_NO.xlsx",
+          "size": 11342
         }
       }
     },
