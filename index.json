@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-20T02:15:40.768Z",
-  "total_datasets": 583,
-  "total_records": 1214817,
+  "generated": "2026-12-21T02:21:45.275Z",
+  "total_datasets": 584,
+  "total_records": 1214830,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -2296,6 +2296,29 @@
         "xlsx": {
           "name": "no-skoler_NO.xlsx",
           "size": 116447
+        }
+      }
+    },
+    {
+      "id": "no-statsvitenskapelig-utdanning",
+      "name": "Statsvitenskapelig utdanning i Norge",
+      "category": "education",
+      "record_count": 13,
+      "columns": [
+        "institution",
+        "programmes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3838,
+      "files": {
+        "csv": {
+          "name": "no-statsvitenskapelig-utdanning_NO.csv",
+          "size": 1900
+        },
+        "xlsx": {
+          "name": "no-statsvitenskapelig-utdanning_NO.xlsx",
+          "size": 7445
         }
       }
     },
