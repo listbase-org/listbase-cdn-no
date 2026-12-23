@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-23T02:20:15.745Z",
-  "total_datasets": 590,
-  "total_records": 1215973,
+  "generated": "2026-12-23T02:20:24.739Z",
+  "total_datasets": 591,
+  "total_records": 1216228,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -6849,6 +6849,31 @@
         "xlsx": {
           "name": "no-riksadvokater_NO.xlsx",
           "size": 7305
+        }
+      }
+    },
+    {
+      "id": "no-statlige-styrer-rad-og-utvalg",
+      "name": "Norske statlige styrer, råd og utvalg",
+      "category": "law",
+      "record_count": 255,
+      "columns": [
+        "navn",
+        "funksjonstid",
+        "departement",
+        "type"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Liste_over_norske_statlige_styrer,_råd_og_utvalg",
+      "updated": "2026-12",
+      "size": 46282,
+      "files": {
+        "csv": {
+          "name": "no-statlige-styrer-rad-og-utvalg_NO.csv",
+          "size": 22529
+        },
+        "xlsx": {
+          "name": "no-statlige-styrer-rad-og-utvalg_NO.xlsx",
+          "size": 16200
         }
       }
     },
