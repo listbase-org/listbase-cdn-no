@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-22T02:11:27.092Z",
-  "total_datasets": 588,
-  "total_records": 1215535,
+  "generated": "2026-12-23T02:20:05.780Z",
+  "total_datasets": 589,
+  "total_records": 1215876,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -7110,6 +7110,30 @@
         "xlsx": {
           "name": "no-norge-i-eurovision_NO.xlsx",
           "size": 10577
+        }
+      }
+    },
+    {
+      "id": "no-norske-komponister",
+      "name": "Liste over norske komponister",
+      "category": "music",
+      "record_count": 341,
+      "columns": [
+        "navn",
+        "levear",
+        "arhundre_fodt"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Liste_over_norske_komponister",
+      "updated": "2026-12",
+      "size": 40133,
+      "files": {
+        "csv": {
+          "name": "no-norske-komponister_NO.csv",
+          "size": 15594
+        },
+        "xlsx": {
+          "name": "no-norske-komponister_NO.xlsx",
+          "size": 15996
         }
       }
     },
