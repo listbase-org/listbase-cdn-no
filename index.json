@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-23T02:20:05.780Z",
-  "total_datasets": 589,
-  "total_records": 1215876,
+  "generated": "2026-12-23T02:20:15.745Z",
+  "total_datasets": 590,
+  "total_records": 1215973,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -14351,6 +14351,30 @@
         "xlsx": {
           "name": "no-innvandrere-etter-landbakgrunn_NO.xlsx",
           "size": 9034
+        }
+      }
+    },
+    {
+      "id": "no-lnu-medlemsorganisasjoner",
+      "name": "Medlemsorganisasjoner i LNU",
+      "category": "society",
+      "record_count": 97,
+      "columns": [
+        "organisasjon",
+        "kategori",
+        "status"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Liste_over_medlemsorganisasjoner_i_LNU",
+      "updated": "2026-12",
+      "size": 14075,
+      "files": {
+        "csv": {
+          "name": "no-lnu-medlemsorganisasjoner_NO.csv",
+          "size": 5730
+        },
+        "xlsx": {
+          "name": "no-lnu-medlemsorganisasjoner_NO.xlsx",
+          "size": 9356
         }
       }
     },
