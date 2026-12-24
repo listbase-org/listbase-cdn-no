@@ -1,0 +1,205 @@
+{
+  "id": "no-riksdekkende-radiokanaler",
+  "name": "Norske riksdekkende radiokanaler",
+  "title": "Norske riksdekkende radiokanaler",
+  "description": "Riksdekkende radiokanaler i Norge fra NRK og kommersielle aktører, med angivelse av om kanalen sendes på FM, DAB og som nettradio.",
+  "category": "tech",
+  "source": "https://no.wikipedia.org/wiki/Liste_over_norske_kringkastingskanaler",
+  "source_url": "https://no.wikipedia.org/wiki/Liste_over_norske_kringkastingskanaler",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "channel",
+      "label": "Channel",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "fm",
+      "label": "Fm",
+      "type": "string"
+    },
+    {
+      "key": "dab",
+      "label": "Dab",
+      "type": "string"
+    },
+    {
+      "key": "internet_radio",
+      "label": "Internet Radio",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "channel": "NRK P1",
+      "group": "NRK",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "NRK P2",
+      "group": "NRK",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "NRK P3",
+      "group": "NRK",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "NRK mP3",
+      "group": "NRK",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "NRK Nyheter",
+      "group": "NRK",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "NRK Klassisk",
+      "group": "NRK",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "NRK Folkemusikk",
+      "group": "NRK",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "NRK P1+",
+      "group": "NRK",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "NRK Jazz",
+      "group": "NRK",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "NRK Sport",
+      "group": "NRK",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "NRK Super",
+      "group": "NRK",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "P4 Radio Hele Norge",
+      "group": "Kommersielle",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "P5 Hits",
+      "group": "Kommersielle",
+      "fm": "Ja",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "P6 Rock",
+      "group": "Kommersielle",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "P7 Klem",
+      "group": "Kommersielle",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "P8 Pop",
+      "group": "Kommersielle",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "P9 Retro",
+      "group": "Kommersielle",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "P10 Country",
+      "group": "Kommersielle",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "P11 Dance",
+      "group": "Kommersielle",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "P12 Hitmix",
+      "group": "Kommersielle",
+      "fm": "Ja",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "Radio Norge",
+      "group": "Kommersielle",
+      "fm": "Nei",
+      "dab": "Ja",
+      "internet_radio": "Ja"
+    },
+    {
+      "channel": "Radio Tango",
+      "group": "Kommersielle",
+      "fm": "Nei",
+      "dab": "Nei",
+      "internet_radio": "Ja"
+    }
+  ],
+  "meta": {
+    "title": "Norske riksdekkende radiokanaler - Free Download",
+    "description": "Riksdekkende radiokanaler i Norge fra NRK og kommersielle aktører, med angivelse av om kanalen sendes på FM, DAB og som nettradio. Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Norske riksdekkende radiokanaler | ListBase",
+    "seo_description": "Download Norske riksdekkende radiokanaler — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Liste_over_norske_kringkastingskanaler"
+    ]
+  }
+}

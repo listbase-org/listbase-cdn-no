@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-24T02:34:15.231Z",
-  "total_datasets": 593,
-  "total_records": 1216374,
+  "generated": "2026-12-24T02:34:23.433Z",
+  "total_datasets": 594,
+  "total_records": 1216396,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -15250,6 +15250,32 @@
         "xlsx": {
           "name": "no-osm-amenity-ferry-terminal_NO.xlsx",
           "size": 40114
+        }
+      }
+    },
+    {
+      "id": "no-riksdekkende-radiokanaler",
+      "name": "Norske riksdekkende radiokanaler",
+      "category": "tech",
+      "record_count": 22,
+      "columns": [
+        "channel",
+        "group",
+        "fm",
+        "dab",
+        "internet_radio"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Liste_over_norske_kringkastingskanaler",
+      "updated": "2026-12",
+      "size": 4705,
+      "files": {
+        "csv": {
+          "name": "no-riksdekkende-radiokanaler_NO.csv",
+          "size": 898
+        },
+        "xlsx": {
+          "name": "no-riksdekkende-radiokanaler_NO.xlsx",
+          "size": 7345
         }
       }
     },
