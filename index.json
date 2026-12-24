@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-23T02:20:24.739Z",
-  "total_datasets": 591,
-  "total_records": 1216228,
+  "generated": "2026-12-24T02:34:06.415Z",
+  "total_datasets": 592,
+  "total_records": 1216272,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -15315,6 +15315,29 @@
         "xlsx": {
           "name": "no-helligdager-completos_NO.xlsx",
           "size": 63820
+        }
+      }
+    },
+    {
+      "id": "no-kirkearet",
+      "name": "Kirkeåret i Norge",
+      "category": "time",
+      "record_count": 44,
+      "columns": [
+        "section",
+        "entry"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Kirke%C3%A5ret",
+      "updated": "2026-12",
+      "size": 9173,
+      "files": {
+        "csv": {
+          "name": "no-kirkearet_NO.csv",
+          "size": 5846
+        },
+        "xlsx": {
+          "name": "no-kirkearet_NO.xlsx",
+          "size": 9127
         }
       }
     },
