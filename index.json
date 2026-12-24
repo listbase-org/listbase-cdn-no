@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-24T02:34:06.415Z",
-  "total_datasets": 592,
-  "total_records": 1216272,
+  "generated": "2026-12-24T02:34:15.231Z",
+  "total_datasets": 593,
+  "total_records": 1216374,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -5996,6 +5996,32 @@
         "xlsx": {
           "name": "no-sykelighet-og-helseplager-2025_NO.xlsx",
           "size": 8036
+        }
+      }
+    },
+    {
+      "id": "no-tuberkulosehjem",
+      "name": "Tuberkulosehjem i Norge",
+      "category": "health",
+      "record_count": 102,
+      "columns": [
+        "county",
+        "name",
+        "established",
+        "beds",
+        "operated_by"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Tuberkulosehjem",
+      "updated": "2026-12",
+      "size": 19353,
+      "files": {
+        "csv": {
+          "name": "no-tuberkulosehjem_NO.csv",
+          "size": 7317
+        },
+        "xlsx": {
+          "name": "no-tuberkulosehjem_NO.xlsx",
+          "size": 10404
         }
       }
     },

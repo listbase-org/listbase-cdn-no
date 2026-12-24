@@ -1,0 +1,765 @@
+{
+  "id": "no-tuberkulosehjem",
+  "name": "Tuberkulosehjem i Norge",
+  "title": "Tuberkulosehjem i Norge",
+  "description": "Utvalg av tuberkulosehjem, sykehjem og sanatorier i norske fylker, med anleggsår, antall sengeplasser og hvem som drev hjemmet.",
+  "category": "health",
+  "source": "https://no.wikipedia.org/wiki/Tuberkulosehjem",
+  "source_url": "https://no.wikipedia.org/wiki/Tuberkulosehjem",
+  "updated": "2026-12",
+  "record_count": 102,
+  "columns": [
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "established",
+      "label": "Established",
+      "type": "number"
+    },
+    {
+      "key": "beds",
+      "label": "Beds",
+      "type": "number"
+    },
+    {
+      "key": "operated_by",
+      "label": "Operated By",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "county": "Akershus",
+      "name": "Akers sykehus tuberkuloseavdeling",
+      "established": "1913",
+      "beds": "36",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Akershus",
+      "name": "Jesseim tuberkulosehjem",
+      "established": "1913",
+      "beds": "30",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Akershus",
+      "name": "Follo tuberkulosehjem , Ås",
+      "established": "1916",
+      "beds": "21",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Akershus",
+      "name": "Asker tuberkulosehjem",
+      "established": "1919",
+      "beds": "20",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Akershus",
+      "name": "Marie Plahtes Minde",
+      "established": "1907",
+      "beds": "30",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Østfold",
+      "name": "Mysen tuberkulosehjem",
+      "established": "1914",
+      "beds": "22",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Østfold",
+      "name": "Åsebråten tuberkulosehjem , Fredrikstad",
+      "established": "1917",
+      "beds": "27",
+      "operated_by": "Fredrikstad tuberkuloseforening"
+    },
+    {
+      "county": "Østfold",
+      "name": "Fredrikshald tuberkulosehjem",
+      "established": "1916",
+      "beds": "28",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Ringsaker sykehus",
+      "established": "1923",
+      "beds": "24",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Furnes sykehjem",
+      "established": "1896",
+      "beds": "11",
+      "operated_by": "Privat komité"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Finsal sykehjem , Vang",
+      "established": "1907",
+      "beds": "16",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Løten sykehjem",
+      "established": "1906",
+      "beds": "15",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Stange sykehus",
+      "established": "1923",
+      "beds": "17",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Elverum tuberkulosehjem",
+      "established": "1906",
+      "beds": "15",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Trysil tuberkulosehjem",
+      "established": "1920",
+      "beds": "12",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Eidskogen sykehjem",
+      "established": "1910",
+      "beds": "10",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Vinger tuberkulosehjem",
+      "established": "1916",
+      "beds": "17",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Syningom tuberkulosehjem Nord-Odal",
+      "established": "1919",
+      "beds": "24",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Stai sykehjem",
+      "established": "1914",
+      "beds": "8",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Tynset sykehus",
+      "established": "1919",
+      "beds": "16",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Hedmark",
+      "name": "Åmot sykehus",
+      "established": "1923",
+      "beds": "19",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Opland",
+      "name": "Lillehammer tuberkulosehjem",
+      "established": "1915",
+      "beds": "29",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Opland",
+      "name": "Østre Toten sykehjem",
+      "established": "1916",
+      "beds": "14",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Opland",
+      "name": "Søndre Lands sykehus",
+      "established": "1915",
+      "beds": "16",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Opland",
+      "name": "Vestre Slidre sjukeheim",
+      "established": "1920",
+      "beds": "6",
+      "operated_by": "Privat komité"
+    },
+    {
+      "county": "Opland",
+      "name": "Follebu Røde Kors' sykehus",
+      "established": "1920",
+      "beds": "24",
+      "operated_by": "Norges Røde Kors"
+    },
+    {
+      "county": "Opland",
+      "name": "Øvre Toft Kursted , Follebu",
+      "established": "1902",
+      "beds": "20",
+      "operated_by": "Privat"
+    },
+    {
+      "county": "Opland",
+      "name": "Ottadalens sykehus , Lom",
+      "established": "1926",
+      "beds": "12",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Buskerud",
+      "name": "Lier tuberkulosehjem",
+      "established": "1910",
+      "beds": "43",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Buskerud",
+      "name": "Drammens tuberkulosehjem",
+      "established": "1914",
+      "beds": "29",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Buskerud",
+      "name": "Modum tuberkulosehjem",
+      "established": "1911",
+      "beds": "23",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Buskerud",
+      "name": "Trygstad tuberkulosehjem , Hønefoss",
+      "established": "1898",
+      "beds": "46",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Buskerud",
+      "name": "Kongsberg tuberkulosehjem",
+      "established": "1915",
+      "beds": "16",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Vestfold",
+      "name": "Granlien tuberkulosehjem , Sem",
+      "established": "1915",
+      "beds": "26",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Vestfold",
+      "name": "Larvik tuberkulosehjem",
+      "established": "1917",
+      "beds": "21",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Vestfold",
+      "name": "Rove tuberkulosehjem , Holmestrand",
+      "established": "1925",
+      "beds": "30",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Vestfold",
+      "name": "Horten tuberkulosehjem",
+      "established": "1924",
+      "beds": "14",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Telemark",
+      "name": "Tinn tuberkulosehjem",
+      "established": "1917",
+      "beds": "20",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Telemark",
+      "name": "Solbakken tuberkulosehjem , Heddal",
+      "established": "1911",
+      "beds": "23",
+      "operated_by": "Privat komité"
+    },
+    {
+      "county": "Telemark",
+      "name": "Høgås tuberkulosehjem , Skien",
+      "established": "1907",
+      "beds": "24",
+      "operated_by": "Privat komité"
+    },
+    {
+      "county": "Telemark",
+      "name": "Kviteseid tuberkulosehjem",
+      "established": "1914",
+      "beds": "17",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Telemark",
+      "name": "Furulund tuberkulosehjem , Kragerø",
+      "established": "1913",
+      "beds": "20",
+      "operated_by": "Kragerø kvinneråd"
+    },
+    {
+      "county": "Aust-Agder",
+      "name": "Furukollen tuberkulosehjem , Arendal",
+      "established": "1924",
+      "beds": "30",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Aust-Agder",
+      "name": "Egra tuberkulosehjem , Grimstad",
+      "established": "1907",
+      "beds": "25",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Vest-Agder",
+      "name": "Solvang tuberkulosehjem , Kristiansand S",
+      "established": "1912",
+      "beds": "38",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Vest-Agder",
+      "name": "Kongsgård tuberkulosehjem , Kristiansand S",
+      "established": "1922",
+      "beds": "31",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Vest-Agder",
+      "name": "Solhøgda tuberkulosehjem , Mandal",
+      "established": "1915",
+      "beds": "38",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Rogaland",
+      "name": "Ramsvig tuberkulosehjem , Stavanger",
+      "established": "1924",
+      "beds": "50",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Rogaland",
+      "name": "Nedstrand tuberkulosehjem",
+      "established": "1915",
+      "beds": "16",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Rogaland",
+      "name": "Førre tuberkulosehjem pr. Haugesund",
+      "established": "1909",
+      "beds": "17",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Hordaland",
+      "name": "Ekely tuberkulosehjem , Valen",
+      "established": "1915",
+      "beds": "26",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Hordaland",
+      "name": "Bjerkely tuberkulosehjem , Voss",
+      "established": "1904",
+      "beds": "25",
+      "operated_by": "Privat komité"
+    },
+    {
+      "county": "Hordaland",
+      "name": "Fagerli tuberkulosehjem , Nesttun",
+      "established": "1909",
+      "beds": "14",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Sogn og Fjordane",
+      "name": "Lærdal sykehjem",
+      "established": "1914",
+      "beds": "9",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Sogn og Fjordane",
+      "name": "Lavik sykehjem",
+      "established": "1916",
+      "beds": "14",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Sogn og Fjordane",
+      "name": "Askvoll tuberkulosehjem",
+      "established": "1913",
+      "beds": "13",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Sogn og Fjordane",
+      "name": "Gloppen tuberkulosehjem",
+      "established": "1921",
+      "beds": "15",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Sogn og Fjordane",
+      "name": "Luster Sanatorium",
+      "established": "1902",
+      "beds": "120",
+      "operated_by": "St Jørgens Hospital"
+    },
+    {
+      "county": "Møre",
+      "name": "Volda tuberkulosehjem",
+      "established": "1912",
+      "beds": "18",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Møre",
+      "name": "Haukås tuberkulosehjem , Ørskog",
+      "established": "1914",
+      "beds": "30",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Møre",
+      "name": "Vestnes tuberkulosehjem",
+      "established": "1911",
+      "beds": "22",
+      "operated_by": "Privat komité"
+    },
+    {
+      "county": "Møre",
+      "name": "Tingvoll tuberkulosehjem",
+      "established": "1912",
+      "beds": "42",
+      "operated_by": "Kristiansund tuberkuloseforening"
+    },
+    {
+      "county": "Møre",
+      "name": "Kringsjå , Ålesund",
+      "established": "1924",
+      "beds": "20",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Sør-Trøndelag",
+      "name": "Hemne tuberkulosehjem",
+      "established": "1917",
+      "beds": "20",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Sør-Trøndelag",
+      "name": "Orkedalen sykehjem",
+      "established": "1909",
+      "beds": "32",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Sør-Trøndelag",
+      "name": "Meldal sykehjem",
+      "established": "1908",
+      "beds": "23",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Sør-Trøndelag",
+      "name": "Melhus tuberkulosehjem",
+      "established": "1915",
+      "beds": "18",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Sør-Trøndelag",
+      "name": "Selbu sykehjem",
+      "established": "1917",
+      "beds": "28",
+      "operated_by": "S. Tuberkuloseforening"
+    },
+    {
+      "county": "Sør-Trøndelag",
+      "name": "Opdal sykehjem",
+      "established": "1915",
+      "beds": "14",
+      "operated_by": "Opdal sykepleierforening"
+    },
+    {
+      "county": "Sør-Trøndelag",
+      "name": "Strinda sykehus",
+      "established": "1926",
+      "beds": "26",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Sør-Trøndelag",
+      "name": "Åfjorden tuberkulosehjem",
+      "established": "1926",
+      "beds": "16",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Sør-Trøndelag",
+      "name": "Singsås tuberkulosehjem",
+      "established": "1926",
+      "beds": "10",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Nord-Trøndelag",
+      "name": "Hegra tuberkulosehjem",
+      "established": "1911",
+      "beds": "15",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Nord-Trøndelag",
+      "name": "Verdal tuberkulosehjem",
+      "established": "1906",
+      "beds": "18",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Nord-Trøndelag",
+      "name": "Stenkjær tuberkulosehjem",
+      "established": "1904",
+      "beds": "18",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Nord-Trøndelag",
+      "name": "Namsos tuberkulosehjem",
+      "established": "1913",
+      "beds": "10",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Nord-Trøndelag",
+      "name": "Trondhjems lægeforenings tuberkulosehjem for barn , Stjørdalen",
+      "established": "1915",
+      "beds": "19",
+      "operated_by": "Trondhjems lægeforening"
+    },
+    {
+      "county": "Nord-Trøndelag",
+      "name": "Meråker sykehus",
+      "established": "1924",
+      "beds": "22",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Nord-Trøndelag",
+      "name": "Namdalens tuberkulosehjem",
+      "established": "1926",
+      "beds": "30",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Nordland",
+      "name": "Brønnøy tuberkulosehjem",
+      "established": "1916",
+      "beds": "15",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Nordland",
+      "name": "Vefsn tuberkulosehjem",
+      "established": "1915",
+      "beds": "22",
+      "operated_by": "Vefsn tuberkuloseforening"
+    },
+    {
+      "county": "Nordland",
+      "name": "Mo sykehjem",
+      "established": "1920",
+      "beds": "26",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Nordland",
+      "name": "Meløy tuberkulosehjem",
+      "established": "1917",
+      "beds": "16",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Nordland",
+      "name": "Bodin tuberkulosehjem",
+      "established": "1919",
+      "beds": "23",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Nordland",
+      "name": "Røvik tuberkulosehjem , Fauske",
+      "established": "1911",
+      "beds": "32",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Nordland",
+      "name": "Narvik tuberkulosehjem",
+      "established": "1922",
+      "beds": "28",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Nordland",
+      "name": "Vågan tuberkulosehjem",
+      "established": "1915",
+      "beds": "21",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Nordland",
+      "name": "Ekren tuberkulosehjem , Hadsel",
+      "established": "1912",
+      "beds": "20",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Nordland",
+      "name": "Sortland tuberkulosehjem",
+      "established": "1914",
+      "beds": "18",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Troms",
+      "name": "Guldhaugen Sanatorium , Harstad",
+      "established": "1918",
+      "beds": "24",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    },
+    {
+      "county": "Troms",
+      "name": "Ibestad tuberkulosehjem",
+      "established": "1906",
+      "beds": "15",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Troms",
+      "name": "Salangen tuberkulosehjem",
+      "established": "1923",
+      "beds": "12",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Troms",
+      "name": "Målselv tuberkulosehjem",
+      "established": "1925",
+      "beds": "14",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Troms",
+      "name": "Tromsø tuberkulosehjem",
+      "established": "1914",
+      "beds": "41",
+      "operated_by": "Kommunen"
+    },
+    {
+      "county": "Troms",
+      "name": "Lyngen tuberkulosehjem",
+      "established": "1912",
+      "beds": "18",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Finnmark",
+      "name": "Talvik tuberkulosehjem",
+      "established": "1923",
+      "beds": "33",
+      "operated_by": "Staten"
+    },
+    {
+      "county": "Finnmark",
+      "name": "Kjelvik tuberkulosehjem",
+      "established": "1921",
+      "beds": "18",
+      "operated_by": "Kjelvik tuberkuloseforening"
+    },
+    {
+      "county": "Finnmark",
+      "name": "Nyborg tuberkulosehjem",
+      "established": "1917",
+      "beds": "12",
+      "operated_by": "Norsk luthersk Finnemisjon"
+    },
+    {
+      "county": "Finnmark",
+      "name": "Tanagård tuberkulosehjem",
+      "established": "1904",
+      "beds": "20",
+      "operated_by": "Fylkeskommunen"
+    },
+    {
+      "county": "Finnmark",
+      "name": "Karasjok tuberkulosehjem",
+      "established": "1919",
+      "beds": "6",
+      "operated_by": "Karasjok tuberkuloseforening"
+    },
+    {
+      "county": "Finnmark",
+      "name": "Kautokeino tuberkulosehjem",
+      "established": "1923",
+      "beds": "7",
+      "operated_by": "Norsk Finnemisjon"
+    },
+    {
+      "county": "Finnmark",
+      "name": "Vardø tuberkulosehjem",
+      "established": "1918",
+      "beds": "12",
+      "operated_by": "Norske Kvinners Sanitetsforening"
+    }
+  ],
+  "meta": {
+    "title": "Tuberkulosehjem i Norge - Free Download",
+    "description": "Utvalg av tuberkulosehjem, sykehjem og sanatorier i norske fylker, med anleggsår, antall sengeplasser og hvem som drev hjemmet. Contains 102 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tuberkulosehjem i Norge | ListBase",
+    "seo_description": "Download Tuberkulosehjem i Norge — 102 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 102 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Tuberkulosehjem"
+    ]
+  }
+}
