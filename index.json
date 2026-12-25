@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-25T02:23:50.607Z",
-  "total_datasets": 596,
-  "total_records": 1216562,
+  "generated": "2026-12-25T02:23:59.502Z",
+  "total_datasets": 597,
+  "total_records": 1216637,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "food",
@@ -3691,6 +3691,31 @@
         "xlsx": {
           "name": "no-lysaker-banker_NO.xlsx",
           "size": 6905
+        }
+      }
+    },
+    {
+      "id": "no-norske-minnemynter",
+      "name": "Norske minnemynter",
+      "category": "finance",
+      "record_count": 75,
+      "columns": [
+        "year",
+        "commemoration",
+        "material",
+        "face_value"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Norske_minnemynter",
+      "updated": "2026-12",
+      "size": 11970,
+      "files": {
+        "csv": {
+          "name": "no-norske-minnemynter_NO.csv",
+          "size": 3815
+        },
+        "xlsx": {
+          "name": "no-norske-minnemynter_NO.xlsx",
+          "size": 9148
         }
       }
     },
