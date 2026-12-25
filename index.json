@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-24T02:34:23.433Z",
-  "total_datasets": 594,
-  "total_records": 1216396,
+  "generated": "2026-12-25T02:23:42.419Z",
+  "total_datasets": 595,
+  "total_records": 1216460,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -6634,6 +6634,29 @@
         "xlsx": {
           "name": "no-vanlige-fornavn-1801_NO.xlsx",
           "size": 14922
+        }
+      }
+    },
+    {
+      "id": "no-vestfoldmal-ordliste",
+      "name": "Vestfoldmål – ordliste med standard østnorsk",
+      "category": "language",
+      "record_count": 64,
+      "columns": [
+        "dialect_word",
+        "standard_east_norwegian"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Vestfoldm%C3%A5l",
+      "updated": "2026-12",
+      "size": 7024,
+      "files": {
+        "csv": {
+          "name": "no-vestfoldmal-ordliste_NO.csv",
+          "size": 1209
+        },
+        "xlsx": {
+          "name": "no-vestfoldmal-ordliste_NO.xlsx",
+          "size": 8115
         }
       }
     },
