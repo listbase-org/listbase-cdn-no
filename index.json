@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-25T02:23:42.419Z",
-  "total_datasets": 595,
-  "total_records": 1216460,
+  "generated": "2026-12-25T02:23:50.607Z",
+  "total_datasets": 596,
+  "total_records": 1216562,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -7051,6 +7051,30 @@
         "xlsx": {
           "name": "no-gammleng-prisen-vinnere_NO.xlsx",
           "size": 17030
+        }
+      }
+    },
+    {
+      "id": "no-jazzintro-band",
+      "name": "Jazzintro – band og musikere etter år",
+      "category": "music",
+      "record_count": 102,
+      "columns": [
+        "year",
+        "band",
+        "musicians"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Jazzintro",
+      "updated": "2026-12",
+      "size": 21913,
+      "files": {
+        "csv": {
+          "name": "no-jazzintro-band_NO.csv",
+          "size": 14227
+        },
+        "xlsx": {
+          "name": "no-jazzintro-band_NO.xlsx",
+          "size": 13097
         }
       }
     },
