@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-26T02:43:32.845Z",
-  "total_datasets": 599,
-  "total_records": 1216660,
+  "generated": "2026-12-26T02:43:41.798Z",
+  "total_datasets": 600,
+  "total_records": 1216676,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -4155,6 +4155,28 @@
         "xlsx": {
           "name": "no-norsk-tradisjonsmat_NO.xlsx",
           "size": 7513
+        }
+      }
+    },
+    {
+      "id": "no-norske-oster",
+      "name": "Norske oster",
+      "category": "food",
+      "record_count": 16,
+      "columns": [
+        "cheese"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 1691,
+      "files": {
+        "csv": {
+          "name": "no-norske-oster_NO.csv",
+          "size": 217
+        },
+        "xlsx": {
+          "name": "no-norske-oster_NO.xlsx",
+          "size": 6898
         }
       }
     },
