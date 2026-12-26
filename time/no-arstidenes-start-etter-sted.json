@@ -1,0 +1,149 @@
+{
+  "id": "no-arstidenes-start-etter-sted",
+  "name": "Når årstidene begynner på ulike steder i Norge",
+  "title": "Når årstidene begynner på ulike steder i Norge",
+  "description": "Startdato for vår, sommer, høst og vinter på meteorologiske stasjoner og steder i Norge, fra Røros og Oslo til Svalbard.",
+  "category": "time",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "place",
+      "label": "Place",
+      "type": "string"
+    },
+    {
+      "key": "spring_start",
+      "label": "Spring Start",
+      "type": "string"
+    },
+    {
+      "key": "summer_start",
+      "label": "Summer Start",
+      "type": "string"
+    },
+    {
+      "key": "autumn_start",
+      "label": "Autumn Start",
+      "type": "string"
+    },
+    {
+      "key": "winter_start",
+      "label": "Winter Start",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "place": "Røros",
+      "spring_start": "20. april",
+      "summer_start": "14. juni",
+      "autumn_start": "21. aug",
+      "winter_start": "25. okt"
+    },
+    {
+      "place": "Oslo – Blindern",
+      "spring_start": "17. mars",
+      "summer_start": "12. mai",
+      "autumn_start": "21. sept",
+      "winter_start": "20. nov"
+    },
+    {
+      "place": "Geilostølen",
+      "spring_start": "22. april",
+      "summer_start": "16. juni",
+      "autumn_start": "20. aug",
+      "winter_start": "29. okt"
+    },
+    {
+      "place": "Færder fyr",
+      "spring_start": "8. mars",
+      "summer_start": "17. mai",
+      "autumn_start": "11. okt",
+      "winter_start": "6. jan"
+    },
+    {
+      "place": "Oksøy fyr",
+      "spring_start": "23. feb",
+      "summer_start": "20. mai",
+      "autumn_start": "11. okt",
+      "winter_start": "23. jan"
+    },
+    {
+      "place": "Sola",
+      "spring_start": "11. feb",
+      "summer_start": "17. mai",
+      "autumn_start": "6. okt",
+      "winter_start": "–"
+    },
+    {
+      "place": "Bergen – Florida",
+      "spring_start": "6. feb",
+      "summer_start": "13. mai",
+      "autumn_start": "1. okt",
+      "winter_start": "–"
+    },
+    {
+      "place": "Tafjord",
+      "spring_start": "8. feb",
+      "summer_start": "15. mai",
+      "autumn_start": "20. sept",
+      "winter_start": "–"
+    },
+    {
+      "place": "Værnes",
+      "spring_start": "15. mars",
+      "summer_start": "22. mai",
+      "autumn_start": "11. sep",
+      "winter_start": "18. nov"
+    },
+    {
+      "place": "Bodø",
+      "spring_start": "25. mars",
+      "summer_start": "12. juni",
+      "autumn_start": "7. sept",
+      "winter_start": "28. nov"
+    },
+    {
+      "place": "Tromsø – Langnes",
+      "spring_start": "11. april",
+      "summer_start": "23. juni",
+      "autumn_start": "25. aug",
+      "winter_start": "10. nov"
+    },
+    {
+      "place": "Kautokeino",
+      "spring_start": "4. mai",
+      "summer_start": "17. juni",
+      "autumn_start": "19. aug",
+      "winter_start": "9. okt"
+    },
+    {
+      "place": "Vardø radio",
+      "spring_start": "26. april",
+      "summer_start": "–",
+      "autumn_start": "3. aug",
+      "winter_start": "4. nov"
+    },
+    {
+      "place": "Svalbard lufthavn, Longyear",
+      "spring_start": "4. juni",
+      "summer_start": "–",
+      "autumn_start": "29. juli",
+      "winter_start": "18. sept"
+    }
+  ],
+  "meta": {
+    "title": "Når årstidene begynner på ulike steder i Norge - Free Download",
+    "description": "Startdato for vår, sommer, høst og vinter på meteorologiske stasjoner og steder i Norge, fra Røros og Oslo til Svalbard. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Når årstidene begynner på ulike steder i Norge | ListBase",
+    "seo_description": "Download Når årstidene begynner på ulike steder i Norge — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

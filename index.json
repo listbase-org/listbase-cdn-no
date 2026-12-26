@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-25T02:23:59.502Z",
-  "total_datasets": 597,
-  "total_records": 1216637,
+  "generated": "2026-12-26T02:43:22.848Z",
+  "total_datasets": 598,
+  "total_records": 1216651,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -15372,6 +15372,32 @@
         "xlsx": {
           "name": "no-almanakk-for-norge-artikler_NO.xlsx",
           "size": 8306
+        }
+      }
+    },
+    {
+      "id": "no-arstidenes-start-etter-sted",
+      "name": "Når årstidene begynner på ulike steder i Norge",
+      "category": "time",
+      "record_count": 14,
+      "columns": [
+        "place",
+        "spring_start",
+        "summer_start",
+        "autumn_start",
+        "winter_start"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4057,
+      "files": {
+        "csv": {
+          "name": "no-arstidenes-start-etter-sted_NO.csv",
+          "size": 828
+        },
+        "xlsx": {
+          "name": "no-arstidenes-start-etter-sted_NO.xlsx",
+          "size": 7400
         }
       }
     },
