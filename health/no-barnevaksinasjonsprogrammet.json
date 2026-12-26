@@ -1,0 +1,100 @@
+{
+  "id": "no-barnevaksinasjonsprogrammet",
+  "name": "Barnevaksinasjonsprogrammet i Norge",
+  "title": "Barnevaksinasjonsprogrammet i Norge",
+  "description": "Det norske barnevaksinasjonsprogrammet etter barnets alder, med hvilke sykdommer det vaksineres mot, preparatnavn og antall stikk.",
+  "category": "health",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "child_age",
+      "label": "Child Age",
+      "type": "string"
+    },
+    {
+      "key": "vaccination_against",
+      "label": "Vaccination Against",
+      "type": "string"
+    },
+    {
+      "key": "preparation",
+      "label": "Preparation",
+      "type": "string"
+    },
+    {
+      "key": "injections",
+      "label": "Injections",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "child_age": "6 uker",
+      "vaccination_against": "Rotavirussykdom (gis i munnen) / Tuberkulose (BCG) (gis kun barn i risikogrupper)",
+      "preparation": "Rotarix / BCG-vaksine \"BB NCIPD\"",
+      "injections": "-"
+    },
+    {
+      "child_age": "3 måneder",
+      "vaccination_against": "Rotavirussykdom (gis i munnen) / Difteri , stivkrampe , kikhoste , poliomyelitt , Hib -infeksjon og Hepatitt B (DTP-IPV-Hib-Hepb) / Pneumokokksykdom",
+      "preparation": "Rotarix / Hexyon / Prevenar 13",
+      "injections": "2"
+    },
+    {
+      "child_age": "5 måneder",
+      "vaccination_against": "Difteri, stivkrampe, kikhoste, poliomyelitt, Hib-infeksjon og Hepatitt B (DTP-IPV-Hib-Hepb) / Pneumokokksykdom",
+      "preparation": "Hexyon / Prevenar 13",
+      "injections": "2"
+    },
+    {
+      "child_age": "12 måneder",
+      "vaccination_against": "Difteri, stivkrampe, kikhoste, poliomyelitt, Hib-infeksjon og Hepatitt B (DTP-IPV-Hib-Hepb) / Pneumokokksykdom",
+      "preparation": "Hexyon / Prevenar 13",
+      "injections": "2"
+    },
+    {
+      "child_age": "15 måneder",
+      "vaccination_against": "Meslinger , kusma , røde hunder (MMR)",
+      "preparation": "Priorix eller MMRvaxPro",
+      "injections": "1"
+    },
+    {
+      "child_age": "2.trinn (7 år)",
+      "vaccination_against": "Difteri, stivkrampe, kikhoste og poliomyelitt (DTP-IPV)",
+      "preparation": "Tetravac",
+      "injections": "1"
+    },
+    {
+      "child_age": "6.trinn (11 år)",
+      "vaccination_against": "Meslinger, kusma, røde hunder (MMR)",
+      "preparation": "Priorix eller MMRvaxPro",
+      "injections": "1"
+    },
+    {
+      "child_age": "7.trinn, jenter (12 år)",
+      "vaccination_against": "Humant papillomavirus (HPV) (Vaksine mot livmorhalskreft)",
+      "preparation": "Gardasil",
+      "injections": "1"
+    },
+    {
+      "child_age": "10.trinn (15 år)",
+      "vaccination_against": "Difteri, stivkrampe, kikhoste og poliomyelitt (DTP-IPV)",
+      "preparation": "Boostrix polio",
+      "injections": "1"
+    }
+  ],
+  "meta": {
+    "title": "Barnevaksinasjonsprogrammet i Norge - Free Download",
+    "description": "Det norske barnevaksinasjonsprogrammet etter barnets alder, med hvilke sykdommer det vaksineres mot, preparatnavn og antall stikk. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Barnevaksinasjonsprogrammet i Norge | ListBase",
+    "seo_description": "Download Barnevaksinasjonsprogrammet i Norge — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

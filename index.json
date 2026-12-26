@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-26T02:43:22.848Z",
-  "total_datasets": 598,
-  "total_records": 1216651,
+  "generated": "2026-12-26T02:43:32.845Z",
+  "total_datasets": 599,
+  "total_records": 1216660,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -5779,6 +5779,31 @@
         "xlsx": {
           "name": "no-apotek_NO.xlsx",
           "size": 38968
+        }
+      }
+    },
+    {
+      "id": "no-barnevaksinasjonsprogrammet",
+      "name": "Barnevaksinasjonsprogrammet i Norge",
+      "category": "health",
+      "record_count": 9,
+      "columns": [
+        "child_age",
+        "vaccination_against",
+        "preparation",
+        "injections"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3531,
+      "files": {
+        "csv": {
+          "name": "no-barnevaksinasjonsprogrammet_NO.csv",
+          "size": 1170
+        },
+        "xlsx": {
+          "name": "no-barnevaksinasjonsprogrammet_NO.xlsx",
+          "size": 7322
         }
       }
     },
