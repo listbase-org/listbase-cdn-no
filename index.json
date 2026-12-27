@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-27T02:19:56.423Z",
-  "total_datasets": 601,
-  "total_records": 1216738,
+  "generated": "2026-12-27T02:20:04.877Z",
+  "total_datasets": 602,
+  "total_records": 1217001,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -2272,6 +2272,33 @@
         "xlsx": {
           "name": "no-grunnskolepoeng-per-fylke-2026_NO.xlsx",
           "size": 7345
+        }
+      }
+    },
+    {
+      "id": "no-grunnskoler-i-akershus",
+      "name": "Grunnskoler i Akershus",
+      "category": "education",
+      "record_count": 263,
+      "columns": [
+        "name",
+        "municipality",
+        "pupils",
+        "grades",
+        "established",
+        "principal"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 51630,
+      "files": {
+        "csv": {
+          "name": "no-grunnskoler-i-akershus_NO.csv",
+          "size": 17068
+        },
+        "xlsx": {
+          "name": "no-grunnskoler-i-akershus_NO.xlsx",
+          "size": 18594
         }
       }
     },
