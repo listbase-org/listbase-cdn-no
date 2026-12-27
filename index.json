@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-26T02:43:41.798Z",
-  "total_datasets": 600,
-  "total_records": 1216676,
+  "generated": "2026-12-27T02:19:56.423Z",
+  "total_datasets": 601,
+  "total_records": 1216738,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -7457,6 +7457,31 @@
         "xlsx": {
           "name": "no-forsvarsministre_NO.xlsx",
           "size": 11957
+        }
+      }
+    },
+    {
+      "id": "no-norges-regjeringer",
+      "name": "Norges regjeringer og ministerier",
+      "category": "politics",
+      "record_count": 62,
+      "columns": [
+        "period",
+        "government",
+        "parties",
+        "era"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 13373,
+      "files": {
+        "csv": {
+          "name": "no-norges-regjeringer_NO.csv",
+          "size": 6975
+        },
+        "xlsx": {
+          "name": "no-norges-regjeringer_NO.xlsx",
+          "size": 9507
         }
       }
     },
