@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-28T02:14:12.520Z",
-  "total_datasets": 604,
-  "total_records": 1218311,
+  "generated": "2026-12-28T02:14:21.507Z",
+  "total_datasets": 605,
+  "total_records": 1218340,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -6409,6 +6409,29 @@
         "xlsx": {
           "name": "no-norske-byer-etter-grunnleggelse_NO.xlsx",
           "size": 14729
+        }
+      }
+    },
+    {
+      "id": "no-norske-glassverk",
+      "name": "Norske glassverk",
+      "category": "history",
+      "record_count": 29,
+      "columns": [
+        "name",
+        "period"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3425,
+      "files": {
+        "csv": {
+          "name": "no-norske-glassverk_NO.csv",
+          "size": 1125
+        },
+        "xlsx": {
+          "name": "no-norske-glassverk_NO.xlsx",
+          "size": 7530
         }
       }
     },
