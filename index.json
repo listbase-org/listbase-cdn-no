@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-27T02:20:13.554Z",
-  "total_datasets": 603,
-  "total_records": 1218241,
+  "generated": "2026-12-28T02:14:12.520Z",
+  "total_datasets": 604,
+  "total_records": 1218311,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "sports",
@@ -14653,6 +14653,30 @@
         "xlsx": {
           "name": "no-muslimske-trossamfunn_NO.xlsx",
           "size": 15910
+        }
+      }
+    },
+    {
+      "id": "no-norske-direktorat",
+      "name": "Norske direktorater og etater",
+      "category": "society",
+      "record_count": 70,
+      "columns": [
+        "name",
+        "ministry",
+        "headquarters"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10805,
+      "files": {
+        "csv": {
+          "name": "no-norske-direktorat_NO.csv",
+          "size": 4756
+        },
+        "xlsx": {
+          "name": "no-norske-direktorat_NO.xlsx",
+          "size": 8868
         }
       }
     },

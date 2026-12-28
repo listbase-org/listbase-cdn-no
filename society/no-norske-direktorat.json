@@ -1,0 +1,391 @@
+{
+  "id": "no-norske-direktorat",
+  "name": "Norske direktorater og etater",
+  "title": "Norske direktorater og etater",
+  "description": "Oversikt over norske direktorater og statlige etater med tilhørende departement og hovedkontor.",
+  "category": "society",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 70,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "ministry",
+      "label": "Ministry",
+      "type": "string"
+    },
+    {
+      "key": "headquarters",
+      "label": "Headquarters",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Arbeids- og velferdsdirektoratet",
+      "ministry": "Arbeids- og sosialdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Arbeidstilsynet",
+      "ministry": "Arbeids- og sosialdepartementet",
+      "headquarters": "Trondheim"
+    },
+    {
+      "name": "Arkivverket",
+      "ministry": "Kulturdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Barne-, ungdoms- og familiedirektoratet",
+      "ministry": "Barne- og familiedepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Brønnøysundregistrene",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "headquarters": "Brønnøysund"
+    },
+    {
+      "name": "Datatilsynet",
+      "ministry": "Kommunal- og moderniseringsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Digitaliseringsdirektoratet",
+      "ministry": "Kommunal- og moderniseringsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Direktoratet for byggkvalitet",
+      "ministry": "Kommunal- og moderniseringsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Direktoratet for e-helse",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Direktoratet for forvaltning og økonomistyring",
+      "ministry": "Finansdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Direktoratet for høyere utdanning og kompetanse",
+      "ministry": "Kunnskapsdepartementet",
+      "headquarters": "Bergen"
+    },
+    {
+      "name": "Direktoratet for IKT og fellestjenester i høyere utdanning og forskning",
+      "ministry": "Kunnskapsdepartementet",
+      "headquarters": "Trondheim"
+    },
+    {
+      "name": "Direktoratet for internasjonalisering og kvalitetsutvikling i høyere utdanning",
+      "ministry": "Kunnskapsdepartementet",
+      "headquarters": "Bergen"
+    },
+    {
+      "name": "Direktoratet for mineralforvaltning med Bergmesteren for Svalbard",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "headquarters": "Trondheim"
+    },
+    {
+      "name": "Direktoratet for samfunnssikkerhet og beredskap",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "headquarters": "Tønsberg"
+    },
+    {
+      "name": "Direktoratet for strålevern og atomsikkerhet",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "headquarters": "Bærum"
+    },
+    {
+      "name": "Direktoratet for utviklingssamarbeid",
+      "ministry": "Utenriksdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Finanstilsynet",
+      "ministry": "Finansdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Fiskeridirektoratet",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "headquarters": "Bergen"
+    },
+    {
+      "name": "Folkehelseinstituttet",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Forbrukertilsynet",
+      "ministry": "Barne- og familiedepartementet",
+      "headquarters": "Porsgrunn"
+    },
+    {
+      "name": "Havindustritilsynet",
+      "ministry": "Energidepartementet",
+      "headquarters": "Stavanger"
+    },
+    {
+      "name": "Helsedirektoratet",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Husbanken",
+      "ministry": "Kommunal- og moderniseringsdepartementet",
+      "headquarters": "Drammen"
+    },
+    {
+      "name": "Integrerings- og mangfoldsdirektoratet",
+      "ministry": "Kunnskapsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Jernbanedirektoratet",
+      "ministry": "Samferdselsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Justervesenet",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "headquarters": "Kjeller"
+    },
+    {
+      "name": "Konkurransetilsynet",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "headquarters": "Bergen"
+    },
+    {
+      "name": "Kriminalomsorgsdirektoratet",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "headquarters": "Lillestrøm"
+    },
+    {
+      "name": "Kulturtanken",
+      "ministry": "Kulturdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Kunst i offentlige rom",
+      "ministry": "Kulturdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Kystverket",
+      "ministry": "Samferdselsdepartementet",
+      "headquarters": "Ålesund"
+    },
+    {
+      "name": "Landbruksdirektoratet",
+      "ministry": "Landbruks- og matdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Lånekassen",
+      "ministry": "Kunnskapsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Lotteri- og stiftelsestilsynet",
+      "ministry": "Kulturdepartementet",
+      "headquarters": "Førde"
+    },
+    {
+      "name": "Luftfartstilsynet",
+      "ministry": "Samferdselsdepartementet",
+      "headquarters": "Bodø"
+    },
+    {
+      "name": "Mattilsynet",
+      "ministry": "Landbruks- og matdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Medietilsynet",
+      "ministry": "Kulturdepartementet",
+      "headquarters": "Fredrikstad"
+    },
+    {
+      "name": "Miljødirektoratet",
+      "ministry": "Klima- og miljødepartementet",
+      "headquarters": "Trondheim"
+    },
+    {
+      "name": "Nasjonal kommunikasjonsmyndighet",
+      "ministry": "Kommunal- og moderniseringsdepartementet",
+      "headquarters": "Lillesand"
+    },
+    {
+      "name": "Nasjonal sikkerhetsmyndighet",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "headquarters": "Bærum"
+    },
+    {
+      "name": "Nasjonalt organ for kvalitet i utdanningen",
+      "ministry": "Kunnskapsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Norges vassdrags- og energidirektorat",
+      "ministry": "Energidepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Norsk akkreditering",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "headquarters": "Lillestrøm"
+    },
+    {
+      "name": "Norsk filminstitutt",
+      "ministry": "Kulturdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Norsk kulturråd",
+      "ministry": "Kulturdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Norsk nukleær dekommisjonering",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "headquarters": "Halden"
+    },
+    {
+      "name": "Norsk pasientskadeerstatning",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Norsk polarinstitutt",
+      "ministry": "Klima- og miljødepartementet",
+      "headquarters": "Tromsø"
+    },
+    {
+      "name": "Patentstyret",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Pensjonstrygden for sjømenn",
+      "ministry": "Arbeids- og sosialdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Politidirektoratet",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Riksantikvaren",
+      "ministry": "Klima- og miljødepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Sivil klareringsmyndighet",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "headquarters": "Moss"
+    },
+    {
+      "name": "Sjøfartsdirektoratet",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "headquarters": "Haugesund"
+    },
+    {
+      "name": "Skattedirektoratet",
+      "ministry": "Finansdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Sokkeldirektoratet",
+      "ministry": "Energidepartementet",
+      "headquarters": "Stavanger"
+    },
+    {
+      "name": "Statens havarikommisjon",
+      "ministry": "Samferdselsdepartementet",
+      "headquarters": "Lillestrøm"
+    },
+    {
+      "name": "Statens helsetilsyn",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Statens jernbanetilsyn",
+      "ministry": "Samferdselsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Statens kartverk",
+      "ministry": "Kommunal- og moderniseringsdepartementet",
+      "headquarters": "Hønefoss"
+    },
+    {
+      "name": "Statens legemiddelverk",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Statens sivilrettsforvaltning",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Statistisk sentralbyrå",
+      "ministry": "Finansdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Tolldirektoratet",
+      "ministry": "Finansdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Utdanningsdirektoratet",
+      "ministry": "Kunnskapsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Utlendingsdirektoratet",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Valgdirektoratet",
+      "ministry": "Kommunal- og moderniseringsdepartementet",
+      "headquarters": "Tønsberg"
+    },
+    {
+      "name": "Vegdirektoratet",
+      "ministry": "Samferdselsdepartementet",
+      "headquarters": "Oslo"
+    },
+    {
+      "name": "Vegtilsynet",
+      "ministry": "Samferdselsdepartementet",
+      "headquarters": "Voss"
+    }
+  ],
+  "meta": {
+    "title": "Norske direktorater og etater - Free Download",
+    "description": "Oversikt over norske direktorater og statlige etater med tilhørende departement og hovedkontor. Contains 70 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Norske direktorater og etater | ListBase",
+    "seo_description": "Download Norske direktorater og etater — 70 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 70 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
