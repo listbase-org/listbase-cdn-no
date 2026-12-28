@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-28T02:14:21.507Z",
-  "total_datasets": 605,
-  "total_records": 1218340,
+  "generated": "2026-12-28T02:14:30.178Z",
+  "total_datasets": 606,
+  "total_records": 1218492,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -6177,6 +6177,30 @@
         "xlsx": {
           "name": "no-befolkningsutvikling-utvandring-1836-2025_NO.xlsx",
           "size": 14121
+        }
+      }
+    },
+    {
+      "id": "no-bybranner-i-norge",
+      "name": "Bybranner i Norge",
+      "category": "history",
+      "record_count": 152,
+      "columns": [
+        "city",
+        "year",
+        "description"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 22027,
+      "files": {
+        "csv": {
+          "name": "no-bybranner-i-norge_NO.csv",
+          "size": 11133
+        },
+        "xlsx": {
+          "name": "no-bybranner-i-norge_NO.xlsx",
+          "size": 13364
         }
       }
     },
