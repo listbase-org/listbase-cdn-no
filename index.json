@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-29T02:23:38.307Z",
-  "total_datasets": 607,
-  "total_records": 1218538,
+  "generated": "2026-12-29T02:23:48.038Z",
+  "total_datasets": 608,
+  "total_records": 1218552,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -6917,6 +6917,29 @@
         "xlsx": {
           "name": "no-anmeldte-lovbrudd-per-politidistrikt-2025_NO.xlsx",
           "size": 7863
+        }
+      }
+    },
+    {
+      "id": "no-dommerstillinger-norske-domstoler",
+      "name": "Dommerstillinger og dommertitler i norske domstoler",
+      "category": "law",
+      "record_count": 14,
+      "columns": [
+        "title",
+        "description"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Norges_domstoler",
+      "updated": "2026-12",
+      "size": 3360,
+      "files": {
+        "csv": {
+          "name": "no-dommerstillinger-norske-domstoler_NO.csv",
+          "size": 1299
+        },
+        "xlsx": {
+          "name": "no-dommerstillinger-norske-domstoler_NO.xlsx",
+          "size": 7340
         }
       }
     },
