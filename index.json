@@ -1,12 +1,12 @@
 {
   "lang": "no",
-  "generated": "2026-12-28T02:14:30.178Z",
-  "total_datasets": 606,
-  "total_records": 1218492,
+  "generated": "2026-12-29T02:23:38.307Z",
+  "total_datasets": 607,
+  "total_records": 1218538,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -416,6 +416,31 @@
         "xlsx": {
           "name": "no-slakt-godkjent-til-folkemat-per-ar_NO.xlsx",
           "size": 9008
+        }
+      }
+    },
+    {
+      "id": "no-storste-grunneiere-etter-areal",
+      "name": "Norges største grunneiere etter areal",
+      "category": "agriculture",
+      "record_count": 46,
+      "columns": [
+        "rank",
+        "landowner",
+        "postal_location",
+        "area_km2"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Liste_over_Norges_st%C3%B8rste_grunneiere",
+      "updated": "2026-12",
+      "size": 8070,
+      "files": {
+        "csv": {
+          "name": "no-storste-grunneiere-etter-areal_NO.csv",
+          "size": 2282
+        },
+        "xlsx": {
+          "name": "no-storste-grunneiere-etter-areal_NO.xlsx",
+          "size": 8833
         }
       }
     },

@@ -1,0 +1,322 @@
+{
+  "id": "no-storste-grunneiere-etter-areal",
+  "name": "Norges største grunneiere etter areal",
+  "title": "Norges største grunneiere etter areal",
+  "description": "Oversikt over de største grunneierne i Norge, med beliggenhet og areal i kvadratkilometer.",
+  "category": "agriculture",
+  "source": "https://no.wikipedia.org/wiki/Liste_over_Norges_st%C3%B8rste_grunneiere",
+  "source_url": "https://no.wikipedia.org/wiki/Liste_over_Norges_st%C3%B8rste_grunneiere",
+  "updated": "2026-12",
+  "record_count": 46,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "landowner",
+      "label": "Landowner",
+      "type": "string"
+    },
+    {
+      "key": "postal_location",
+      "label": "Postal Location",
+      "type": "string"
+    },
+    {
+      "key": "area_km2",
+      "label": "Area Km2",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": "1",
+      "landowner": "Statskog SF",
+      "postal_location": "7801 Namsos",
+      "area_km2": "60 000"
+    },
+    {
+      "rank": "2",
+      "landowner": "Finnmarkseiendommen Finnmárkkuopmodat",
+      "postal_location": "9700 Lakselv",
+      "area_km2": "46 000"
+    },
+    {
+      "rank": "3",
+      "landowner": "Skjåk Almenning",
+      "postal_location": "2690 Skjåk",
+      "area_km2": "2 000"
+    },
+    {
+      "rank": "4",
+      "landowner": "Forsvarsbygg",
+      "postal_location": "0103 Oslo",
+      "area_km2": "1 692"
+    },
+    {
+      "rank": "5",
+      "landowner": "Oppdal Bygdealmenning",
+      "postal_location": "7340 Oppdal",
+      "area_km2": "1 161"
+    },
+    {
+      "rank": "6",
+      "landowner": "AS Værdalsbruket",
+      "postal_location": "7660 Vuku",
+      "area_km2": "900"
+    },
+    {
+      "rank": "7",
+      "landowner": "Allstad AS, tidligere Opplysningsvesenets fond",
+      "postal_location": "0105 Oslo",
+      "area_km2": "899"
+    },
+    {
+      "rank": "8",
+      "landowner": "Ulvig Kiær AS",
+      "postal_location": "7870 Grong",
+      "area_km2": "700"
+    },
+    {
+      "rank": "9",
+      "landowner": "Plahtes Eiendommer",
+      "postal_location": "7980 Terråk",
+      "area_km2": "670"
+    },
+    {
+      "rank": "10",
+      "landowner": "Namdal Bruk AS",
+      "postal_location": "7892 Trones",
+      "area_km2": "669"
+    },
+    {
+      "rank": "11",
+      "landowner": "Trysil Kommuneskoger KF",
+      "postal_location": "2420 Trysil",
+      "area_km2": "640"
+    },
+    {
+      "rank": "12",
+      "landowner": "Treschow-Fritzøe AS",
+      "postal_location": "3255 Larvik",
+      "area_km2": "615"
+    },
+    {
+      "rank": "13",
+      "landowner": "Firma Albert Collett ANS",
+      "postal_location": "7822 Bangsund",
+      "area_km2": "570"
+    },
+    {
+      "rank": "14",
+      "landowner": "Løvenskiold–Vækerø AS",
+      "postal_location": "0212 Oslo",
+      "area_km2": "433"
+    },
+    {
+      "rank": "15",
+      "landowner": "Thomas Angells Stiftelser",
+      "postal_location": "7013 Trondheim",
+      "area_km2": "400"
+    },
+    {
+      "rank": "16",
+      "landowner": "Mathiesen Eidsvold Værk ANS",
+      "postal_location": "2091 Hurdal",
+      "area_km2": "350"
+    },
+    {
+      "rank": "17",
+      "landowner": "Maarfjell Sameige",
+      "postal_location": "3656 Atrå",
+      "area_km2": "340"
+    },
+    {
+      "rank": "18",
+      "landowner": "Løvenskiold-Fossum",
+      "postal_location": "3701 Skien",
+      "area_km2": "330"
+    },
+    {
+      "rank": "19",
+      "landowner": "Mathiesen-Atna AS",
+      "postal_location": "2476 Atna",
+      "area_km2": "330"
+    },
+    {
+      "rank": "20",
+      "landowner": "Espedalen Bygdealmenning",
+      "postal_location": "2640 Vinstra",
+      "area_km2": "251"
+    },
+    {
+      "rank": "21",
+      "landowner": "Pihl AS",
+      "postal_location": "2610 Mesnali",
+      "area_km2": "250"
+    },
+    {
+      "rank": "22",
+      "landowner": "Romedal Almenning",
+      "postal_location": "2330 Vallset",
+      "area_km2": "245"
+    },
+    {
+      "rank": "23",
+      "landowner": "Cappelen Holding AS",
+      "postal_location": "3831 Ulefoss",
+      "area_km2": "227"
+    },
+    {
+      "rank": "24",
+      "landowner": "Stangeskovene AS",
+      "postal_location": "1930 Aurskog",
+      "area_km2": "226"
+    },
+    {
+      "rank": "25",
+      "landowner": "Kiær Mykleby",
+      "postal_location": "2480 Koppang",
+      "area_km2": "225"
+    },
+    {
+      "rank": "26",
+      "landowner": "Løiten Almenning",
+      "postal_location": "2340 Løten",
+      "area_km2": "225"
+    },
+    {
+      "rank": "27",
+      "landowner": "Vang Almenning",
+      "postal_location": "2340 Løten",
+      "area_km2": "220"
+    },
+    {
+      "rank": "28",
+      "landowner": "Steinkjer Kommuneskoger-Ogndalsbruket KF",
+      "postal_location": "7729 Steinkjer",
+      "area_km2": "218"
+    },
+    {
+      "rank": "29",
+      "landowner": "Opdal Renkompani DA",
+      "postal_location": "3632 Uvdal",
+      "area_km2": "206"
+    },
+    {
+      "rank": "30",
+      "landowner": "KF Stor-Elvdal Kommuneskoger",
+      "postal_location": "2480 Koppang",
+      "area_km2": "200"
+    },
+    {
+      "rank": "31",
+      "landowner": "Gran Almenning",
+      "postal_location": "2750 Gran",
+      "area_km2": "194"
+    },
+    {
+      "rank": "32",
+      "landowner": "AS Kistefos Træsliberi",
+      "postal_location": "2882 Dokka",
+      "area_km2": "166"
+    },
+    {
+      "rank": "33",
+      "landowner": "Oslo kommune Bymiljøetaten",
+      "postal_location": "0663 Oslo",
+      "area_km2": "166"
+    },
+    {
+      "rank": "34",
+      "landowner": "Simadal Sameige",
+      "postal_location": "5554 Valevåg",
+      "area_km2": "150"
+    },
+    {
+      "rank": "35",
+      "landowner": "IS Laagefjeld Sameie",
+      "postal_location": "3864 Rauland",
+      "area_km2": "146"
+    },
+    {
+      "rank": "36",
+      "landowner": "Brandbu og Tingelstad Almenning",
+      "postal_location": "2770 Jaren",
+      "area_km2": "140"
+    },
+    {
+      "rank": "37",
+      "landowner": "Aall Ulefos",
+      "postal_location": "3830 Ulefoss",
+      "area_km2": "130"
+    },
+    {
+      "rank": "38",
+      "landowner": "Halne Sameige",
+      "postal_location": "3580 Geilo",
+      "area_km2": "127"
+    },
+    {
+      "rank": "39",
+      "landowner": "Buskerud Landbruksselskap",
+      "postal_location": "3007 Drammen",
+      "area_km2": "125"
+    },
+    {
+      "rank": "40",
+      "landowner": "Stange Almenning",
+      "postal_location": "2330 Vallset",
+      "area_km2": "125"
+    },
+    {
+      "rank": "41",
+      "landowner": "Trysilfjell Utmarkslag",
+      "postal_location": "2420 Trysil",
+      "area_km2": "120"
+    },
+    {
+      "rank": "42",
+      "landowner": "Statkraft AS",
+      "postal_location": "0283 Oslo",
+      "area_km2": "120"
+    },
+    {
+      "rank": "43",
+      "landowner": "Furnes Almenning",
+      "postal_location": "2380 Brumunddal",
+      "area_km2": "116"
+    },
+    {
+      "rank": "44",
+      "landowner": "Kasa og Strand sameige",
+      "postal_location": "2977 Øye",
+      "area_km2": "114"
+    },
+    {
+      "rank": "45",
+      "landowner": "Leksvik Bygdeallmenning",
+      "postal_location": "7120 Leksvik",
+      "area_km2": "111"
+    },
+    {
+      "rank": "46",
+      "landowner": "Åse-Vøllestad Skogen AS",
+      "postal_location": "3750 Drangedal",
+      "area_km2": "106"
+    }
+  ],
+  "meta": {
+    "title": "Norges største grunneiere etter areal - Free Download",
+    "description": "Oversikt over de største grunneierne i Norge, med beliggenhet og areal i kvadratkilometer. Contains 46 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Norges største grunneiere etter areal | ListBase",
+    "seo_description": "Download Norges største grunneiere etter areal — 46 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 46 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Liste_over_Norges_st%C3%B8rste_grunneiere"
+    ]
+  }
+}
