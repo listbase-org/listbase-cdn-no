@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-29T02:23:48.038Z",
-  "total_datasets": 608,
-  "total_records": 1218552,
+  "generated": "2026-12-29T02:23:57.239Z",
+  "total_datasets": 609,
+  "total_records": 1218619,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -16086,6 +16086,33 @@
         "xlsx": {
           "name": "no-hurtigruten-anlopshavner-nordgaende_NO.xlsx",
           "size": 8874
+        }
+      }
+    },
+    {
+      "id": "no-kongeparken-attraksjoner",
+      "name": "Attraksjoner i Kongeparken",
+      "category": "tourism",
+      "record_count": 67,
+      "columns": [
+        "opened",
+        "attraction",
+        "type",
+        "height_limit",
+        "status",
+        "manufacturer"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Kongeparken",
+      "updated": "2026-12",
+      "size": 19199,
+      "files": {
+        "csv": {
+          "name": "no-kongeparken-attraksjoner_NO.csv",
+          "size": 8999
+        },
+        "xlsx": {
+          "name": "no-kongeparken-attraksjoner_NO.xlsx",
+          "size": 11877
         }
       }
     },

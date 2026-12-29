@@ -1,0 +1,592 @@
+{
+  "id": "no-kongeparken-attraksjoner",
+  "name": "Attraksjoner i Kongeparken",
+  "title": "Attraksjoner i Kongeparken",
+  "description": "Nåværende og tidligere attraksjoner i fornøyelsesparken Kongeparken i Ålgård, med åpningsår, type, høydegrense og status.",
+  "category": "tourism",
+  "source": "https://no.wikipedia.org/wiki/Kongeparken",
+  "source_url": "https://no.wikipedia.org/wiki/Kongeparken",
+  "updated": "2026-12",
+  "record_count": 67,
+  "columns": [
+    {
+      "key": "opened",
+      "label": "Opened",
+      "type": "number"
+    },
+    {
+      "key": "attraction",
+      "label": "Attraction",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "height_limit",
+      "label": "Height Limit",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "manufacturer",
+      "label": "Manufacturer",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "opened": "1986",
+      "attraction": "Ormen Lange",
+      "type": "Bobbane i stål",
+      "height_limit": "140 cm (90 cm m/voksen)",
+      "status": "Fornyet i 2007",
+      "manufacturer": "Bobbanen Ormen Lange er 984 meter lang."
+    },
+    {
+      "opened": "1986",
+      "attraction": "Gulliver",
+      "type": "Klatrepark",
+      "height_limit": "Ingen begrensninger",
+      "status": "Solgt på auksjon i 2013",
+      "manufacturer": "En klatrepark formet som kjempen Gulliver. Hodet er anslått til å veie 1,8 tonn."
+    },
+    {
+      "opened": "1986",
+      "attraction": "Gullgraverrenna",
+      "type": "Aktivitet for barn",
+      "height_limit": "Ingen begrensninger",
+      "status": "Sto tidligere i Westernbyen, nå er den oppe på Jærgården.",
+      "manufacturer": "Gullgraver-kar med den lokale brønnen som vannkilde."
+    },
+    {
+      "opened": "1986",
+      "attraction": "Kapteinskolen",
+      "type": "Motordrevne båter",
+      "height_limit": "140 cm (90 cm m/voksen)",
+      "status": "I bruk, fornyet 2016 med elektrisk motor",
+      "manufacturer": "Motordrevne båter som barna sitter oppi og kan kjøre selv."
+    },
+    {
+      "opened": "Før 1997",
+      "attraction": "Plogen",
+      "type": "Radiobiler",
+      "height_limit": "130 cm (90 cm m/voksen)",
+      "status": "Solgt til Sverige i 2011",
+      "manufacturer": "Tradisjonelle radiobiler"
+    },
+    {
+      "opened": "Før 1997",
+      "attraction": "Skytterkongen",
+      "type": "Spill",
+      "height_limit": "Ingen begrensninger",
+      "status": "Fornyet 2010",
+      "manufacturer": "Et skytespill tematisert rundt gamledager."
+    },
+    {
+      "opened": "Før 1997",
+      "attraction": "Zyklon",
+      "type": "Berg-og-dal-bane",
+      "height_limit": "",
+      "status": "Tatt bort, solgt til Frankrike",
+      "manufacturer": "En transportabel berg-og-dal-bane"
+    },
+    {
+      "opened": "Før 1997",
+      "attraction": "Dyrene i Afrika",
+      "type": "Karusell",
+      "height_limit": "Ingen begrensninger",
+      "status": "I bruk",
+      "manufacturer": "Snurrende dyr og kjøretøy i ulike farger."
+    },
+    {
+      "opened": "Før 1997",
+      "attraction": "Gravemaskinene",
+      "type": "Minigravemaskiner",
+      "height_limit": "Ingen begrensninger",
+      "status": "I bruk, fornyet i 2011",
+      "manufacturer": "Miniatyr-gravemaskiner."
+    },
+    {
+      "opened": "1997",
+      "attraction": "Grizzly",
+      "type": "Berg-og-dal-bane, model ZL42",
+      "height_limit": "",
+      "status": "Tatt bort i 1999",
+      "manufacturer": "En transportabel berg-og-dal-bane med loop."
+    },
+    {
+      "opened": "1997",
+      "attraction": "Kakaokoppene",
+      "type": "Karusell",
+      "height_limit": "Ingen begrensninger",
+      "status": "I bruk",
+      "manufacturer": "Snurrende kakaokopper."
+    },
+    {
+      "opened": "1997",
+      "attraction": "Brumletoget",
+      "type": "Togbane",
+      "height_limit": "Ingen begrensninger",
+      "status": "I bruk",
+      "manufacturer": "Et lite tog med vogner barna kan sitte i. Dette var den første attraksjonen familien Lund kjøpte inn til Kongeparken i 1997."
+    },
+    {
+      "opened": "1997",
+      "attraction": "Bjørneløypa",
+      "type": "Gocart bane",
+      "height_limit": "90 cm, max 140 cm",
+      "status": "I bruk",
+      "manufacturer": "En bilbane der barna får prøve seg som sjåfører."
+    },
+    {
+      "opened": "1997",
+      "attraction": "Humla",
+      "type": "Karusell",
+      "height_limit": "120 cm",
+      "status": "I bruk",
+      "manufacturer": "Norges største karusell, flyttet fra Alton Towers."
+    },
+    {
+      "opened": "1997",
+      "attraction": "Marihøna",
+      "type": "Karusell",
+      "height_limit": "Ingen begrensninger",
+      "status": "Tatt bort 2018",
+      "manufacturer": "Marihøne-karusell for barn og voksne."
+    },
+    {
+      "opened": "1997",
+      "attraction": "Ballongen",
+      "type": "Karusell",
+      "height_limit": "Ingen begrensninger",
+      "status": "Solgt til Lunds tivoli 2011",
+      "manufacturer": "Barnekarusell med fargerike ballonger."
+    },
+    {
+      "opened": "1998",
+      "attraction": "Freia Sjokoladefabrikk",
+      "type": "Interaktivt show",
+      "height_limit": "90 cm, max 12 år",
+      "status": "I bruk, show gjennom hele dagen i Kongeparkens åpningstid",
+      "manufacturer": "En liten sjokoladefabrikk."
+    },
+    {
+      "opened": "1998",
+      "attraction": "Svalbard Ekspressen",
+      "type": "Berg-og-dal-bane",
+      "height_limit": "90 cm",
+      "status": "I bruk",
+      "manufacturer": "Den første tematiserte berg-og-dal-banen i Norge."
+    },
+    {
+      "opened": "1999",
+      "attraction": "Berg-og-dal-bane",
+      "type": "Zyklon",
+      "height_limit": "",
+      "status": "Tatt bort i 2001",
+      "manufacturer": "En transportabel berg-og-dal-bane"
+    },
+    {
+      "opened": "2000",
+      "attraction": "Bamsebotell",
+      "type": "Hotell for Bamser",
+      "height_limit": "Ingen begrensninger",
+      "status": "I bruk",
+      "manufacturer": "Et hotell for bamser."
+    },
+    {
+      "opened": "2001",
+      "attraction": "Grizzly 2",
+      "type": "Zyklon ZL 42",
+      "height_limit": "",
+      "status": "Tatt bort i 2003",
+      "manufacturer": "En transportabel berg-og-dal-bane med loop"
+    },
+    {
+      "opened": "2001",
+      "attraction": "Kongeraften",
+      "type": "Vannsklie",
+      "height_limit": "130 cm, 90 cm m/voksen, max 110 kg",
+      "status": "I bruk",
+      "manufacturer": "Vannsklie hvor gjestene kan sitte to og to i gummibåter"
+    },
+    {
+      "opened": "2002",
+      "attraction": "MegaSplash",
+      "type": "Hoppe-båt",
+      "height_limit": "140 cm",
+      "status": "I bruk",
+      "manufacturer": "Båt som slynges ut og «hopper» ut i vannet"
+    },
+    {
+      "opened": "2002",
+      "attraction": "Stjerneskudd",
+      "type": "Fritt fall bungy",
+      "height_limit": "",
+      "status": "Kun innleid for sesongen 2002",
+      "manufacturer": "Kule med plass til to, som spennes mellom to strikk og slippes i fritt fall."
+    },
+    {
+      "opened": "2002",
+      "attraction": "BrumleBand",
+      "type": "Bamseshow",
+      "height_limit": "Ingen begrensninger",
+      "status": "Tatt bort 2019",
+      "manufacturer": "Bamseshow for de minste."
+    },
+    {
+      "opened": "2003",
+      "attraction": "Fabeldyrene",
+      "type": "Karusell",
+      "height_limit": "90 cm, max 12år",
+      "status": "Tatt bort i 2013",
+      "manufacturer": "Laget av kunsteren Oscar Wiese til Verdensutstillingen i Sveits i 2003"
+    },
+    {
+      "opened": "2003",
+      "attraction": "Svanesjøen",
+      "type": "Trøbåter formet som svaner",
+      "height_limit": "",
+      "status": "Tatt bort i 2007",
+      "manufacturer": "Svanebåter; gjestene kunne sitte i båtene og ved å bruke beina på pedalene kunne de bevege seg rundt i innsjøen."
+    },
+    {
+      "opened": "2003",
+      "attraction": "Luftskipet",
+      "type": "Karusell",
+      "height_limit": "90 cm",
+      "status": "Tatt bort i 2025",
+      "manufacturer": "Norges høyeste karusell, går 32 meter opp i været."
+    },
+    {
+      "opened": "2004",
+      "attraction": "Helspinn",
+      "type": "Karusell",
+      "height_limit": "90 cm",
+      "status": "I bruk",
+      "manufacturer": "Kakaokopper som går rundt."
+    },
+    {
+      "opened": "2004",
+      "attraction": "Fotolabben",
+      "type": "Gratis utleie av 3D-kamera",
+      "height_limit": "Ingen begrensninger",
+      "status": "Ikke aktivt",
+      "manufacturer": "Gratis utlån av 3D-kamera."
+    },
+    {
+      "opened": "2004",
+      "attraction": "Lag en venn",
+      "type": "Lag din egen bamse",
+      "height_limit": "Ingen begrensninger",
+      "status": "I bruk",
+      "manufacturer": "Barn kan konstruere kosedyr."
+    },
+    {
+      "opened": "2005",
+      "attraction": "Storm",
+      "type": "Tilt a whirl ride",
+      "height_limit": "120 cm, 90 cm m/voksen",
+      "status": "I bruk",
+      "manufacturer": "Snurrende skjell plassert i vannet, tematisert rundt Kaptein Storms synkende skip."
+    },
+    {
+      "opened": "2005",
+      "attraction": "Redningssentralen",
+      "type": "Taubane",
+      "height_limit": "125 cm, max 100 kg.",
+      "status": "I bruk",
+      "manufacturer": "Taubane med huske."
+    },
+    {
+      "opened": "2005",
+      "attraction": "Borte Vekk",
+      "type": "Klatrestativ",
+      "height_limit": "Ingen begrensninger",
+      "status": "I bruk",
+      "manufacturer": "Klatrestativ og lekeplass for barna inne i Fugleburet, under Høydeskrekk."
+    },
+    {
+      "opened": "2006",
+      "attraction": "Nordavinden",
+      "type": "Gravitron-Starship",
+      "height_limit": "125 cm",
+      "status": "Fjernet i 2020",
+      "manufacturer": "Tematisert rundt Eventyret om gutten som gikk til Nordavinden for å få igjen melet sitt.."
+    },
+    {
+      "opened": "2007",
+      "attraction": "Høydeskrekk",
+      "type": "Klatreløype",
+      "height_limit": "130 cm, max 100 kg",
+      "status": "Ikke i bruk",
+      "manufacturer": "Klatreløype opp til 13 meter over bakken. Man blir sikret av spesial opplært personell"
+    },
+    {
+      "opened": "2007",
+      "attraction": "Redningsskøyta",
+      "type": "Karusell",
+      "height_limit": "130 cm, 100 cm m/voksen",
+      "status": "Fjernet i 2026",
+      "manufacturer": "Tematisert karusell, plass til 2, passasjeren kan selv styre båten mens karusellen går rundt."
+    },
+    {
+      "opened": "2008",
+      "attraction": "Bukkerittet",
+      "type": "En såkalt Spinning Mouse, berg-og-dal-bane med roterende gondoler.",
+      "height_limit": "120 cm",
+      "status": "I bruk",
+      "manufacturer": "Tematisert berg-og-dal-bane med snurrende gondoler."
+    },
+    {
+      "opened": "2008",
+      "attraction": "Bamsehulene",
+      "type": "Lekehuler for barn",
+      "height_limit": "Ingen begrensninger",
+      "status": "Fjernet i 2015, grunnet utbygging av Gråtassland",
+      "manufacturer": "Først lansert under navnet Growing Up Green i 2008 i forbindelse med Stavanger som Europas kulturhovedstad 2008."
+    },
+    {
+      "opened": "2009",
+      "attraction": "Vepsen",
+      "type": "Boomerang, original Frisbee (ride), Pendulum ride",
+      "height_limit": "130 cm",
+      "status": "Fjernet i 2017 og erstattet av «Ambolten»",
+      "manufacturer": "En pendel-attraksjon der både gondol og pendel går rundt, 360 graders rotasjon, 15 meter over bakken, 3,5G."
+    },
+    {
+      "opened": "2009",
+      "attraction": "Lorta-Lars",
+      "type": "Animert person som forteller på lokal dialekt.",
+      "height_limit": "Ingen begrensninger",
+      "status": "I bruk",
+      "manufacturer": ""
+    },
+    {
+      "opened": "2010",
+      "attraction": "Tiltetårnet",
+      "type": "Tiltetårn",
+      "height_limit": "125 cm, 110 cm m/voksne",
+      "status": "I bruk",
+      "manufacturer": "Tiltetårn"
+    },
+    {
+      "opened": "2010",
+      "attraction": "Sverd i Sten",
+      "type": "Interaktivt show, ute. Kun én gang daglig",
+      "height_limit": "Ingen begrensninger",
+      "status": "Tatt bort",
+      "manufacturer": ""
+    },
+    {
+      "opened": "2010",
+      "attraction": "Kongen på haugen",
+      "type": "Klatrefjell, vulkan",
+      "height_limit": "Ingen begrensninger",
+      "status": "I bruk",
+      "manufacturer": "Klatrefjell bygget over restauranten Den glade rustning."
+    },
+    {
+      "opened": "2011",
+      "attraction": "Barnas Brannstasjon",
+      "type": "Interaktivt show",
+      "height_limit": "90 cm, max 12 år",
+      "status": "I bruk",
+      "manufacturer": "Interaktivt show hvor barna lærer brannsikkerhet i hjemmet."
+    },
+    {
+      "opened": "2011",
+      "attraction": "Bamsespinn",
+      "type": "Karusell",
+      "height_limit": "Ingen begrensninger",
+      "status": "Tatt bort 2017",
+      "manufacturer": "Originalnavn: The Bear Affair, spinnende, gigantiske bjørner."
+    },
+    {
+      "opened": "2011",
+      "attraction": "Brannbåtene",
+      "type": "Fjernstyrte båter",
+      "height_limit": "Ingen begrensninger",
+      "status": "Tatt bort",
+      "manufacturer": "Tematiserte brannbåter, fjernstyrte, lansert sammen med Barnas brannstasjon i 2011."
+    },
+    {
+      "opened": "2011",
+      "attraction": "Bilbanen",
+      "type": "Radiobiler",
+      "height_limit": "130 cm, 90 cm m/voksen",
+      "status": "Erstattet Plogen i 2011",
+      "manufacturer": "Tematiserte radiobiler, designet spesielt for Kongeparken."
+    },
+    {
+      "opened": "2012",
+      "attraction": "Spinnvidle",
+      "type": "Swing ride",
+      "height_limit": "120 cm, 100 cm m/voksen",
+      "status": "I bruk",
+      "manufacturer": "Swing ride med doble seter"
+    },
+    {
+      "opened": "2013",
+      "attraction": "Fossen",
+      "type": "Log flume (ride)",
+      "height_limit": "140 cm, 90 cm m/voksen",
+      "status": "I bruk",
+      "manufacturer": "Fire minutter lang berg-og-dal-banetur."
+    },
+    {
+      "opened": "2014",
+      "attraction": "Goggens traktorbane",
+      "type": "(Extended tractor drive)",
+      "height_limit": "Ingen høydegrense",
+      "status": "I bruk",
+      "manufacturer": "Fem minutter lang traktorbane der man kjører gjennom universet fra Gråtasshistorien."
+    },
+    {
+      "opened": "2014",
+      "attraction": "Møt Gråtass",
+      "type": "(Meet and Greet)",
+      "height_limit": "Ingen høydegrense",
+      "status": "I bruk",
+      "manufacturer": ""
+    },
+    {
+      "opened": "2014",
+      "attraction": "Klatretraktoren",
+      "type": "(Climbing frame)",
+      "height_limit": "Ingen høydegrense",
+      "status": "Tatt bort 2022",
+      "manufacturer": "En klatre-traktor utformet som en moderne Massey Ferguson-traktor. Del av Gråtassland"
+    },
+    {
+      "opened": "2015",
+      "attraction": "Kornklyveren",
+      "type": "Klatrestativ",
+      "height_limit": "Ingen høydegrense",
+      "status": "I bruk",
+      "manufacturer": "Et klatrestativ utformet som en kornklyver fra Massey Ferguson. Del av Gråtassland."
+    },
+    {
+      "opened": "2015",
+      "attraction": "Tråtraktorene",
+      "type": "Leketraktorer",
+      "height_limit": "Ingen høydegrense",
+      "status": "I bruk",
+      "manufacturer": "Leketraktorer for de minste. Er en del av Gråtassland."
+    },
+    {
+      "opened": "2015",
+      "attraction": "Turboknallerten",
+      "type": "Interaktiv karusell",
+      "height_limit": "130 cm, 90 cm m/voksen",
+      "status": "I bruk",
+      "manufacturer": "Karusell med vogner formet som motosykler med sidevogn. Passasjerene styrer selv hvor høyt vognene løftes fra bakken. Del av Gråtassland."
+    },
+    {
+      "opened": "2015",
+      "attraction": "Stoms Skjulte Skatt",
+      "type": "Show",
+      "height_limit": "Ingen begrensninger",
+      "status": "Ikke i bruk",
+      "manufacturer": "Et interaktivt show hvor barna kan bli med sjøfarere Oda og Tor på jakten etter Storms Skjulte Skatt."
+    },
+    {
+      "opened": "2016",
+      "attraction": "Ørnen",
+      "type": "Karusell",
+      "height_limit": "140 cm, 122 cm m/voksen",
+      "status": "Fjernet før 2018-sesongen.",
+      "manufacturer": "Karusell som snurrer opptil 70 km/t 80meter oppe i luften."
+    },
+    {
+      "opened": "2017",
+      "attraction": "Vann-Vittig",
+      "type": "Vannlek",
+      "height_limit": "Ingen høydegrense",
+      "status": "I bruk",
+      "manufacturer": "Vannlek, åpent i høysesongen (sommerferien)"
+    },
+    {
+      "opened": "2017",
+      "attraction": "Ambolten",
+      "type": "Karusell",
+      "height_limit": "",
+      "status": "I bruk",
+      "manufacturer": ""
+    },
+    {
+      "opened": "2018",
+      "attraction": "Høydeskrekk, Skrekk og Gru, Hopp og sprett",
+      "type": "Zipline og klatreløype",
+      "height_limit": "140 cm",
+      "status": "Ikke i bruk",
+      "manufacturer": ""
+    },
+    {
+      "opened": "2019",
+      "attraction": "Stupet",
+      "type": "Drop-tårn",
+      "height_limit": "140 cm",
+      "status": "I bruk",
+      "manufacturer": "Norges høyeste drop-tårn"
+    },
+    {
+      "opened": "2019",
+      "attraction": "Jakten på de Magiske Gulrøttene",
+      "type": "Juleshow",
+      "height_limit": "Ingen begrensninger",
+      "status": "Ikke aktivt",
+      "manufacturer": "Møt Julenissens reinsdyr Bella og Nils"
+    },
+    {
+      "opened": "2020",
+      "attraction": "Barnas Bank",
+      "type": "Opplevelse",
+      "height_limit": "Ingen høydegrense",
+      "status": "I bruk",
+      "manufacturer": ""
+    },
+    {
+      "opened": "2023",
+      "attraction": "Raset",
+      "type": "Karusell",
+      "height_limit": "122cm",
+      "status": "I bruk",
+      "manufacturer": "Skinnegående roterende plattform med individuelle seter. Disk'o"
+    },
+    {
+      "opened": "2025",
+      "attraction": "Brumle og Naffens Trafikkskole",
+      "type": "Kjøreskole",
+      "height_limit": "100 cm (max 150 cm og 50 kg)",
+      "status": "I bruk",
+      "manufacturer": "Kjøreskole for de minste - her kan barna få opplæring i trafikkreglene før de får kjøre en bil rundt i Brumleby."
+    },
+    {
+      "opened": "2026",
+      "attraction": "Galopp",
+      "type": "Karusell",
+      "height_limit": "Barn under 105 cm må kjøre med en voksen",
+      "status": "I bruk",
+      "manufacturer": "En nostalgisk karusell med elementer fra historien til Kongeparken, plassert sentralt i hjertet av Kongeparken"
+    }
+  ],
+  "meta": {
+    "title": "Attraksjoner i Kongeparken - Free Download",
+    "description": "Nåværende og tidligere attraksjoner i fornøyelsesparken Kongeparken i Ålgård, med åpningsår, type, høydegrense og status. Contains 67 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Attraksjoner i Kongeparken | ListBase",
+    "seo_description": "Download Attraksjoner i Kongeparken — 67 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 67 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Kongeparken"
+    ]
+  }
+}
