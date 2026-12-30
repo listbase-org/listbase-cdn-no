@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-30T02:19:54.948Z",
-  "total_datasets": 611,
-  "total_records": 1218652,
+  "generated": "2026-12-30T02:20:07.037Z",
+  "total_datasets": 612,
+  "total_records": 1218660,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -14500,6 +14500,29 @@
         "xlsx": {
           "name": "no-grunnstoffer_NO.xlsx",
           "size": 10646
+        }
+      }
+    },
+    {
+      "id": "no-norske-vitenskapsakademier",
+      "name": "Norske vitenskapsakademier",
+      "category": "science",
+      "record_count": 8,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Kategori%3ANorske_vitenskapsakademier",
+      "updated": "2026-12",
+      "size": 3143,
+      "files": {
+        "csv": {
+          "name": "no-norske-vitenskapsakademier_NO.csv",
+          "size": 1474
+        },
+        "xlsx": {
+          "name": "no-norske-vitenskapsakademier_NO.xlsx",
+          "size": 7325
         }
       }
     },
