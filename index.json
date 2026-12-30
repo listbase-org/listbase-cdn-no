@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-29T02:24:59.380Z",
-  "total_datasets": 609,
-  "total_records": 1218619,
+  "generated": "2026-12-30T02:19:43.039Z",
+  "total_datasets": 610,
+  "total_records": 1218634,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "time",
@@ -15545,6 +15545,29 @@
         "xlsx": {
           "name": "no-nedetid-mobilnettet_NO.xlsx",
           "size": 7830
+        }
+      }
+    },
+    {
+      "id": "no-norske-standarder",
+      "name": "Norske standarder og standardiseringsordninger",
+      "category": "tech",
+      "record_count": 15,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Kategori%3ANorske_standarder",
+      "updated": "2026-12",
+      "size": 5554,
+      "files": {
+        "csv": {
+          "name": "no-norske-standarder_NO.csv",
+          "size": 3407
+        },
+        "xlsx": {
+          "name": "no-norske-standarder_NO.xlsx",
+          "size": 8280
         }
       }
     },
