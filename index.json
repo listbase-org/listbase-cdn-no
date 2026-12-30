@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-30T02:19:43.039Z",
-  "total_datasets": 610,
-  "total_records": 1218634,
+  "generated": "2026-12-30T02:19:54.948Z",
+  "total_datasets": 611,
+  "total_records": 1218652,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -15865,6 +15865,29 @@
         "xlsx": {
           "name": "no-offisielle-flaggdager_NO.xlsx",
           "size": 7357
+        }
+      }
+    },
+    {
+      "id": "no-perioder-i-norges-historie",
+      "name": "Perioder og epoker i Norges historie",
+      "category": "time",
+      "record_count": 18,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Kategori%3ANorges_historie_etter_periode",
+      "updated": "2026-12",
+      "size": 7306,
+      "files": {
+        "csv": {
+          "name": "no-perioder-i-norges-historie_NO.csv",
+          "size": 5037
+        },
+        "xlsx": {
+          "name": "no-perioder-i-norges-historie_NO.xlsx",
+          "size": 8999
         }
       }
     },
