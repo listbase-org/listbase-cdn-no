@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-30T02:20:07.037Z",
-  "total_datasets": 612,
-  "total_records": 1218660,
+  "generated": "2026-12-31T02:15:42.032Z",
+  "total_datasets": 613,
+  "total_records": 1218681,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -6711,6 +6711,29 @@
         "xlsx": {
           "name": "no-latinske-uttrykk_NO.xlsx",
           "size": 9455
+        }
+      }
+    },
+    {
+      "id": "no-norske-dialekter",
+      "name": "Norske dialekter og språkvarianter",
+      "category": "language",
+      "record_count": 21,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Kategori%3ANorske_dialekter",
+      "updated": "2026-12",
+      "size": 3291,
+      "files": {
+        "csv": {
+          "name": "no-norske-dialekter_NO.csv",
+          "size": 957
+        },
+        "xlsx": {
+          "name": "no-norske-dialekter_NO.xlsx",
+          "size": 7364
         }
       }
     },
