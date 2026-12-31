@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-31T02:15:54.507Z",
-  "total_datasets": 614,
-  "total_records": 1218704,
+  "generated": "2026-12-31T02:16:06.233Z",
+  "total_datasets": 615,
+  "total_records": 1219514,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -7454,6 +7454,33 @@
         "xlsx": {
           "name": "no-norge-i-eurovision_NO.xlsx",
           "size": 10577
+        }
+      }
+    },
+    {
+      "id": "no-norske-albumklassikere",
+      "name": "Norske albumklassikere på CD og LP",
+      "category": "music",
+      "record_count": 810,
+      "columns": [
+        "catalog_number",
+        "artist",
+        "album",
+        "original_release_year",
+        "reissue_year",
+        "format"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Norske_albumklassikere",
+      "updated": "2026-12",
+      "size": 167973,
+      "files": {
+        "csv": {
+          "name": "no-norske-albumklassikere_NO.csv",
+          "size": 51299
+        },
+        "xlsx": {
+          "name": "no-norske-albumklassikere_NO.xlsx",
+          "size": 43958
         }
       }
     },

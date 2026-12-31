@@ -1,0 +1,6536 @@
+{
+  "id": "no-norske-albumklassikere",
+  "name": "Norske albumklassikere på CD og LP",
+  "title": "Norske albumklassikere på CD og LP",
+  "description": "Utgivelser i serien Norske albumklassikere på CD og LP, med artist, albumtittel og utgivelsesår.",
+  "category": "music",
+  "source": "https://no.wikipedia.org/wiki/Norske_albumklassikere",
+  "source_url": "https://no.wikipedia.org/wiki/Norske_albumklassikere",
+  "updated": "2026-12",
+  "record_count": 810,
+  "columns": [
+    {
+      "key": "catalog_number",
+      "label": "Catalog Number",
+      "type": "string"
+    },
+    {
+      "key": "artist",
+      "label": "Artist",
+      "type": "string"
+    },
+    {
+      "key": "album",
+      "label": "Album",
+      "type": "string"
+    },
+    {
+      "key": "original_release_year",
+      "label": "Original Release Year",
+      "type": "number"
+    },
+    {
+      "key": "reissue_year",
+      "label": "Reissue Year",
+      "type": "number"
+    },
+    {
+      "key": "format",
+      "label": "Format",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "catalog_number": "NACD001",
+      "artist": "Tom Mathisen",
+      "album": "Det lille som skal til",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD002",
+      "artist": "Ole i'Dole",
+      "album": "Blond og billig",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD003",
+      "artist": "Drama",
+      "album": "Breaking Away",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD004",
+      "artist": "Saft",
+      "album": "Horn",
+      "original_release_year": "1971",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD005",
+      "artist": "The Kids",
+      "album": "Norske jenter",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD006",
+      "artist": "Montasje",
+      "album": "Presence!",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD007",
+      "artist": "Inger Lise Rypdal",
+      "album": "Feeling",
+      "original_release_year": "1975",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD008",
+      "artist": "Moose Loose",
+      "album": "Elgen er løs",
+      "original_release_year": "1974",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD009",
+      "artist": "Kristin Berglund",
+      "album": "Long Distance Love",
+      "original_release_year": "1979",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD010",
+      "artist": "Lars Mjøen",
+      "album": "Singin’ in the Brain",
+      "original_release_year": "1974",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD011",
+      "artist": "Blaupunkt",
+      "album": "Blaupunkt",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD012",
+      "artist": "Prucel",
+      "album": "Easy Pieces",
+      "original_release_year": "1975",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD013",
+      "artist": "Jannicke",
+      "album": "Min stil",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD014",
+      "artist": "Tramteatret",
+      "album": "Deep Sea Thriller …og enda mer",
+      "original_release_year": "1977",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD015",
+      "artist": "Babij Jar",
+      "album": "Stalingrad",
+      "original_release_year": "1986",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD016",
+      "artist": "The Young Lords",
+      "album": "Same Shit – New Wrapping",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD017",
+      "artist": "Kåre Virud",
+      "album": "Vår daglige blues",
+      "original_release_year": "1975",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD018",
+      "artist": "Olav Stedje",
+      "album": "Ta meg med",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD019",
+      "artist": "Creation",
+      "album": "The Real Thing",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD020",
+      "artist": "Trond Ingebretsen og Bjølsen Valsemølle",
+      "album": "Vaterlands bru",
+      "original_release_year": "1985",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD021",
+      "artist": "Road",
+      "album": "This Is Just Rock’n’Roll",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD022",
+      "artist": "Jan Erik Vold og Jan Garbarek",
+      "album": "Hav",
+      "original_release_year": "1971",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD023",
+      "artist": "Veslefrikk",
+      "album": "Veslefrikk",
+      "original_release_year": "1978",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD024",
+      "artist": "Stavangerensemblet",
+      "album": "På bommen",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD025",
+      "artist": "Tobben & Ero",
+      "album": "Gitter og stas",
+      "original_release_year": "1973",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD026",
+      "artist": "The Kids",
+      "album": "Sønner av Norge",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD027",
+      "artist": "The Vanguards",
+      "album": "Hjemme igjen!",
+      "original_release_year": "1966",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD028",
+      "artist": "Folque",
+      "album": "Landet ditt",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD029",
+      "artist": "Viggo Sandvik",
+      "album": "Æille har et syskenbån på Gjøvik",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD030",
+      "artist": "Boastein",
+      "album": "Jeg har min egen luke",
+      "original_release_year": "1977",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD031",
+      "artist": "Stein Ove Berg",
+      "album": "Kommer nå",
+      "original_release_year": "1974",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD032",
+      "artist": "Munch",
+      "album": "Excessive Mobility",
+      "original_release_year": "1990",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD033",
+      "artist": "Bjørn Christiansen",
+      "album": "BC",
+      "original_release_year": "1979",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD034",
+      "artist": "Babij Jar",
+      "album": "The Night Before",
+      "original_release_year": "1985",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD035",
+      "artist": "Sondre Lerche",
+      "album": "Patience",
+      "original_release_year": "2020",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD036",
+      "artist": "Boastein",
+      "album": "Urgata Hurgata",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD037",
+      "artist": "Hole In the Wall",
+      "album": "Hole in the Wall",
+      "original_release_year": "1972",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD038",
+      "artist": "Trond-Viggo Torgersen",
+      "album": "Kua med fletter og juret på tvers",
+      "original_release_year": "1976",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD039",
+      "artist": "Lumbago",
+      "album": "Alt og litt ekstra",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD040",
+      "artist": "Alex",
+      "album": "Alex",
+      "original_release_year": "1977",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD041",
+      "artist": "Neon Night",
+      "album": "Neon Night",
+      "original_release_year": "1987",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD042",
+      "artist": "Egil Monn-Iversen",
+      "album": "Himmel og helvete",
+      "original_release_year": "2016",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD043",
+      "artist": "Heart of Mary",
+      "album": "Greetings From Stuckville",
+      "original_release_year": "1989",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD044",
+      "artist": "Jon Eberson Group",
+      "album": "Polarities",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD045",
+      "artist": "Tramteatret",
+      "album": "Back to the 80’s",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD046",
+      "artist": "Lars",
+      "album": "Livet er for kjipt",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD047",
+      "artist": "Gro Anita Schønn",
+      "album": "Innenfra og ut",
+      "original_release_year": "1979",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD048",
+      "artist": "P*S",
+      "album": "High Fidelity",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD049",
+      "artist": "The Pussycats",
+      "album": "Touch Wood",
+      "original_release_year": "1973",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD050",
+      "artist": "Helge Gaarder",
+      "album": "Eine keine angst musik",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD051",
+      "artist": "Per Bergersen",
+      "album": "PB",
+      "original_release_year": "1990",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD052",
+      "artist": "Gary Holton og Casino Steel",
+      "album": "No. 4",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD053",
+      "artist": "Public Enemies",
+      "album": "From Public Enemies Without Love",
+      "original_release_year": "1966",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD054",
+      "artist": "Act",
+      "album": "September Field",
+      "original_release_year": "1985",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD055",
+      "artist": "Ole i'Dole",
+      "album": "Popaganda!",
+      "original_release_year": "1985",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD056",
+      "artist": "Garden of Delight",
+      "album": "Big Wheels in Emotion",
+      "original_release_year": "1987",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD057",
+      "artist": "New Jordal Swingers",
+      "album": "Hold On!",
+      "original_release_year": "1974",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD058",
+      "artist": "The Young Norwegians",
+      "album": "Music",
+      "original_release_year": "1968",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD059",
+      "artist": "Octopus",
+      "album": "Thærie Wiighen",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD060",
+      "artist": "SNU",
+      "album": "Bill. mrk «Snu»",
+      "original_release_year": "1974",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD061",
+      "artist": "Moose Loose",
+      "album": "Transition",
+      "original_release_year": "1976",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD062",
+      "artist": "Kristin Berglund",
+      "album": "I blåtimen",
+      "original_release_year": "1976",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD063",
+      "artist": "Subway Suck",
+      "album": "Little Red Album",
+      "original_release_year": "1979",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD064",
+      "artist": "Arbeidslaget hass K. Vømmølbakken",
+      "album": "Grovarbeid",
+      "original_release_year": "1976",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD065",
+      "artist": "Blind Date",
+      "album": "Don’t Talk",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD066",
+      "artist": "Hilde Heltberg",
+      "album": "Hilde Heltberg",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD067",
+      "artist": "Pål Thowsen",
+      "album": "Surprise",
+      "original_release_year": "1979",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD068",
+      "artist": "Olav Stedje",
+      "album": "Silje",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD069",
+      "artist": "Rolf Graf",
+      "album": "The Boy Next Door",
+      "original_release_year": "1985",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD070",
+      "artist": "Utopian Fields",
+      "album": "Utopian Fields",
+      "original_release_year": "1989",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD071",
+      "artist": "Anita Hegerland",
+      "album": "All the Way",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD072",
+      "artist": "Program 81",
+      "album": "Prøv å nå fram…",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD073",
+      "artist": "Drama",
+      "album": "High Time",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD074",
+      "artist": "Backstreet Girls",
+      "album": "Don’t Fake It Too Long",
+      "original_release_year": "2008",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD075",
+      "artist": "Saturday Cowboys",
+      "album": "We Like to Watch",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD076",
+      "artist": "Zimmerman",
+      "album": "CD 4",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD077",
+      "artist": "Inger Lise Rypdal",
+      "album": "Just For You",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD078",
+      "artist": "Stengte dører",
+      "album": "Sangen om vår vidunderlige verden",
+      "original_release_year": "1988",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD079",
+      "artist": "Svein Finjarn",
+      "album": "Mustang",
+      "original_release_year": "1977",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD080",
+      "artist": "Åse Kleveland",
+      "album": "Midt på natta",
+      "original_release_year": "1976",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD081",
+      "artist": "Asa",
+      "album": "Brocade",
+      "original_release_year": "1975",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD082",
+      "artist": "E'Olen",
+      "album": "E'Olen",
+      "original_release_year": "1979",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD083",
+      "artist": "Claudia/Big Hand/Casino",
+      "album": "Will the Circle Be Unbroken",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD084",
+      "artist": "Tornerose",
+      "album": "Welcome to the City",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD085",
+      "artist": "Trond-Viggo Torgersen",
+      "album": "Bare barn er barn (Men alle er vi barnebarn)",
+      "original_release_year": "1979",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD086",
+      "artist": "Plann",
+      "album": "Elektra Elektra",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD087",
+      "artist": "Tramteatret",
+      "album": "B-by-livet går sin gang",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD088",
+      "artist": "Torgrim Sollid, Lars Martin Thomassen, Jan Garbarek, Knut Riisnæs, Alf Kjellmann, Erling Aksdal, Bjørn Alterhaug og Ole Jacob Hansen",
+      "album": "Østerdalsmusikk",
+      "original_release_year": "1975",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD089",
+      "artist": "K.M. Myrland",
+      "album": "Isbål",
+      "original_release_year": "1976",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD090",
+      "artist": "Ola Uteligger",
+      "album": "Brølloppet i Kanaan",
+      "original_release_year": "1985",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD091",
+      "artist": "Hole In the Wall",
+      "album": "Rose of Barcelona",
+      "original_release_year": "1978",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD092",
+      "artist": "Famlende Forsøk",
+      "album": "En overraskende måte hvorpå man kan kaste en person over ende",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD093",
+      "artist": "Lars",
+      "album": "Er’u klar?",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD094",
+      "artist": "Folque",
+      "album": "Fredløs",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD095",
+      "artist": "Stein Ove Berg",
+      "album": "Egg",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD096",
+      "artist": "Broadway News",
+      "album": "Banco",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD097",
+      "artist": "PVC",
+      "album": "Emile Berliner",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD098",
+      "artist": "Torry Enghs",
+      "album": "Hippie Hege, en jomfru i nød",
+      "original_release_year": "1970",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD099",
+      "artist": "New Jordal Swingers",
+      "album": "Get It On",
+      "original_release_year": "1976",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD100",
+      "artist": "Axel Gran",
+      "album": "Halvegs uten navn (Bill mrk. diskresjon)",
+      "original_release_year": "1976",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD101",
+      "artist": "TuriStene",
+      "album": "Hard valuta",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD102",
+      "artist": "The Enemies",
+      "album": "The Enemies",
+      "original_release_year": "1967",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD103",
+      "artist": "Chrissy",
+      "album": "Chrissy",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD104",
+      "artist": "Hanne Krogh",
+      "album": "Nærbilde",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD105",
+      "artist": "Bergen Blues Band",
+      "album": "Bergen Blues Band",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD106",
+      "artist": "Theo",
+      "album": "The Good The Bad And The Ugly",
+      "original_release_year": "1988",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD107",
+      "artist": "Tramteatret",
+      "album": "Tramteatret",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD108",
+      "artist": "Jon Eberson Group",
+      "album": "City Visions",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD109",
+      "artist": "Brød & Sirkus",
+      "album": "Far familie flagg",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD110",
+      "artist": "Lumbago",
+      "album": "Cabaret Marzipan",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD111",
+      "artist": "Front Page",
+      "album": "Qualified",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD112",
+      "artist": "Trond Ingebretsen og Bjølsen Valsemølle",
+      "album": "På ørnevinger",
+      "original_release_year": "1986",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD113",
+      "artist": "Nurk Twins",
+      "album": "Nurk Twins",
+      "original_release_year": "1978",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD114",
+      "artist": "Creation",
+      "album": "Blue Sky",
+      "original_release_year": "1985",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD115",
+      "artist": "Halvdan Sivertsen",
+      "album": "Nordaførr",
+      "original_release_year": "1979",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD116",
+      "artist": "Ivar Dyrhaug og Turid Øversveen",
+      "album": "Espen + Ann-Mari = sant",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD117",
+      "artist": "Alex",
+      "album": "Always",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD118",
+      "artist": "Thorbjørn Grønning",
+      "album": "Galskapens teater",
+      "original_release_year": "1989",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD119",
+      "artist": "Stengte dører",
+      "album": "Hver dag er en perfekt dag",
+      "original_release_year": "1989",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD120",
+      "artist": "Heimevernslaget",
+      "album": "Mob. Styrken",
+      "original_release_year": "1978",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD121",
+      "artist": "Neptunes Empire",
+      "album": "Neptunes Empire",
+      "original_release_year": "1971",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD122",
+      "artist": "Dream",
+      "album": "Get Dreamy",
+      "original_release_year": "1967",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD123",
+      "artist": "Gjennomslag",
+      "album": "Dyr i drift",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD124",
+      "artist": "Bjørn Christiansen",
+      "album": "Starfighter",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD125",
+      "artist": "Jan Dahlen and the Shotgun Riders",
+      "album": "Dirty Denims and Hungry Hearts",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD126",
+      "artist": "Lily & The Gigolos",
+      "album": "Secrets",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD127",
+      "artist": "Flax",
+      "album": "One",
+      "original_release_year": "1976",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD128",
+      "artist": "Im Nebel",
+      "album": "Mutasjon 7",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD129",
+      "artist": "Øresus",
+      "album": "Ansikt til ansikt",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD130",
+      "artist": "Roy Hellvin",
+      "album": "Roy Hellvin",
+      "original_release_year": "1973",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD131",
+      "artist": "Nøkken",
+      "album": "Nokka nytt",
+      "original_release_year": "1979",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD132",
+      "artist": "Brødrene Dal",
+      "album": "Spektralplate",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD133",
+      "artist": "Road",
+      "album": "Breaking Out",
+      "original_release_year": "1986",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD134",
+      "artist": "Hans Rotmo",
+      "album": "Vårres jul",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD135",
+      "artist": "New Jordal Swingers",
+      "album": "NJS",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD136",
+      "artist": "K.M. Myrland",
+      "album": "Myrland",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD137",
+      "artist": "Egil Eldøen",
+      "album": "Welcome into my Heart",
+      "original_release_year": "1985",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD138",
+      "artist": "Electrobugs",
+      "album": "Om 100 år er allting glemt",
+      "original_release_year": "1988",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD139",
+      "artist": "Det Elektriske Kjøkken",
+      "album": "Elefantene er kommet",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD140",
+      "artist": "Stutum",
+      "album": "Stutum Speaking",
+      "original_release_year": "1973",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD141",
+      "artist": "Utopian Fields",
+      "album": "White Pigeon, You Clean…",
+      "original_release_year": "1990",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD142",
+      "artist": "Maj Britt Andersen",
+      "album": "Det svinger i meg",
+      "original_release_year": "1978",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD143",
+      "artist": "White Lord Jesus",
+      "album": "Amen",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD144",
+      "artist": "New Drama",
+      "album": "Fantasized",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD145",
+      "artist": "Olav Stedje",
+      "album": "Tredje Stedje",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD146",
+      "artist": "Four Roosters",
+      "album": "Rooster Blues",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD147",
+      "artist": "John Persen/Jøran Rudi",
+      "album": "Things Take Time",
+      "original_release_year": "1986",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD148",
+      "artist": "Hawk on Flight",
+      "album": "In Time for Hawk on Flight",
+      "original_release_year": "1979",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD149",
+      "artist": "Halvdan Sivertsen",
+      "album": "Liv laga",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD150",
+      "artist": "Veslefrikk",
+      "album": "1980",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD151",
+      "artist": "Saturday Cowboys",
+      "album": "Little Big Horn – Live",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD152",
+      "artist": "Dynamo Forte",
+      "album": "Gaven",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD153",
+      "artist": "K.M. Myrland",
+      "album": "Gjengrodd sti",
+      "original_release_year": "1977",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD154",
+      "artist": "The Beatniks",
+      "album": "And Now! The New Beatnicks",
+      "original_release_year": "1967",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD155",
+      "artist": "Ketil Bjørnstad og Stavangerensemblet",
+      "album": "30-årskrigen",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD156",
+      "artist": "Trond-Viggo Torgersen",
+      "album": "Det by’ner nå!",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD157",
+      "artist": "Tramteatret",
+      "album": "Tramfart",
+      "original_release_year": "1978",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD158",
+      "artist": "Pioneers",
+      "album": "In State of Rock",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD159",
+      "artist": "Inger Lise Rypdal",
+      "album": "Sign Language",
+      "original_release_year": "1980",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD160",
+      "artist": "Ketil Stokkan",
+      "album": "Gentlemen’s Agreement",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD161",
+      "artist": "Difference",
+      "album": "Difference",
+      "original_release_year": "1974",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD162",
+      "artist": "Jon Eberson Group",
+      "album": "Stories",
+      "original_release_year": "1985",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD163",
+      "artist": "Plannmetall",
+      "album": "Plannmetall",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD164",
+      "artist": "Gudny Aspaas",
+      "album": "Snapshots",
+      "original_release_year": "1985",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD165",
+      "artist": "Saft",
+      "album": "Saft",
+      "original_release_year": "1971",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD166",
+      "artist": "Program 82",
+      "album": "Pictures",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD167",
+      "artist": "Blind Date",
+      "album": "Dangers of Love",
+      "original_release_year": "1984",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD168",
+      "artist": "K.M. Myrland",
+      "album": "Morild",
+      "original_release_year": "1978",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD169",
+      "artist": "Arbeidslaget hass K. Vømmølbakken",
+      "album": "Varsko her!",
+      "original_release_year": "1976",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD170",
+      "artist": "Stein Ove Berg",
+      "album": "Vei-viser",
+      "original_release_year": "1979",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD171",
+      "artist": "Creation",
+      "album": "Jungle Rhythms",
+      "original_release_year": "1986",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD172",
+      "artist": "Lillie-Ane",
+      "album": "Forklar farge",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD173",
+      "artist": "Tramteatret",
+      "album": "Det går alltid et korstog",
+      "original_release_year": "1983",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD174",
+      "artist": "The Vanguards",
+      "album": "Phnooole",
+      "original_release_year": "1967",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD175",
+      "artist": "Folque",
+      "album": "Dans dans Olav Liljekrans",
+      "original_release_year": "1978",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD176",
+      "artist": "New Jordal Swingers",
+      "album": "Let’s Boogie",
+      "original_release_year": "1975",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD177",
+      "artist": "Tåm Box",
+      "album": "Boxmat",
+      "original_release_year": "1981",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD178",
+      "artist": "Alex",
+      "album": "Handle With Care",
+      "original_release_year": "1977",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD179",
+      "artist": "Henning Kvitnes’ Next Step",
+      "album": "The Tunnel",
+      "original_release_year": "1982",
+      "reissue_year": "2021",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD180",
+      "artist": "St. Helena",
+      "album": "Hello Friend",
+      "original_release_year": "1991",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD181",
+      "artist": "Secret Mission",
+      "album": "…To Be Continued",
+      "original_release_year": "1986",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD182",
+      "artist": "Mess Age",
+      "album": "Action Pack",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD183",
+      "artist": "K.M. Myrland",
+      "album": "Ækte",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD184",
+      "artist": "Ole i'Dole",
+      "album": "Idolator",
+      "original_release_year": "1986",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD185",
+      "artist": "Tom Mathisen og Erling Bonde",
+      "album": "Fantomet’s nærradio",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD186",
+      "artist": "Alle Tiders Duster",
+      "album": "Rødt lys",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD187",
+      "artist": "Stein Ove Berg",
+      "album": "La dette bli min sang",
+      "original_release_year": "1976",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD188",
+      "artist": "Tramteatret",
+      "album": "Naken greve jager neger med øks",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD189",
+      "artist": "Ulf Knudsen",
+      "album": "Istanbul",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD190",
+      "artist": "Skogvokterne",
+      "album": "Skogvokterne",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD191",
+      "artist": "Folque",
+      "album": "Folque",
+      "original_release_year": "1974",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD192",
+      "artist": "Pål Thowsen",
+      "album": "Carnival",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD193",
+      "artist": "Quadromachetas",
+      "album": "A Little Bit Fun, A Little Bit Slaughter",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD194",
+      "artist": "Svein Finjarn",
+      "album": "Solo Flight",
+      "original_release_year": "1978",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD195",
+      "artist": "Hilde Heltberg",
+      "album": "Noe vi deler",
+      "original_release_year": "1985",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD196",
+      "artist": "Holm CPU",
+      "album": ".Login",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD197",
+      "artist": "Aunt Mary",
+      "album": "Aunt Mary",
+      "original_release_year": "1970",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD198",
+      "artist": "K.M. Myrland",
+      "album": "In From the Cold",
+      "original_release_year": "1979",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD199",
+      "artist": "Front Page",
+      "album": "Special Edition",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD200",
+      "artist": "Henning Kvitnes’ Next Step",
+      "album": "Open Roads",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD201",
+      "artist": "Veslefrikk",
+      "album": "Kameleon",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD202",
+      "artist": "Folque",
+      "album": "Sort messe",
+      "original_release_year": "1983",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD203",
+      "artist": "Kjøtt",
+      "album": "Op",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD204",
+      "artist": "Alex",
+      "album": "Daddy’s Child",
+      "original_release_year": "1980",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD205",
+      "artist": "Undertakers Circus",
+      "album": "Ragnarock",
+      "original_release_year": "1973",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD206",
+      "artist": "Ken-Dang",
+      "album": "Monsters & Miracles",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD207",
+      "artist": "A Technicolor Dream",
+      "album": "Thru the Rhythm",
+      "original_release_year": "1986",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD208",
+      "artist": "Difference",
+      "album": "Different Ways",
+      "original_release_year": "1975",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD209",
+      "artist": "Åse Kleveland",
+      "album": "Vær velkommen",
+      "original_release_year": "1974",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD210",
+      "artist": "Egil Eldøen",
+      "album": "Here We Go Again",
+      "original_release_year": "1986",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD211",
+      "artist": "Jannicke",
+      "album": "My Rock’n Roll Album",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD212",
+      "artist": "1-2-6",
+      "album": "Curtains Falling",
+      "original_release_year": "1968",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD213",
+      "artist": "ExLex",
+      "album": "Brumaire/Frimaire",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD214",
+      "artist": "New Jordal Swingers",
+      "album": "Movin’ On",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD215",
+      "artist": "Oriental Sunshine",
+      "album": "Dedicated to the Bird we Love",
+      "original_release_year": "1970",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD216",
+      "artist": "Poly Vinyl Chloride",
+      "album": "… Confront … Confront …",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD217",
+      "artist": "Brødrene Thue",
+      "album": "Brødrene Thue",
+      "original_release_year": "1975",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD218",
+      "artist": "Asfalt",
+      "album": "Har du hørt det verre",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD219",
+      "artist": "Storm",
+      "album": "Stille før stormen",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD220",
+      "artist": "Aunt Mary",
+      "album": "Loaded",
+      "original_release_year": "1972",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD221",
+      "artist": "Prudence",
+      "album": "Tomorrow May Be Vanished",
+      "original_release_year": "1972",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD222",
+      "artist": "Bjølsen Valsemølle",
+      "album": "Fem på midnatt",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD223",
+      "artist": "Matheus",
+      "album": "Musikk fra Balders hage",
+      "original_release_year": "1974",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD224",
+      "artist": "K.M. Myrland",
+      "album": "Vinternatt i Longyear",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD225",
+      "artist": "Svein Finnerud Trio, Trond Botnen og Calle Neumann",
+      "album": "Multimal",
+      "original_release_year": "1972",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD226",
+      "artist": "Frosk",
+      "album": "Kråker i lufta",
+      "original_release_year": "1976",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD227",
+      "artist": "Det Elektriske Kjøkken",
+      "album": "Konkret rock",
+      "original_release_year": "1980",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD228",
+      "artist": "Popol Vuh",
+      "album": "Popol Vuh",
+      "original_release_year": "1972",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD229",
+      "artist": "Bergen Blues Band",
+      "album": "Another Blues",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD230",
+      "artist": "Haakon Graf, Jon Christensen, Sveinung Hovensjø og Jon Eberson",
+      "album": "Blow Out",
+      "original_release_year": "1977",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD231",
+      "artist": "Høst",
+      "album": "På sterke vinger",
+      "original_release_year": "1974",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD232",
+      "artist": "Heimevernslaget",
+      "album": "Spællet om Trøndelag",
+      "original_release_year": "1979",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD233",
+      "artist": "Wenche Myhre",
+      "album": "Wenche",
+      "original_release_year": "1976",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD234",
+      "artist": "Stein Ove Berg",
+      "album": "Visa di",
+      "original_release_year": "1975",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD235",
+      "artist": "Asa",
+      "album": "Utopia",
+      "original_release_year": "1970",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD236",
+      "artist": "Tramteatret",
+      "album": "Drømmen om Elin",
+      "original_release_year": "1985",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD237",
+      "artist": "Tobben & Ero",
+      "album": "Ballade i bakgården",
+      "original_release_year": "1974",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD238",
+      "artist": "Bare Egil Band",
+      "album": "Null",
+      "original_release_year": "2019",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD239",
+      "artist": "Stoney Albright",
+      "album": "Stoney Plays the Blues",
+      "original_release_year": "1985",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD240",
+      "artist": "Lister",
+      "album": "Aber Das!",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD241",
+      "artist": "Headcleaners",
+      "album": "Swinging! with the New Incredible Headcleaners",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD242",
+      "artist": "Lion & the Lamb",
+      "album": "Lion & the Lamb",
+      "original_release_year": "1978",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD243",
+      "artist": "New Drama",
+      "album": "The Wild World",
+      "original_release_year": "1986",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD244",
+      "artist": "Ole G. Nilssen",
+      "album": "World of Dreams",
+      "original_release_year": "1976",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD245",
+      "artist": "Aina",
+      "album": "Target Practice",
+      "original_release_year": "1985",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD247",
+      "artist": "Prudence",
+      "album": "Takk te dokk",
+      "original_release_year": "1975",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD248",
+      "artist": "Akasha",
+      "album": "Akasha",
+      "original_release_year": "1977",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD249",
+      "artist": "Jon Eberson Group",
+      "album": "Jive Talking",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD250",
+      "artist": "Inger Lise Rypdal",
+      "album": "Inger Lise",
+      "original_release_year": "1970",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD251",
+      "artist": "Beranek",
+      "album": "Daylight in the Dark",
+      "original_release_year": "1986",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD252",
+      "artist": "Veslefrikk",
+      "album": "Live",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD253",
+      "artist": "George Keller Band",
+      "album": "Colours",
+      "original_release_year": "1974",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD254",
+      "artist": "Folque",
+      "album": "Kjempene på Dovrefjell",
+      "original_release_year": "1975",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD255",
+      "artist": "Allison",
+      "album": "OK! OK!",
+      "original_release_year": "1979",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD256",
+      "artist": "Tramteatret",
+      "album": "Randi og Ronnys restaurant",
+      "original_release_year": "1986",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD257",
+      "artist": "Kate Gulbrandsen",
+      "album": "Beauty and the Beat",
+      "original_release_year": "1987",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD258",
+      "artist": "Ba-Iss",
+      "album": "Arbeid",
+      "original_release_year": "1989",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD259",
+      "artist": "Saft",
+      "album": "Stev, Sull, Rock og Rull",
+      "original_release_year": "1973",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD260",
+      "artist": "K.M. Myrland",
+      "album": "78 grader Nord – Svalbardviser",
+      "original_release_year": "1978",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD261",
+      "artist": "Johnny Yen/Lister",
+      "album": "Pop Cycles",
+      "original_release_year": "1985",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD262",
+      "artist": "Aunt Mary",
+      "album": "Janus",
+      "original_release_year": "1973",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD263",
+      "artist": "Kerrs Pink",
+      "album": "Kerrs Pink",
+      "original_release_year": "1980",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD264",
+      "artist": "Vanessa",
+      "album": "Black and White",
+      "original_release_year": "1976",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD265",
+      "artist": "Diverse artister",
+      "album": "Vise og lyrikkfestivalen i Haugesund 1971",
+      "original_release_year": "1971",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD266",
+      "artist": "Diverse artister",
+      "album": "Norway Rocks",
+      "original_release_year": "1988",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD267",
+      "artist": "Stengte dører",
+      "album": "Alt er alt ingenting er mer",
+      "original_release_year": "1990",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD268",
+      "artist": "Saft, Terje Rypdal m.fl.",
+      "album": "Hår",
+      "original_release_year": "1971",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD269",
+      "artist": "Olav Stedje",
+      "album": "Stedje",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD270",
+      "artist": "Stein Ove Berg",
+      "album": "Når dagen kommer",
+      "original_release_year": "1977",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD272",
+      "artist": "Prudence",
+      "album": "No. 3",
+      "original_release_year": "1974",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD273",
+      "artist": "Amtmandens døtre",
+      "album": "Reis kjerringa",
+      "original_release_year": "1975",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD274",
+      "artist": "Erling Bonde",
+      "album": "Tilslørte bondepiker",
+      "original_release_year": "1978",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD275",
+      "artist": "Broadway News",
+      "album": "Broadway News",
+      "original_release_year": "1980",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD276",
+      "artist": "Bent Bredesen",
+      "album": "Brede",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD277",
+      "artist": "Program 82",
+      "album": "Slippe fri",
+      "original_release_year": "1983",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD278",
+      "artist": "Pål Thowsen",
+      "album": "Call Me Stranger",
+      "original_release_year": "1986",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD279",
+      "artist": "Alex",
+      "album": "Hello, I Love You",
+      "original_release_year": "1979",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD280",
+      "artist": "When",
+      "album": "Death in the Blue Lake",
+      "original_release_year": "1988",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD281",
+      "artist": "Heimevernslaget",
+      "album": "Trekkspellkrigen",
+      "original_release_year": "1978",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD282",
+      "artist": "Gjennomslag",
+      "album": "Klare linjer",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD283",
+      "artist": "Høst",
+      "album": "Hardt mot hardt",
+      "original_release_year": "1976",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD284",
+      "artist": "Popgruppa Asbjørn",
+      "album": "Dølalåt",
+      "original_release_year": "1979",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD285",
+      "artist": "Larsen",
+      "album": "Larsen",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD286",
+      "artist": "Wenche Myhre",
+      "album": "Wenche",
+      "original_release_year": "1985",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD287",
+      "artist": "Svein Finjarn",
+      "album": "Guitar Player",
+      "original_release_year": "1980",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD288",
+      "artist": "Asa",
+      "album": "Mosaikk",
+      "original_release_year": "1971",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD289",
+      "artist": "Stephen Ackles",
+      "album": "Stephen Ackles and The Memphis News",
+      "original_release_year": "1988",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD290",
+      "artist": "Beate",
+      "album": "Like a River",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD291",
+      "artist": "Prudence",
+      "album": "Drunk and Happy",
+      "original_release_year": "1973",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD292",
+      "artist": "Daffy",
+      "album": "Den norske nordmann",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD293",
+      "artist": "Folque",
+      "album": "Vardøger",
+      "original_release_year": "1977",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD294",
+      "artist": "Dynamo Forte",
+      "album": "T-huset",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD295",
+      "artist": "SNU",
+      "album": "Grov handel",
+      "original_release_year": "1973",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD296",
+      "artist": "Gunnar Andreas Berg",
+      "album": "Snowdawn",
+      "original_release_year": "1980",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD297",
+      "artist": "Tramteatret",
+      "album": "Pelle Parafins bøljeband",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD298",
+      "artist": "Anne-Karine Strøm",
+      "album": "Casablancas døtre",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD299",
+      "artist": "3 Busserulls",
+      "album": "På ’an igjen",
+      "original_release_year": "1978",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD300",
+      "artist": "Shatoo",
+      "album": "A True Story",
+      "original_release_year": "1987",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD301",
+      "artist": "Hans Løkken",
+      "album": "Augun dine",
+      "original_release_year": "1987",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD302",
+      "artist": "Four Jets",
+      "album": "Langspillplate 1977",
+      "original_release_year": "1977",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD303",
+      "artist": "Sage Malone",
+      "album": "Words",
+      "original_release_year": "1985",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD304",
+      "artist": "Hans Rotmo",
+      "album": "Fæst i Natt - Stjørdalsviser av Hans Rotmo",
+      "original_release_year": "1992",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD305",
+      "artist": "Zoo",
+      "album": "Guilty",
+      "original_release_year": "1978",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD306",
+      "artist": "Boys Voice",
+      "album": "Talking to the Moon",
+      "original_release_year": "1985",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD307",
+      "artist": "The Pussycats",
+      "album": "Psst! Psst!",
+      "original_release_year": "1966",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD308",
+      "artist": "Ultima Thule",
+      "album": "I lovens navn",
+      "original_release_year": "1985",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD309",
+      "artist": "Davy Dean, Clive Scott og Teddy Nelson",
+      "album": "A Little Bit of Heaven (Songs of Johannes Kleppevik)",
+      "original_release_year": "1975",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD310",
+      "artist": "Da Vinci",
+      "album": "Da Vinci",
+      "original_release_year": "1987",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD311",
+      "artist": "Sister Rain",
+      "album": "Sister Rain",
+      "original_release_year": "1988",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD312",
+      "artist": "Ole",
+      "album": "This Ole Town",
+      "original_release_year": "1987",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD313",
+      "artist": "Little Earl Wilson",
+      "album": "Live at the Studio",
+      "original_release_year": "1970",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD314",
+      "artist": "Elektrisk Regn",
+      "album": "Kropp uten sjel",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD315",
+      "artist": "Egil «Bop» Johansen",
+      "album": "Samse tak!",
+      "original_release_year": "1976",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD316",
+      "artist": "Popol Ace",
+      "album": "Curly Sounds",
+      "original_release_year": "1978",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD317",
+      "artist": "Head Set Junta",
+      "album": "Musikk for de intime salonger",
+      "original_release_year": "1983",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD318",
+      "artist": "Tobben & Ero",
+      "album": "En dans på nevroser",
+      "original_release_year": "1985",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD319",
+      "artist": "Andersen/Pleym",
+      "album": "Have Your Own Feeling, Have Your Own Way",
+      "original_release_year": "1971",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD320",
+      "artist": "Øyvind Rauset og Richard Burgess",
+      "album": "Landskap med to figurer",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD321",
+      "artist": "Pluto",
+      "album": "Voyage into a Dreamer’s Mind",
+      "original_release_year": "1980",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD322",
+      "artist": "Frode Thingnæs Quintet",
+      "album": "Direct to disc",
+      "original_release_year": "1980",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD323",
+      "artist": "The Tracemen",
+      "album": "Ba-Ba-Bah-Ba-Ba-Ba-Bah",
+      "original_release_year": "1988",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD324",
+      "artist": "LASA",
+      "album": "Discovery",
+      "original_release_year": "1978",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD325",
+      "artist": "Cato Sanden",
+      "album": "Cato Sanden",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD326",
+      "artist": "Banana Airlines",
+      "album": "På nye eventyr",
+      "original_release_year": "1984",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD327",
+      "artist": "Bazar",
+      "album": "Drabantbyrock",
+      "original_release_year": "1974",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD328",
+      "artist": "The Monn Keys",
+      "album": "The Monn Keys",
+      "original_release_year": "1961",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD329",
+      "artist": "The Young Norwegians",
+      "album": "Things On Our Mind",
+      "original_release_year": "1967",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD330",
+      "artist": "Bronx",
+      "album": "Midnight Queen",
+      "original_release_year": "1982",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD331",
+      "artist": "Alarm",
+      "album": "Feil finger",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD332",
+      "artist": "Kniplia Pukkverk",
+      "album": "Kniplia Pukkverk",
+      "original_release_year": "1976",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD333",
+      "artist": "Dizzie Tunes og Grethe Kausland",
+      "album": "Tut og kjør",
+      "original_release_year": "1975",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD334",
+      "artist": "Lystad & Mjøen",
+      "album": "Rent vannvidd",
+      "original_release_year": "1977",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD335",
+      "artist": "Small Affairs",
+      "album": "Small Affairs",
+      "original_release_year": "1987",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD336",
+      "artist": "Solaris",
+      "album": "Misty Morning",
+      "original_release_year": "1977",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD337",
+      "artist": "Fire Fæle Fyrer",
+      "album": "FFF",
+      "original_release_year": "1989",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD338",
+      "artist": "Chris Erichsens orkester",
+      "album": "Hold meg fast",
+      "original_release_year": "1989",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD339",
+      "artist": "Stein Ove Berg",
+      "album": "Bergtatt",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD340",
+      "artist": "Drama",
+      "album": "Take It Away",
+      "original_release_year": "1987",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD341",
+      "artist": "Min Bul",
+      "album": "Min Bul",
+      "original_release_year": "1970",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD342",
+      "artist": "Lotus",
+      "album": "Lotus",
+      "original_release_year": "1979",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD343",
+      "artist": "Marius Müller",
+      "album": "Den du veit",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD344",
+      "artist": "People",
+      "album": "Talk to Me",
+      "original_release_year": "1985",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD345",
+      "artist": "Olav Stedje og Randi Hansen",
+      "album": "Stille natt",
+      "original_release_year": "1983",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD346",
+      "artist": "Erik Bye",
+      "album": "Vi går ombord",
+      "original_release_year": "1960",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD347",
+      "artist": "Aunt Mary",
+      "album": "Live Reunion",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD348",
+      "artist": "Ellen Nikolaysen",
+      "album": "Freckles",
+      "original_release_year": "1973",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD349",
+      "artist": "Life… But How To Live It?",
+      "album": "Life… But How to Live It?",
+      "original_release_year": "1989",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD350",
+      "artist": "Lystad & Mjøen",
+      "album": "Røverkjøp",
+      "original_release_year": "1978",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD351",
+      "artist": "Popol Vuh",
+      "album": "Quiché Maya",
+      "original_release_year": "1973",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD352",
+      "artist": "Broadway News",
+      "album": "Falske fjes",
+      "original_release_year": "1980",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD353",
+      "artist": "Sage Malone",
+      "album": "I Can do Without You",
+      "original_release_year": "1986",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD354",
+      "artist": "Guttorm Guttormsen Kvartett",
+      "album": "Sotornudi",
+      "original_release_year": "1975",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD355",
+      "artist": "Jon Eberson og Sidsel Endresen",
+      "album": "Pigs and Poetry",
+      "original_release_year": "1987",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD356",
+      "artist": "The Pussycats",
+      "album": "Mrrr… Mrrr…",
+      "original_release_year": "1966",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD357",
+      "artist": "Ultra Sheriff",
+      "album": "Galactic Fame",
+      "original_release_year": "2010",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD358",
+      "artist": "Zoo",
+      "album": "Captured in Zoo",
+      "original_release_year": "1978",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD359",
+      "artist": "Munch",
+      "album": "Munch (Dossier)",
+      "original_release_year": "1988",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD360",
+      "artist": "Undertakers Circus",
+      "album": "Brød & Cirkus",
+      "original_release_year": "1975",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD361",
+      "artist": "Vømmøl Spellmannslag",
+      "album": "Vømmølåret",
+      "original_release_year": "1984",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD362",
+      "artist": "Shatoo",
+      "album": "Life",
+      "original_release_year": "1988",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD363",
+      "artist": "Egil Eldøen",
+      "album": "Egil Eldøen",
+      "original_release_year": "1988",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD364",
+      "artist": "Bent Patey",
+      "album": "Ocean Front Walk",
+      "original_release_year": "1983",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD365",
+      "artist": "Lystad & Mjøen",
+      "album": "Apecalypso nå",
+      "original_release_year": "1980",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD366",
+      "artist": "Tanabreddens Ungdom",
+      "album": "Dædnugádde nuorat",
+      "original_release_year": "1974",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD367",
+      "artist": "Freddy Dahl",
+      "album": "Never",
+      "original_release_year": "2016",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD368",
+      "artist": "Prudence",
+      "album": "11/12-75",
+      "original_release_year": "1976",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD369",
+      "artist": "Famlende Forsøk",
+      "album": "Scrap Material",
+      "original_release_year": "1985",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD370",
+      "artist": "Diverse artister",
+      "album": "Vise og lyrikkfestivalen i Haugesund 1972",
+      "original_release_year": "1972",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD371",
+      "artist": "Claudia/Big Hand/Casino",
+      "album": "Fools Never Learn",
+      "original_release_year": "1984",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD372",
+      "artist": "Ivar Medaas",
+      "album": "Å du, å du",
+      "original_release_year": "1978",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD373",
+      "artist": "Odd Nordstoga",
+      "album": "Inn i skogen",
+      "original_release_year": "2022",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD374",
+      "artist": "Return",
+      "album": "To the Top",
+      "original_release_year": "1987",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD375",
+      "artist": "Håkon Graf",
+      "album": "Grafitti",
+      "original_release_year": "1987",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD376",
+      "artist": "Diverse artister",
+      "album": "Den akustiske gitarliga",
+      "original_release_year": "1988",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD377",
+      "artist": "Lystad & Mjøen",
+      "album": "Radioaktivitet",
+      "original_release_year": "1979",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD378",
+      "artist": "Ola Uteligger & Doroteas Strømpeband",
+      "album": "Herberget Sannheten",
+      "original_release_year": "1987",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD379",
+      "artist": "Kaniner til salgs",
+      "album": "Kaniner til salgs",
+      "original_release_year": "1987",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD380",
+      "artist": "Stephen Ackles & Memphis News",
+      "album": "Memphis News",
+      "original_release_year": "1987",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD381",
+      "artist": "Convivium",
+      "album": "Convivium",
+      "original_release_year": "1971",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD382",
+      "artist": "Tobben & Ero",
+      "album": "Gi meg et hus",
+      "original_release_year": "1976",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD383",
+      "artist": "Ivar Medaas",
+      "album": "Trubaduren kommer",
+      "original_release_year": "1965",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD384",
+      "artist": "Barock",
+      "album": "Bare en blåveis",
+      "original_release_year": "1976",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD385",
+      "artist": "Inger Lise Rypdal",
+      "album": "Den stille gaten",
+      "original_release_year": "1974",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD386",
+      "artist": "Hungry John & Bergen Blues Band",
+      "album": "Blues Hit Me",
+      "original_release_year": "1983",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD387",
+      "artist": "Kerrs Pink",
+      "album": "Mellom oss",
+      "original_release_year": "1981",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD388",
+      "artist": "Asfalt",
+      "album": "Kor så helst",
+      "original_release_year": "1982",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD389",
+      "artist": "Popol Ace",
+      "album": "Stolen From Time",
+      "original_release_year": "1975",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD390",
+      "artist": "KLM",
+      "album": "KLM",
+      "original_release_year": "1983",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD391",
+      "artist": "Mørkelagt Bevegelse",
+      "album": "A View X Another Victim",
+      "original_release_year": "1983",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD392",
+      "artist": "Dag Brandth",
+      "album": "Tranquility",
+      "original_release_year": "1988",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD393",
+      "artist": "Kid Death & the Nightshades",
+      "album": "Satyricon",
+      "original_release_year": "1986",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD394",
+      "artist": "Høgt gras",
+      "album": "Frihet",
+      "original_release_year": "1982",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD395",
+      "artist": "Carl Frederik Prytz og Terje Rypdal",
+      "album": "Bruksdikt for deg og meg",
+      "original_release_year": "1977",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD396",
+      "artist": "Thule",
+      "album": "Natt",
+      "original_release_year": "1990",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD397",
+      "artist": "Ivar Hovden",
+      "album": "Instrumental",
+      "original_release_year": "1977",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD398",
+      "artist": "Difference",
+      "album": "Jubileum 1967–1977",
+      "original_release_year": "1977",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD399",
+      "artist": "Ung Pike Forsvunnet",
+      "album": "Ung Pike Forsvunnet",
+      "original_release_year": "1982",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD400",
+      "artist": "The Beste",
+      "album": "En sang for åtte kroner",
+      "original_release_year": "1985",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD401",
+      "artist": "Nøkken",
+      "album": "Prinsessa, krigen og de evige verdian",
+      "original_release_year": "1981",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD402",
+      "artist": "Man Maid",
+      "album": "In the City",
+      "original_release_year": "1985",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD403",
+      "artist": "Medusa",
+      "album": "Medusing",
+      "original_release_year": "1979",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD404",
+      "artist": "Brødrene Thue",
+      "album": "Friday Night",
+      "original_release_year": "1976",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD405",
+      "artist": "Johnny Yen",
+      "album": "The Art of Feeding Birds",
+      "original_release_year": "1989",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD406",
+      "artist": "Aina",
+      "album": "In Ten Pieces",
+      "original_release_year": "1984",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD407",
+      "artist": "Jannicke",
+      "album": "Draculas datter",
+      "original_release_year": "1983",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD408",
+      "artist": "Ping Pop",
+      "album": "Just Another Lazy Day",
+      "original_release_year": "1986",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD409",
+      "artist": "3 Busserulls",
+      "album": "Mytteri",
+      "original_release_year": "1979",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD410",
+      "artist": "Diverse artister",
+      "album": "The Grafitti Project",
+      "original_release_year": "1984",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD411",
+      "artist": "Rain og Anne Marie Ottersen",
+      "album": "Camp Janet Hay’s Greatest Hits",
+      "original_release_year": "1977",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD412",
+      "artist": "Diverse artister",
+      "album": "Palestina",
+      "original_release_year": "1975",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD413",
+      "artist": "Data Morgana",
+      "album": "Data Morgana",
+      "original_release_year": "1989",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD414",
+      "artist": "January",
+      "album": "Kraftzalve",
+      "original_release_year": "1981",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD415",
+      "artist": "Beranek",
+      "album": "X-Ray",
+      "original_release_year": "1983",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD416",
+      "artist": "The Key Brothers og The Quivers",
+      "album": "Og så… kom Helgenen frem",
+      "original_release_year": "1965",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD417",
+      "artist": "Marit Mathiesen",
+      "album": "Gale hjerte",
+      "original_release_year": "1984",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD418",
+      "artist": "The Bearburger",
+      "album": "The Bearburger",
+      "original_release_year": "1983",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD419",
+      "artist": "Arne Domnérus sekstett",
+      "album": "Ja, vi älskar",
+      "original_release_year": "1978",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD420",
+      "artist": "Toma",
+      "album": "Toma",
+      "original_release_year": "1982",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD421",
+      "artist": "Small Affairs",
+      "album": "No Reason to Feel Blue",
+      "original_release_year": "1988",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD422",
+      "artist": "Knut Skodvin",
+      "album": "Kondens",
+      "original_release_year": "1982",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD423",
+      "artist": "Slyboy",
+      "album": "Brownbaggin’ in Funkyland",
+      "original_release_year": "1991",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD424",
+      "artist": "Men of Courage",
+      "album": "Men of Courage",
+      "original_release_year": "1989",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD425",
+      "artist": "Lars Klevstrand og Guttorm Guttormsen kvartett",
+      "album": "Riv ned gjerdene",
+      "original_release_year": "1977",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD426",
+      "artist": "Jeg Falt",
+      "album": "Hver mann sin egen fotball",
+      "original_release_year": "1984",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD427",
+      "artist": "Backstreet Girls",
+      "album": "Let’s Have It",
+      "original_release_year": "1992",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD428",
+      "artist": "Lystad & Mjøen",
+      "album": "Perler for svin",
+      "original_release_year": "1985",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD429",
+      "artist": "Inger Lise Rypdal",
+      "album": "Kontakt",
+      "original_release_year": "1982",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD430",
+      "artist": "Drama",
+      "album": "Escapades",
+      "original_release_year": "1988",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD431",
+      "artist": "Stutum",
+      "album": "Sommersafari og Waldorf",
+      "original_release_year": "1976",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD432",
+      "artist": "Kong Lavring",
+      "album": "Kong Lavring den 2den",
+      "original_release_year": "1978",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD433",
+      "artist": "Ketil Stokkan",
+      "album": "Ekte mannfolk",
+      "original_release_year": "1985",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD434",
+      "artist": "Saluki",
+      "album": "Saluki",
+      "original_release_year": "1977",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD435",
+      "artist": "Alf Emil Eik",
+      "album": "Joy & Breath of Eternity",
+      "original_release_year": "1979",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD436",
+      "artist": "Jan Dahlen",
+      "album": "Hillbilly Touch",
+      "original_release_year": "1988",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD437",
+      "artist": "Tobben & Ero",
+      "album": "Bryllup i Kanaan",
+      "original_release_year": "1976",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD438",
+      "artist": "Jens Bjørneboe",
+      "album": "Våpenløs",
+      "original_release_year": "1976",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD439",
+      "artist": "Olav Stedje",
+      "album": "Når sola renn",
+      "original_release_year": "1986",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD440",
+      "artist": "Thanasis Zlatanos",
+      "album": "Nekropolis",
+      "original_release_year": "1982",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD441",
+      "artist": "Diverse artister",
+      "album": "Bluesmeeting in Chicago",
+      "original_release_year": "1983",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD442",
+      "artist": "Hege Tunaal",
+      "album": "Olje, brød og vin",
+      "original_release_year": "1972",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD443",
+      "artist": "Folque",
+      "album": "Dans, dans",
+      "original_release_year": "1991",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD444",
+      "artist": "Adrian Cox",
+      "album": "Fra prins Adrians reise/Postludier",
+      "original_release_year": "1986",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD445",
+      "artist": "Haakon Graf, Jon Christensen og Sveinung Hovensjø",
+      "album": "Hideaway",
+      "original_release_year": "1982",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD446",
+      "artist": "Egil Kapstad",
+      "album": "Syner",
+      "original_release_year": "1968",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD447",
+      "artist": "Stutum",
+      "album": "Stutum 2",
+      "original_release_year": "1973",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD448",
+      "artist": "Gary Holton og Casino Steel",
+      "album": "III Edition",
+      "original_release_year": "1982",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD449",
+      "artist": "3 Busserulls",
+      "album": "Stiv kuling",
+      "original_release_year": "1980",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD450",
+      "artist": "Pluto",
+      "album": "Ouverture",
+      "original_release_year": "1982",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD451",
+      "artist": "Halvdan Sivertsen",
+      "album": "Amerika",
+      "original_release_year": "1985",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD452",
+      "artist": "Harald Heide-Steen jr.",
+      "album": "Harald Heide Steen jr.",
+      "original_release_year": "1978",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD453",
+      "artist": "Holy Toy",
+      "album": "Yes and No",
+      "original_release_year": "1989",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD454",
+      "artist": "Smalhans",
+      "album": "Smalhans",
+      "original_release_year": "1981",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD455",
+      "artist": "Jon Eberson og Knut Værnes",
+      "album": "Anatomy of the Guitar",
+      "original_release_year": "1979",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD456",
+      "artist": "Asa",
+      "album": "Snu pulken",
+      "original_release_year": "1983",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD457",
+      "artist": "Syk kjærlighet",
+      "album": "Identitet/Image",
+      "original_release_year": "1985",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD458",
+      "artist": "LASA",
+      "album": "Released",
+      "original_release_year": "1980",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD459",
+      "artist": "Frode Thingnæs",
+      "album": "Flåklypaballetten",
+      "original_release_year": "1984",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD460",
+      "artist": "Trond-Viggo Torgersen",
+      "album": "Harunosågirebort",
+      "original_release_year": "1977",
+      "reissue_year": "2023",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD461",
+      "artist": "Clive Scott and the Skywegians",
+      "album": "End of October",
+      "original_release_year": "1971",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD462",
+      "artist": "Diverse artister",
+      "album": "Chicago Blues Meeting",
+      "original_release_year": "1984",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD463",
+      "artist": "J.P. West",
+      "album": "J.P. West",
+      "original_release_year": "1983",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD464",
+      "artist": "Kjerringrokk",
+      "album": "Kjerringrokk om kvinner",
+      "original_release_year": "1975",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD465",
+      "artist": "Villblomst",
+      "album": "Villblomst",
+      "original_release_year": "1979",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD466",
+      "artist": "A Place to Pray",
+      "album": "Thelema",
+      "original_release_year": "1985",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD467",
+      "artist": "Holy Toy",
+      "album": "Pakt of Fact",
+      "original_release_year": "1987",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD468",
+      "artist": "Hans Rotmo & the Valley Boys",
+      "album": "Løkka i livet",
+      "original_release_year": "1982",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD469",
+      "artist": "Lystad & Mjøen",
+      "album": "Still Crazy After All These Years",
+      "original_release_year": "1987",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD470",
+      "artist": "Den Tredje Generasjon",
+      "album": "Aktivitet",
+      "original_release_year": "1984",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD471",
+      "artist": "Pål Thowsen, Jon Christensen, Arild Andersen og Terje Rypdal",
+      "album": "No Time for Time",
+      "original_release_year": "1977",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD472",
+      "artist": "Bang 85",
+      "album": "The Further You Go",
+      "original_release_year": "1985",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD473",
+      "artist": "Return",
+      "album": "Attitudes",
+      "original_release_year": "1988",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD474",
+      "artist": "Paul Weeden",
+      "album": "Attakullaculla",
+      "original_release_year": "1974",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD475",
+      "artist": "Hades",
+      "album": "Hades",
+      "original_release_year": "1974",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD476",
+      "artist": "Åse Kleveland",
+      "album": "Åse",
+      "original_release_year": "1965",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD477",
+      "artist": "3 Busserulls",
+      "album": "Rabbagast",
+      "original_release_year": "1981",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD478",
+      "artist": "Diverse artister",
+      "album": "Zink Zamler",
+      "original_release_year": "1982",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD479",
+      "artist": "Wenche Myhre",
+      "album": "Wenche Myhre",
+      "original_release_year": "1967",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD480",
+      "artist": "Vanessa",
+      "album": "City Lips",
+      "original_release_year": "1975",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD481",
+      "artist": "Arild Nyquist og Terje Wiik",
+      "album": "Eventyrhagen",
+      "original_release_year": "1979",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD482",
+      "artist": "DeLillos",
+      "album": "Utenom",
+      "original_release_year": "2015",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD483",
+      "artist": "Eddy Zoltan",
+      "album": "Spelemannen",
+      "original_release_year": "1974",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD484",
+      "artist": "New World Orchestra",
+      "album": "Adventures",
+      "original_release_year": "1982",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD485",
+      "artist": "Halvdan Sivertsen",
+      "album": "Sangen om i morra",
+      "original_release_year": "1982",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD486",
+      "artist": "Asa",
+      "album": "August og våren",
+      "original_release_year": "1970",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD487",
+      "artist": "Famlende forsøk",
+      "album": "Ars transmutatoria",
+      "original_release_year": "1990",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD488",
+      "artist": "Øistein Boassen og Morten Halle",
+      "album": "Blackout",
+      "original_release_year": "1986",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD489",
+      "artist": "Can Can",
+      "album": "En lek i forhold",
+      "original_release_year": "1984",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD490",
+      "artist": "Tobben & Ero",
+      "album": "Fordums frukter, friske frø",
+      "original_release_year": "1972",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD491",
+      "artist": "Susanne Fuhr",
+      "album": "Domino",
+      "original_release_year": "1981",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD492",
+      "artist": "Johnny Hazard",
+      "album": "Useless",
+      "original_release_year": "1985",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD493",
+      "artist": "Equinox",
+      "album": "Auf Wiedersehen",
+      "original_release_year": "1989",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD494",
+      "artist": "Odd René Andersen & the Close Shaves",
+      "album": "Read the Sign",
+      "original_release_year": "2020",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD495",
+      "artist": "Henryk Lysiak",
+      "album": "Swinging Hammond in Stereo",
+      "original_release_year": "1972",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD496",
+      "artist": "Arild Nyquist og Terje Wiik",
+      "album": "Tomme bord",
+      "original_release_year": "1981",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD497",
+      "artist": "Inger Lise Rypdal",
+      "album": "Tider kommer – Tider går",
+      "original_release_year": "1977",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD498",
+      "artist": "Hawk on Flight",
+      "album": "Hawk on Flight",
+      "original_release_year": "1980",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD499",
+      "artist": "Torstein Bieler",
+      "album": "Golf",
+      "original_release_year": "1982",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD500",
+      "artist": "Forente Artister",
+      "album": "Sammen for livet",
+      "original_release_year": "1985",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD501",
+      "artist": "Svein Finjarn og Leif Jensen",
+      "album": "Finjarn & Jensen",
+      "original_release_year": "1970",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD502",
+      "artist": "Lars Klevstrand",
+      "album": "Til dere",
+      "original_release_year": "1972",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD503",
+      "artist": "Krim U",
+      "album": "Document",
+      "original_release_year": "1988",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD504",
+      "artist": "Erik Bye",
+      "album": "Gammel er min fjord",
+      "original_release_year": "1974",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD505",
+      "artist": "Ivar Gafseth",
+      "album": "Solo album",
+      "original_release_year": "1978",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD506",
+      "artist": "Diverse artister",
+      "album": "La elva leve!",
+      "original_release_year": "1980",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD507",
+      "artist": "Hilde Heltberg",
+      "album": "På bare bein",
+      "original_release_year": "1983",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD508",
+      "artist": "Svein Tang Wa",
+      "album": "Tang Wa’s revy",
+      "original_release_year": "1986",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD509",
+      "artist": "Autentisk Film",
+      "album": "Kutt",
+      "original_release_year": "1984",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD510",
+      "artist": "The Popcorn Explosion",
+      "album": "Hunger After Dinner",
+      "original_release_year": "1989",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD511",
+      "artist": "Ballade!",
+      "album": "Ballade! Ekstranummer",
+      "original_release_year": "1980",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD512",
+      "artist": "Marit Mathiesen",
+      "album": "Med parfyme",
+      "original_release_year": "1981",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD513",
+      "artist": "Anne-Marie Giørtz",
+      "album": "Breaking Out",
+      "original_release_year": "1983",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD514",
+      "artist": "The Vanguards",
+      "album": "Comanchero",
+      "original_release_year": "1986",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD515",
+      "artist": "Frode Thingnæs",
+      "album": "Feelin’ All Right",
+      "original_release_year": "1974",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD516",
+      "artist": "Johnny Yen",
+      "album": "12 rette eller en kule for pannen",
+      "original_release_year": "1991",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD517",
+      "artist": "Adrian Cox",
+      "album": "Coxbox",
+      "original_release_year": "1990",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD518",
+      "artist": "Rain",
+      "album": "Norsk suite",
+      "original_release_year": "1969",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD519",
+      "artist": "Diverse artister",
+      "album": "Fløtt deg EEC, du står i veien for sola!",
+      "original_release_year": "1972",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD520",
+      "artist": "Anita Hegerland",
+      "album": "Anita Hegerland",
+      "original_release_year": "1980",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD521",
+      "artist": "Ivar Medaas",
+      "album": "Kyss meg på mandag",
+      "original_release_year": "1982",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD522",
+      "artist": "Vømmøl Spellmannslag",
+      "album": "Vømmøl’n",
+      "original_release_year": "1974",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD523",
+      "artist": "Pål Thowsen",
+      "album": "Sympathy",
+      "original_release_year": "1983",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD524",
+      "artist": "Anne Grete Preus",
+      "album": "Snart 17",
+      "original_release_year": "1984",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD525",
+      "artist": "Arne Falck, Brett Borgen og Webster Lewis",
+      "album": "Menneskedøgn",
+      "original_release_year": "1972",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD526",
+      "artist": "Stavangerensemblet",
+      "album": "Knappar og glansbilder",
+      "original_release_year": "1984",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD527",
+      "artist": "Equinox",
+      "album": "The Way to Go",
+      "original_release_year": "1990",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD528",
+      "artist": "Thule",
+      "album": "Frostbrent",
+      "original_release_year": "1993",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD529",
+      "artist": "Glam & Fash",
+      "album": "Vi vil ha mer",
+      "original_release_year": "1985",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD530",
+      "artist": "Angor Wat",
+      "album": "Angor Wat",
+      "original_release_year": "1984",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD531",
+      "artist": "Britt Langlie",
+      "album": "Britt Langlie i «Piaf»",
+      "original_release_year": "1981",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD532",
+      "artist": "Anne-Karine Strøm",
+      "album": "Album",
+      "original_release_year": "1978",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD533",
+      "artist": "3 Busserulls",
+      "album": "Oljefeber",
+      "original_release_year": "1983",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD534",
+      "artist": "Egil Monn-Iversen",
+      "album": "Ungen",
+      "original_release_year": "1974",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD535",
+      "artist": "Nøkken",
+      "album": "Åpent for lys",
+      "original_release_year": "1983",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD536",
+      "artist": "Svend Undseth",
+      "album": "Grenseland",
+      "original_release_year": "1979",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD537",
+      "artist": "Mr. Walker & the Walkmen",
+      "album": "Walking",
+      "original_release_year": "1985",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD538",
+      "artist": "A Place to Pray",
+      "album": "Disciplina Arcana",
+      "original_release_year": "1988",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD539",
+      "artist": "Mods",
+      "album": "Revansj",
+      "original_release_year": "1981",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD540",
+      "artist": "Eddy Zoltan",
+      "album": "Be my Guest",
+      "original_release_year": "1983",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD541",
+      "artist": "Vømmøl Spellmannslag",
+      "album": "Vømmøl Kommune",
+      "original_release_year": "2024",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD542",
+      "artist": "Aunt Mary",
+      "album": "The Best of Aunt Mary",
+      "original_release_year": "1974",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD543",
+      "artist": "George Keller",
+      "album": "Resten kan du tenke deg",
+      "original_release_year": "1981",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD544",
+      "artist": "Frode Thingnæs Quintet",
+      "album": "Queen Python",
+      "original_release_year": "1981",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD545",
+      "artist": "Jannicke",
+      "album": "Changes",
+      "original_release_year": "1985",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD546",
+      "artist": "Coalmine 5",
+      "album": "Døden drømmer livet",
+      "original_release_year": "1988",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD547",
+      "artist": "New Jordal Swingers",
+      "album": "NJS–Live!",
+      "original_release_year": "2014",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD548",
+      "artist": "Randi Hansen",
+      "album": "Æ undres",
+      "original_release_year": "1981",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD549",
+      "artist": "Harald Heide-Steen jr. og Totto Osvold",
+      "album": "Av riksturistsjef Johansen Annaler 1978 - 79",
+      "original_release_year": "1979",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD550",
+      "artist": "Vømmøl Spellmannslag",
+      "album": "Vømlingen",
+      "original_release_year": "1975",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD551",
+      "artist": "J.P. West",
+      "album": "Nightcool",
+      "original_release_year": "1983",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD552",
+      "artist": "Freddy Lindquist",
+      "album": "Menü",
+      "original_release_year": "1970",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD553",
+      "artist": "Bendik Singers",
+      "album": "Bendik Singers",
+      "original_release_year": "1974",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD554",
+      "artist": "Diverse artister",
+      "album": "Hockeyfeber",
+      "original_release_year": "1983",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD555",
+      "artist": "Deja Vu",
+      "album": "Between the Leaves",
+      "original_release_year": "1976",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD556",
+      "artist": "Opoponax",
+      "album": "Head-set",
+      "original_release_year": "1983",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD557",
+      "artist": "Geilokameratene",
+      "album": "Det er ingen skam å snu",
+      "original_release_year": "1980",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD558",
+      "artist": "Wenche Myhre",
+      "album": "Som… en lekende vind",
+      "original_release_year": "1970",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD559",
+      "artist": "Orange Jews",
+      "album": "Join Us",
+      "original_release_year": "1984",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD560",
+      "artist": "Dagny",
+      "album": "Strangers/Lovers",
+      "original_release_year": "2020",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD561",
+      "artist": "Inger Lise Rypdal",
+      "album": "Fra 4 til 70",
+      "original_release_year": "1973",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD562",
+      "artist": "Høst",
+      "album": "Extra! Extra!",
+      "original_release_year": "1977",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD563",
+      "artist": "3 Busserulls",
+      "album": "Banditos",
+      "original_release_year": "1982",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD564",
+      "artist": "Erling Bonde",
+      "album": "I Bonde’s aker",
+      "original_release_year": "1973",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD565",
+      "artist": "Kniplia Pukkverk",
+      "album": "Fest i Kniplia",
+      "original_release_year": "1977",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD566",
+      "artist": "Ivar Medaas",
+      "album": "Vårteikn",
+      "original_release_year": "1976",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD567",
+      "artist": "Snu",
+      "album": "The Pest of «Snu»",
+      "original_release_year": "1981",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD568",
+      "artist": "Diverse artister",
+      "album": "Club 7’s Jubileumsplater",
+      "original_release_year": "1978",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD569",
+      "artist": "Anita Hegerland",
+      "album": "Flørt",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD570",
+      "artist": "Pål Flåta & The Chickenbrains",
+      "album": "Fried Chicken",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD571",
+      "artist": "Det Glade Vanvidd",
+      "album": "Meat",
+      "original_release_year": "1986",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD572",
+      "artist": "Geirr Lystrup",
+      "album": "Ti på taket og Måltrostblues",
+      "original_release_year": "1972",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD573",
+      "artist": "Grethe Kausland",
+      "album": "Stay With Me",
+      "original_release_year": "1984",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD574",
+      "artist": "Aha!!",
+      "album": "Keep Nose in Front",
+      "original_release_year": "1984",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD575",
+      "artist": "Popgruppa Strikk",
+      "album": "«Et tøyelig band»",
+      "original_release_year": "1980",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD576",
+      "artist": "Ola Uteligger og Underholdningen",
+      "album": "Sorgens bar",
+      "original_release_year": "1989",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD577",
+      "artist": "Rolv Wesenlund",
+      "album": "Over grensen",
+      "original_release_year": "1982",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD578",
+      "artist": "3 Busserulls",
+      "album": "Piker, vin og 3 Busserulls",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD579",
+      "artist": "Johnny Yen",
+      "album": "A Parrot with Colors & Sound",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD580",
+      "artist": "Thule",
+      "album": "Ultima Thule",
+      "original_release_year": "1987",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD581",
+      "artist": "Geirr Lystrup",
+      "album": "Ut av din draum",
+      "original_release_year": "1976",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD582",
+      "artist": "Ivar Medaas med Kari Medaas og Dizzie Tunes",
+      "album": "Medaas i 4 akter",
+      "original_release_year": "1968",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD583",
+      "artist": "Tysfjord Sang & Sement",
+      "album": "Tysfjord Sang & Sement",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD584",
+      "artist": "Kåre Virud",
+      "album": "Virud synger Vold skriver Dylan",
+      "original_release_year": "1977",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD585",
+      "artist": "Gro Anita Schønn",
+      "album": "Takk for glitter og stas",
+      "original_release_year": "1974",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD586",
+      "artist": "Beranek",
+      "album": "The Red File",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD587",
+      "artist": "Harald Heide-Steen jr. / Totto Osvold",
+      "album": "Tyristsjef Ottmar X Johannesen",
+      "original_release_year": "1983",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD588",
+      "artist": "Blitzkrieg Baby",
+      "album": "Genocidal Sextasy",
+      "original_release_year": "2019",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD589",
+      "artist": "Equinox",
+      "album": "Xerox Success",
+      "original_release_year": "1992",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD590",
+      "artist": "Per Elvis Granberg & New Jordal Swingers",
+      "album": "Real Rock ’n’ Roll",
+      "original_release_year": "1973",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD591",
+      "artist": "Silhouette",
+      "album": "Silhouette",
+      "original_release_year": "1984",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD592",
+      "artist": "Inge Christoffersen",
+      "album": "Refleksjoner",
+      "original_release_year": "1970",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD593",
+      "artist": "Anne-Marie Giørtz Band",
+      "album": "Tigers of Pain",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD594",
+      "artist": "Hege Tunaal og Lars Klevstrand",
+      "album": "Dobbeltportrett",
+      "original_release_year": "1969",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD595",
+      "artist": "Isenkram",
+      "album": "Isenkram",
+      "original_release_year": "1974",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD596",
+      "artist": "Lister",
+      "album": "Europa etter bomben",
+      "original_release_year": "1984",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD597",
+      "artist": "Viggo Sandvik",
+      "album": "Fisking i Valdres",
+      "original_release_year": "1988",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD598",
+      "artist": "Åge Aleksandersen og Sambandet",
+      "album": "French only",
+      "original_release_year": "1979",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD599",
+      "artist": "Espen Rud",
+      "album": "Hotelsuite",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD600",
+      "artist": "Dusty Pew",
+      "album": "Not to Be Eaten as Candy",
+      "original_release_year": "1990",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD601",
+      "artist": "Bobbysocks",
+      "album": "Waiting for The Morning",
+      "original_release_year": "1986",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD602",
+      "artist": "Rita Engebretsen",
+      "album": "Rita",
+      "original_release_year": "1982",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD603",
+      "artist": "Diverse artister",
+      "album": "Frendafolket",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD604",
+      "artist": "Kenneth Sivertsen",
+      "album": "Amalgamation",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD605",
+      "artist": "Åge Aleksandersen og Sambandet",
+      "album": "Ramp",
+      "original_release_year": "1980",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD606",
+      "artist": "Hanne Krogh",
+      "album": "Alene",
+      "original_release_year": "1982",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD607",
+      "artist": "PLX 15",
+      "album": "Kort prosess",
+      "original_release_year": "1987",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD608",
+      "artist": "Adrian Cox",
+      "album": "Flukt og forvandling",
+      "original_release_year": "1988",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD609",
+      "artist": "Finn Kalvik",
+      "album": "Tusenfryd Og Grå Hverdag",
+      "original_release_year": "1971",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD610",
+      "artist": "Søyr",
+      "album": "Søyr",
+      "original_release_year": "1977",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD611",
+      "artist": "Åge Aleksandersen og Sambandet",
+      "album": "Lirekassa",
+      "original_release_year": "1977",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD612",
+      "artist": "Theo",
+      "album": "Turn Insane",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD613",
+      "artist": "High Noon",
+      "album": "The New Life Dawning",
+      "original_release_year": "1990",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD614",
+      "artist": "Rolf Aakervik & Bazar",
+      "album": "Det er ikke så enkelt",
+      "original_release_year": "1973",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD615",
+      "artist": "Kainos",
+      "album": "Kainos",
+      "original_release_year": "1978",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD616",
+      "artist": "Alf Cranner",
+      "album": "Din tanke er fri",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD617",
+      "artist": "Da Vinci",
+      "album": "Back in Business",
+      "original_release_year": "1989",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD618",
+      "artist": "Doodle Bugs",
+      "album": "Lille Laila",
+      "original_release_year": "1969",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD619",
+      "artist": "Asfalt",
+      "album": "Få det ud",
+      "original_release_year": "1983",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD620",
+      "artist": "Pestilence",
+      "album": "Warning",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD621",
+      "artist": "Anne Lise Gjøstøl",
+      "album": "Anne Lise Gjøstøl",
+      "original_release_year": "1975",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD622",
+      "artist": "Åge Aleksandersen",
+      "album": "7800 Namsos",
+      "original_release_year": "1975",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD623",
+      "artist": "Ung Pike Forsvunnet",
+      "album": "Uppercut",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD624",
+      "artist": "Erlend Ropstad",
+      "album": "Brenn siste brevet",
+      "original_release_year": "2019",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD625",
+      "artist": "Øyvind Blunck",
+      "album": "Blunck",
+      "original_release_year": "1985",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD626",
+      "artist": "Geir og Vibeke",
+      "album": "Lek i stua",
+      "original_release_year": "1976",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD627",
+      "artist": "Erling Bonde",
+      "album": "II",
+      "original_release_year": "1976",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD628",
+      "artist": "Tvileren Thomas",
+      "album": "Alltid Barn",
+      "original_release_year": "1984",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD629",
+      "artist": "3 Busserulls",
+      "album": "Det glade vanvidd",
+      "original_release_year": "1986",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD630",
+      "artist": "Medium",
+      "album": "Død eller dop",
+      "original_release_year": "1980",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD631",
+      "artist": "Bobbysocks",
+      "album": "Bobbysocks",
+      "original_release_year": "1984",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD632",
+      "artist": "Diverse artister",
+      "album": "Rocky Horror Show – norsk versjon",
+      "original_release_year": "1977",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD633",
+      "artist": "Alf Cranner",
+      "album": "Fiine antiquiteter",
+      "original_release_year": "1964",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD634",
+      "artist": "Frode Thingnæs Quintet",
+      "album": "Nightsounds",
+      "original_release_year": "1978",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD635",
+      "artist": "Christian Eggen",
+      "album": "Ufuge",
+      "original_release_year": "1974",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD636",
+      "artist": "Diverse artister",
+      "album": "God jul",
+      "original_release_year": "1979",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD637",
+      "artist": "«Harmoni»",
+      "album": "God jul",
+      "original_release_year": "1978",
+      "reissue_year": "2025",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD638",
+      "artist": "Nullskattesnylterne",
+      "album": "Zlapztwang",
+      "original_release_year": "1993",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD639",
+      "artist": "Åge Aleksandersen og Sambandet",
+      "album": "Mot i brystet, mord i blikket, bomben und granaten",
+      "original_release_year": "1976",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD640",
+      "artist": "Ivar Medaas & Ove Thue",
+      "album": "Ansikt Til Ansikt",
+      "original_release_year": "1987",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD641",
+      "artist": "Hanne Krogh",
+      "album": "Under samme sol",
+      "original_release_year": "1983",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD642",
+      "artist": "Viseklubben Lovisa",
+      "album": "Med hammar og høtt",
+      "original_release_year": "1976",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD643",
+      "artist": "Jamaha!!",
+      "album": "Extended Nose",
+      "original_release_year": "1986",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD644",
+      "artist": "Tangle Edge",
+      "album": "Live in the Presence of Aphrodite",
+      "original_release_year": "1986",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD645",
+      "artist": "Per Elvis Granberg & NJS",
+      "album": "Rockabye, Rollabye",
+      "original_release_year": "1974",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD646",
+      "artist": "Ulf Elfving, Nick Borgen & The Scandinavians",
+      "album": "Stjerne '73",
+      "original_release_year": "1973",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD647",
+      "artist": "Keryx",
+      "album": "Underveis",
+      "original_release_year": "1973",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD648",
+      "artist": "Åge Aleksandersen & Oluf",
+      "album": "Mølje & Sodd",
+      "original_release_year": "1981",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD649",
+      "artist": "Im Nebel & Mausoleum",
+      "album": "Ut av tåkeheimen",
+      "original_release_year": "1983",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD650",
+      "artist": "3 Busserulls",
+      "album": "Suddeli-Duttan-Dei",
+      "original_release_year": "1977",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD651",
+      "artist": "Sharks & Whales",
+      "album": "Reaped By Man",
+      "original_release_year": "1988",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD652",
+      "artist": "Tangle Edge",
+      "album": "Radio Stroganoff 1986",
+      "original_release_year": "1986",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD653",
+      "artist": "Gro Anita Schønn",
+      "album": "Ta meg som jeg er",
+      "original_release_year": "1976",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD654",
+      "artist": "Alf Cranner",
+      "album": "Både le og gråte",
+      "original_release_year": "1964",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD655",
+      "artist": "Rain",
+      "album": "Make the Day Break",
+      "original_release_year": "1974",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD656",
+      "artist": "Mantra",
+      "album": "Mantra",
+      "original_release_year": "1983",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD657",
+      "artist": "Lystad & Mjøen",
+      "album": "I Syses tid",
+      "original_release_year": "1990",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD658",
+      "artist": "Morten Jørgensen og Spekkhoggerne…",
+      "album": "Psykedelisk utviklingshemmet",
+      "original_release_year": "1990",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD659",
+      "artist": "Per Kristian Indrehus",
+      "album": "From Me To You",
+      "original_release_year": "1988",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD660",
+      "artist": "Chipahua",
+      "album": "The Soul Survivors",
+      "original_release_year": "1984",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD661",
+      "artist": "Rolv Wesenlund, Harald Heide-Steen, Ole Paus, Anne-Karine Strøm",
+      "album": "Jeg tror folk er blitt spenna gærne",
+      "original_release_year": "1980",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD662",
+      "artist": "Hanne Krogh",
+      "album": "Hanne Krogh",
+      "original_release_year": "1978",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD663",
+      "artist": "Kådnbandet",
+      "album": "Dikt og forbanna draum",
+      "original_release_year": "1987",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD664",
+      "artist": "Johnny Yen",
+      "album": "Stillhetens uro",
+      "original_release_year": "1988",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD665",
+      "artist": "Tangle Edge",
+      "album": "Entangled Scorpio Entrance",
+      "original_release_year": "1992",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD666",
+      "artist": "Stanley Jacobsen",
+      "album": "Go' Visa Mi",
+      "original_release_year": "1977",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD667",
+      "artist": "Erling Bonde",
+      "album": "Nei vi elsker!",
+      "original_release_year": "1980",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD668",
+      "artist": "Behind The Mirror",
+      "album": "One Life",
+      "original_release_year": "1990",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD669",
+      "artist": "Octoband",
+      "album": "Octoband",
+      "original_release_year": "1986",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD670",
+      "artist": "New Jordal Swingers",
+      "album": "Songs For The Weekend",
+      "original_release_year": "1988",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD671",
+      "artist": "Kainos",
+      "album": "Tolvte time",
+      "original_release_year": "1980",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD672",
+      "artist": "Ivar Medaas og Vestlandsduoen",
+      "album": "Holiday in Norway",
+      "original_release_year": "1964",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD673",
+      "artist": "3 Busserulls",
+      "album": "Å då lo eg!",
+      "original_release_year": "1987",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD674",
+      "artist": "Diverse artister",
+      "album": "Metropol Jazz",
+      "original_release_year": "1963",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD675",
+      "artist": "Blacken & Co",
+      "album": "Bånn I Bøtta",
+      "original_release_year": "1983",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD676",
+      "artist": "Celeste",
+      "album": "Design by Music",
+      "original_release_year": "1983",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD677",
+      "artist": "Teddy Nelson & Flying Norwegians",
+      "album": "Point of Departure",
+      "original_release_year": "1978",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD678",
+      "artist": "Kari & Ivar Medaas",
+      "album": "Dar Kjem Duoen …",
+      "original_release_year": "1969",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD679",
+      "artist": "Tangle Edge",
+      "album": "In Search of a New Dawn",
+      "original_release_year": "1989",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD680",
+      "artist": "Jack Berntsen",
+      "album": "Det E Håp I Hænganes Snøre",
+      "original_release_year": "1978",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD681",
+      "artist": "Return",
+      "album": "Straight Down The Line",
+      "original_release_year": "1989",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD682",
+      "artist": "Nøkken",
+      "album": "Om det ikkje går buss",
+      "original_release_year": "1981",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD683",
+      "artist": "Can Can",
+      "album": "European Rainbow",
+      "original_release_year": "1986",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD684",
+      "artist": "Aunt Mary",
+      "album": "Bluesprints",
+      "original_release_year": "1992",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD685",
+      "artist": "Diverse artister",
+      "album": "Fifty Fifty – 50/50",
+      "original_release_year": "1982",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD686",
+      "artist": "Finn Kalvik",
+      "album": "Finn:",
+      "original_release_year": "1972",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD687",
+      "artist": "Thowsen/Endresen",
+      "album": "Life Goes On",
+      "original_release_year": "1989",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD688",
+      "artist": "CCCP",
+      "album": "Let's Spend The Night Together",
+      "original_release_year": "1986",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD689",
+      "artist": "Diverse artister",
+      "album": "Svartkatten",
+      "original_release_year": "1971",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD690",
+      "artist": "Bodega Band",
+      "album": "Bodega Band",
+      "original_release_year": "1973",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD691",
+      "artist": "Kollaps",
+      "album": "Kollaps",
+      "original_release_year": "1980",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NACD692",
+      "artist": "Mods",
+      "album": "Time Machine",
+      "original_release_year": "1984",
+      "reissue_year": "2026",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NASIDESPOR1",
+      "artist": "Diverse artister",
+      "album": "Sidespor (vol. 1)",
+      "original_release_year": "1975-2020",
+      "reissue_year": "2022",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NASIDESPOR1",
+      "artist": "Diverse artister",
+      "album": "Sidespor (vol. 2)",
+      "original_release_year": "1965-2020",
+      "reissue_year": "2024",
+      "format": "CD"
+    },
+    {
+      "catalog_number": "NALP001",
+      "artist": "Gartnerlosjen",
+      "album": "Due",
+      "original_release_year": "1995",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP002",
+      "artist": "Per Bergersen",
+      "album": "PB",
+      "original_release_year": "1990",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP003",
+      "artist": "Euroboys",
+      "album": "Soft Focus",
+      "original_release_year": "2004",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP004",
+      "artist": "Kjøtt",
+      "album": "Op",
+      "original_release_year": "1981",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP005",
+      "artist": "St. Thomas",
+      "album": "Mysterious Walks",
+      "original_release_year": "2000",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP006",
+      "artist": "Warlocks",
+      "album": "Top Notch",
+      "original_release_year": "1997",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP007",
+      "artist": "L.Y.D.",
+      "album": "Takk for kniven",
+      "original_release_year": "1998",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP008",
+      "artist": "The Mormones",
+      "album": "Guide to Good and Evil",
+      "original_release_year": "2003",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP009",
+      "artist": "Thinkerbell",
+      "album": "Thinkerbell",
+      "original_release_year": "1998",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP010",
+      "artist": "N-Light-N",
+      "album": "Deep Green",
+      "original_release_year": "1997",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP011",
+      "artist": "Finn Coren",
+      "album": "I draumar fær du – dikt av Olav H. Hauge",
+      "original_release_year": "2008",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP012",
+      "artist": "Marius Müller’s Funhouse",
+      "album": "Det Norske Huset",
+      "original_release_year": "1997",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP013",
+      "artist": "Unni Wilhelmsen",
+      "album": "To Whom It May Concern",
+      "original_release_year": "1996",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP014",
+      "artist": "Marius Müller’s Funhouse",
+      "album": "Plugged!",
+      "original_release_year": "1994",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP015",
+      "artist": "Postgirobygget",
+      "album": "Melis",
+      "original_release_year": "1996",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP016",
+      "artist": "B.O.L.T. Warhead",
+      "album": "The Re-Enforcement",
+      "original_release_year": "1993",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP017",
+      "artist": "Karen Jo Fields",
+      "album": "Embrace Me",
+      "original_release_year": "2000",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP018",
+      "artist": "Bendik Hofseth",
+      "album": "Amuse Yourself",
+      "original_release_year": "1993",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP019",
+      "artist": "Shotgun Sally",
+      "album": "Steamy Session",
+      "original_release_year": "1993",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP020",
+      "artist": "Boastein",
+      "album": "Jeg har min egen luke",
+      "original_release_year": "1977",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP021",
+      "artist": "Peltz",
+      "album": "Coma",
+      "original_release_year": "1996",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP022",
+      "artist": "Bare Egil Band",
+      "album": "I fyr og flamme",
+      "original_release_year": "2010",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP023",
+      "artist": "Side Brok",
+      "album": "Kar me kjøme frå",
+      "original_release_year": "2006",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP024",
+      "artist": "Aasen",
+      "album": "Jubileumsplate for Ivar Aasen",
+      "original_release_year": "1996",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP025",
+      "artist": "Lars Lillo-Stenberg",
+      "album": "Å, var jeg en sangfugl",
+      "original_release_year": "1996",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP026",
+      "artist": "Marius Müller’s Funhouse",
+      "album": "Plugged 2 - Rett og slett",
+      "original_release_year": "2009",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP027",
+      "artist": "Klovner i kamp",
+      "album": "Schwin",
+      "original_release_year": "2000",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP028",
+      "artist": "Side Brok",
+      "album": "Ekte menn",
+      "original_release_year": "2009",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP029",
+      "artist": "Klovner i kamp",
+      "album": "Bjølsen hospital",
+      "original_release_year": "2001",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP030",
+      "artist": "Israelvis",
+      "album": "Albino Blue",
+      "original_release_year": "1993",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP031",
+      "artist": "Thinkerbell",
+      "album": "Thinkerbell II",
+      "original_release_year": "2011",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP032",
+      "artist": "Backstreet Girls",
+      "album": "Party on Elm Street",
+      "original_release_year": "1989",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP033",
+      "artist": "Shit City",
+      "album": "God Bless Our Home",
+      "original_release_year": "2007",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP034",
+      "artist": "The Last James",
+      "album": "The Last James",
+      "original_release_year": "1993",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP035",
+      "artist": "Finn Coren",
+      "album": "The Blake Project: Spring",
+      "original_release_year": "1997",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP036",
+      "artist": "Farmers Market",
+      "album": "Speed/Balkan/Boogie",
+      "original_release_year": "1995",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP037",
+      "artist": "Ricochets",
+      "album": "Isolation",
+      "original_release_year": "2005",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP038",
+      "artist": "Di Derre",
+      "album": "Den Derre med Di Derre",
+      "original_release_year": "1993",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP039",
+      "artist": "Marius Müller",
+      "album": "Seks",
+      "original_release_year": "1995",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP040",
+      "artist": "Backstreet Girls",
+      "album": "Coming Down Hard",
+      "original_release_year": "1990",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP041",
+      "artist": "The Mormones",
+      "album": "Dra til hælvette",
+      "original_release_year": "2005",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP042",
+      "artist": "When",
+      "album": "Trippy Happy",
+      "original_release_year": "2007",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP043",
+      "artist": "Saft",
+      "album": "Saft",
+      "original_release_year": "1971",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP044",
+      "artist": "Unni Wilhelmsen",
+      "album": "Definitely Me",
+      "original_release_year": "1997",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP045",
+      "artist": "Boastein",
+      "album": "Urgata Hurgata",
+      "original_release_year": "1980",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP046",
+      "artist": "Weld",
+      "album": "Natural Tools",
+      "original_release_year": "1994",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP047",
+      "artist": "Bendik Hofseth",
+      "album": "Planets, Rivers and… IKEA",
+      "original_release_year": "1996",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP048",
+      "artist": "Di Derre",
+      "album": "Jenter & Sånn",
+      "original_release_year": "1994",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP049",
+      "artist": "Diaz",
+      "album": "2050",
+      "original_release_year": "2000",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP050",
+      "artist": "Saft",
+      "album": "Horn",
+      "original_release_year": "1971",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP051",
+      "artist": "Black Debbath",
+      "album": "Naar vi døde rocker",
+      "original_release_year": "2006",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP052",
+      "artist": "Briskeby",
+      "album": "Jeans for Onassis",
+      "original_release_year": "2000",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP053",
+      "artist": "King Midas",
+      "album": "The Jaguars",
+      "original_release_year": "2005",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP054",
+      "artist": "The Yum Yums",
+      "album": "Sweet as Candy",
+      "original_release_year": "1997",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP055",
+      "artist": "The Merchants of Venus",
+      "album": "Wish Across the Land",
+      "original_release_year": "1994",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP056",
+      "artist": "Tønes",
+      "album": "Tork Av Deg Fliret",
+      "original_release_year": "2008",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP057",
+      "artist": "Kaptein Sabeltann",
+      "album": "Kaptein Sabeltann og skatten i Kjuttaviga",
+      "original_release_year": "1992",
+      "reissue_year": "2022",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP058",
+      "artist": "Saft",
+      "album": "Stev, Sull, Rock og Rull",
+      "original_release_year": "1973",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP059",
+      "artist": "Backstreet Girls",
+      "album": "Let’s Have It",
+      "original_release_year": "1992",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP060",
+      "artist": "Oral Bee",
+      "album": "Sånn vi putter det ned",
+      "original_release_year": "2001",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP061",
+      "artist": "Finn Coren",
+      "album": "Lovecloud",
+      "original_release_year": "1999",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP062",
+      "artist": "Tønes",
+      "album": "Sobihob",
+      "original_release_year": "2009",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP063",
+      "artist": "120 Days",
+      "album": "120 Days",
+      "original_release_year": "2006",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP064",
+      "artist": "Di Derre",
+      "album": "Gym",
+      "original_release_year": "1996",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP065",
+      "artist": "Vidar Busk",
+      "album": "Venus Texas",
+      "original_release_year": "2001",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP066",
+      "artist": "Gartnerlosjen",
+      "album": "Krem fjes",
+      "original_release_year": "1994",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP068",
+      "artist": "Tellusalie",
+      "album": "The Man Across the Fountain",
+      "original_release_year": "2009",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP069",
+      "artist": "Moose Loose",
+      "album": "Elgen er løs",
+      "original_release_year": "1974",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP070",
+      "artist": "Bent Fabricius-Bjerre",
+      "album": "Flåklypa Grand Prix",
+      "original_release_year": "1975",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP071",
+      "artist": "Weld",
+      "album": "Hello Walls",
+      "original_release_year": "1995",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP072",
+      "artist": "Jester & Don Martin",
+      "album": "Sikter på månen og lander på taket",
+      "original_release_year": "2009",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP073",
+      "artist": "Munch",
+      "album": "Munch",
+      "original_release_year": "1987",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP074",
+      "artist": "Ai Phoenix",
+      "album": "Film",
+      "original_release_year": "1999",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP075",
+      "artist": "Karen Jo Fields",
+      "album": "Chase the Blue",
+      "original_release_year": "2003",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP076",
+      "artist": "Circus Maximus",
+      "album": "The 1st Chapter",
+      "original_release_year": "2005",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP077",
+      "artist": "Finn Coren",
+      "album": "Mitt hjerte",
+      "original_release_year": "2011",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP078",
+      "artist": "Silver",
+      "album": "World Against World",
+      "original_release_year": "2006",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP079",
+      "artist": "The Loch Ness Mouse",
+      "album": "New Graffiti",
+      "original_release_year": "2009",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP080",
+      "artist": "Odd Børretzen & Lars Martin Myhre",
+      "album": "Noen ganger er det all right",
+      "original_release_year": "1995",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP081",
+      "artist": "Stuntbike",
+      "album": "Gone",
+      "original_release_year": "1998",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP082",
+      "artist": "Päronsoda",
+      "album": "A Nightclub in Tunisia",
+      "original_release_year": "1998",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP083",
+      "artist": "Jan Erik Vold og Jan Garbarek",
+      "album": "Hav",
+      "original_release_year": "1971",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP084",
+      "artist": "Jærrock",
+      "album": "Spor",
+      "original_release_year": "1999",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP085",
+      "artist": "Trond Granlund",
+      "album": "Tida er’e ingen som kan snu",
+      "original_release_year": "1995",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP086",
+      "artist": "Marius Müllers Funhouse",
+      "album": "Big",
+      "original_release_year": "1993",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP087",
+      "artist": "Uncle’s Institution",
+      "album": "Brand New Fool",
+      "original_release_year": "2002",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP088",
+      "artist": "Arvid Sletta",
+      "album": "Statement",
+      "original_release_year": "1990",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP089",
+      "artist": "Speed of Sound",
+      "album": "Tanker livet gir oss",
+      "original_release_year": "1995",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP090",
+      "artist": "Herreløse",
+      "album": "Kall det hva du vil",
+      "original_release_year": "2014",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP091",
+      "artist": "Ida Jenshus",
+      "album": "Color of the Sun",
+      "original_release_year": "2008",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP092",
+      "artist": "Silver",
+      "album": "White Diary",
+      "original_release_year": "2004",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP093",
+      "artist": "Sterk Naken og Biltyvene",
+      "album": "Brenn lille venn",
+      "original_release_year": "2000",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP094",
+      "artist": "The Respatexans",
+      "album": "Almost Famous",
+      "original_release_year": "1998",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP095",
+      "artist": "Backstreet Girls",
+      "album": "Live",
+      "original_release_year": "1993",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP096",
+      "artist": "Jaa9 & OnklP",
+      "album": "Sjåre brymæ",
+      "original_release_year": "2004",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP097",
+      "artist": "Vibeke Saugestad",
+      "album": "Overdrive",
+      "original_release_year": "2003",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP098",
+      "artist": "Hot Rod T",
+      "album": "Cruisin",
+      "original_release_year": "1999",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP099",
+      "artist": "Serena Maneesh",
+      "album": "S-M Backwards",
+      "original_release_year": "2008",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP100",
+      "artist": "Lucifer Was",
+      "album": "The Crown of Creation",
+      "original_release_year": "2010",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP101",
+      "artist": "Johndoe",
+      "album": "Ja takk til trøbbel",
+      "original_release_year": "2003",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP102",
+      "artist": "Lars Lillo-Stenberg",
+      "album": "The Freak",
+      "original_release_year": "1999",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP103",
+      "artist": "Karen Jo Fields",
+      "album": "In Your Pages",
+      "original_release_year": "2005",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP104",
+      "artist": "Circus Maximus",
+      "album": "Isolate",
+      "original_release_year": "2007",
+      "reissue_year": "TBA",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP105",
+      "artist": "Munch",
+      "album": "Excessive Mobility",
+      "original_release_year": "1990",
+      "reissue_year": "2023",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP106",
+      "artist": "Egil Kapstad",
+      "album": "Syner",
+      "original_release_year": "1968",
+      "reissue_year": "2024",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP107",
+      "artist": "Vømmøl Spellmannslag",
+      "album": "Vømmøl Kommune",
+      "original_release_year": "2024",
+      "reissue_year": "2024",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP108",
+      "artist": "Erlend & Steinjo",
+      "album": "Greatest Hits of Slå på Ring",
+      "original_release_year": "2004",
+      "reissue_year": "2024",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP109",
+      "artist": "Easy Riders",
+      "album": "Easy Riders",
+      "original_release_year": "2004",
+      "reissue_year": "2025",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP110",
+      "artist": "Easy Riders",
+      "album": "Oslo City Blues",
+      "original_release_year": "2007",
+      "reissue_year": "2025",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP111",
+      "artist": "Warlocks",
+      "album": "The Never Ending Story",
+      "original_release_year": "2005",
+      "reissue_year": "2025",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP112",
+      "artist": "Espen Lind",
+      "album": "Red",
+      "original_release_year": "1997",
+      "reissue_year": "2025",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP113",
+      "artist": "Vagabond",
+      "album": "Vagabond",
+      "original_release_year": "1994",
+      "reissue_year": "2025",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP114",
+      "artist": "Vagabond",
+      "album": "A Huge Fan of Life",
+      "original_release_year": "1995",
+      "reissue_year": "2025",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP115",
+      "artist": "Torstein Flakne",
+      "album": "Shoot the Moon",
+      "original_release_year": "1995",
+      "reissue_year": "2025",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP116",
+      "artist": "Bare Egil Band",
+      "album": "Norge på kryss og tvers vol. 5",
+      "original_release_year": "2021",
+      "reissue_year": "2025",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP117",
+      "artist": "Jan Erik Vold",
+      "album": "Sannheten om trikken er at den brenner",
+      "original_release_year": "1990",
+      "reissue_year": "2025",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP118",
+      "artist": "Funhouse",
+      "album": "Funhouse",
+      "original_release_year": "1990",
+      "reissue_year": "2025",
+      "format": "LP"
+    },
+    {
+      "catalog_number": "NALP119",
+      "artist": "Hans Rotmo",
+      "album": "Vårres jul (Revidert 1990)",
+      "original_release_year": "1990",
+      "reissue_year": "2025",
+      "format": "LP"
+    }
+  ],
+  "meta": {
+    "title": "Norske albumklassikere på CD og LP - Free Download",
+    "description": "Utgivelser i serien Norske albumklassikere på CD og LP, med artist, albumtittel og utgivelsesår. Contains 810 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Norske albumklassikere på CD og LP | ListBase",
+    "seo_description": "Download Norske albumklassikere på CD og LP — 810 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 810 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Norske_albumklassikere"
+    ]
+  }
+}
