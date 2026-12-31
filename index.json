@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-31T02:15:42.032Z",
-  "total_datasets": 613,
-  "total_records": 1218681,
+  "generated": "2026-12-31T02:15:54.507Z",
+  "total_datasets": 614,
+  "total_records": 1218704,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "time",
@@ -15402,6 +15402,29 @@
         "xlsx": {
           "name": "no-bruk-av-mobil-og-elektroniske-tilbud-per-dag_NO.xlsx",
           "size": 7357
+        }
+      }
+    },
+    {
+      "id": "no-dataspill-utviklet-i-norge",
+      "name": "Dataspill utviklet i Norge",
+      "category": "tech",
+      "record_count": 23,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Kategori%3ADataspill_utviklet_i_Norge",
+      "updated": "2026-12",
+      "size": 3490,
+      "files": {
+        "csv": {
+          "name": "no-dataspill-utviklet-i-norge_NO.csv",
+          "size": 1081
+        },
+        "xlsx": {
+          "name": "no-dataspill-utviklet-i-norge_NO.xlsx",
+          "size": 7385
         }
       }
     },
