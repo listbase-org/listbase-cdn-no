@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2027-01-01T02:17:02.078Z",
-  "total_datasets": 616,
-  "total_records": 1219543,
+  "generated": "2027-01-01T02:17:13.949Z",
+  "total_datasets": 617,
+  "total_records": 1219560,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "entertainment",
@@ -2324,6 +2324,33 @@
         "xlsx": {
           "name": "no-grunnskoler-i-akershus_NO.xlsx",
           "size": 18576
+        }
+      }
+    },
+    {
+      "id": "no-nynorsk-grunnskoleelever-fylker-2026",
+      "name": "Målform for grunnskoleelever per fylke (2026)",
+      "category": "education",
+      "record_count": 17,
+      "columns": [
+        "county",
+        "total_pupils",
+        "bokmal_pupils",
+        "nynorsk_pupils",
+        "sami_pupils",
+        "nynorsk_percentage"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Nynorsk_i_grunnskolen",
+      "updated": "2027-01",
+      "size": 5191,
+      "files": {
+        "csv": {
+          "name": "no-nynorsk-grunnskoleelever-fylker-2026_NO.csv",
+          "size": 881
+        },
+        "xlsx": {
+          "name": "no-nynorsk-grunnskoleelever-fylker-2026_NO.xlsx",
+          "size": 7606
         }
       }
     },

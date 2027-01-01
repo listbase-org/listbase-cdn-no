@@ -1,0 +1,192 @@
+{
+  "id": "no-nynorsk-grunnskoleelever-fylker-2026",
+  "name": "Målform for grunnskoleelever per fylke (2026)",
+  "title": "Målform for grunnskoleelever per fylke (2026)",
+  "description": "Antall grunnskoleelever med bokmål, nynorsk og samisk som målform i hvert norske fylke i 2026.",
+  "category": "education",
+  "source": "https://no.wikipedia.org/wiki/Nynorsk_i_grunnskolen",
+  "source_url": "https://no.wikipedia.org/wiki/Nynorsk_i_grunnskolen",
+  "updated": "2027-01",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    },
+    {
+      "key": "total_pupils",
+      "label": "Total Pupils",
+      "type": "string"
+    },
+    {
+      "key": "bokmal_pupils",
+      "label": "Bokmal Pupils",
+      "type": "string"
+    },
+    {
+      "key": "nynorsk_pupils",
+      "label": "Nynorsk Pupils",
+      "type": "number"
+    },
+    {
+      "key": "sami_pupils",
+      "label": "Sami Pupils",
+      "type": "number"
+    },
+    {
+      "key": "nynorsk_percentage",
+      "label": "Nynorsk Percentage",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "county": "Østfold",
+      "total_pupils": "33 997",
+      "bokmal_pupils": "33 994",
+      "nynorsk_pupils": "3",
+      "sami_pupils": "0",
+      "nynorsk_percentage": "0 %"
+    },
+    {
+      "county": "Akershus",
+      "total_pupils": "90 537",
+      "bokmal_pupils": "90 537",
+      "nynorsk_pupils": "0",
+      "sami_pupils": "0",
+      "nynorsk_percentage": "0 %"
+    },
+    {
+      "county": "Oslo",
+      "total_pupils": "68 038",
+      "bokmal_pupils": "68 038",
+      "nynorsk_pupils": "0",
+      "sami_pupils": "0",
+      "nynorsk_percentage": "0 %"
+    },
+    {
+      "county": "Innlandet",
+      "total_pupils": "37 525",
+      "bokmal_pupils": "34 955",
+      "nynorsk_pupils": "2 570",
+      "sami_pupils": "0",
+      "nynorsk_percentage": "6,8 %"
+    },
+    {
+      "county": "Buskerud",
+      "total_pupils": "29 108",
+      "bokmal_pupils": "28 722",
+      "nynorsk_pupils": "386",
+      "sami_pupils": "0",
+      "nynorsk_percentage": "1,3 %"
+    },
+    {
+      "county": "Vestfold",
+      "total_pupils": "28 144",
+      "bokmal_pupils": "28 144",
+      "nynorsk_pupils": "0",
+      "sami_pupils": "0",
+      "nynorsk_percentage": "0 %"
+    },
+    {
+      "county": "Telemark",
+      "total_pupils": "18 625",
+      "bokmal_pupils": "17 148",
+      "nynorsk_pupils": "1 504",
+      "sami_pupils": "0",
+      "nynorsk_percentage": "8,1 %"
+    },
+    {
+      "county": "Agder",
+      "total_pupils": "37 343",
+      "bokmal_pupils": "36 083",
+      "nynorsk_pupils": "1 260",
+      "sami_pupils": "0",
+      "nynorsk_percentage": "3,4 %"
+    },
+    {
+      "county": "Rogaland",
+      "total_pupils": "62 533",
+      "bokmal_pupils": "49 636",
+      "nynorsk_pupils": "12 917",
+      "sami_pupils": "0",
+      "nynorsk_percentage": "20,6 %"
+    },
+    {
+      "county": "Vestland",
+      "total_pupils": "73 192",
+      "bokmal_pupils": "38 717",
+      "nynorsk_pupils": "34 475",
+      "sami_pupils": "0",
+      "nynorsk_percentage": "47,1 %"
+    },
+    {
+      "county": "Møre og Romsdal",
+      "total_pupils": "30 220",
+      "bokmal_pupils": "16 278",
+      "nynorsk_pupils": "13 942",
+      "sami_pupils": "0",
+      "nynorsk_percentage": "46,1 %"
+    },
+    {
+      "county": "Trøndelag",
+      "total_pupils": "52 570",
+      "bokmal_pupils": "52 540",
+      "nynorsk_pupils": "0",
+      "sami_pupils": "30",
+      "nynorsk_percentage": "0 %"
+    },
+    {
+      "county": "Nordland",
+      "total_pupils": "24 686",
+      "bokmal_pupils": "24 655",
+      "nynorsk_pupils": "0",
+      "sami_pupils": "31",
+      "nynorsk_percentage": "0 %"
+    },
+    {
+      "county": "Troms",
+      "total_pupils": "16 626",
+      "bokmal_pupils": "16 519",
+      "nynorsk_pupils": "0",
+      "sami_pupils": "107",
+      "nynorsk_percentage": "0 %"
+    },
+    {
+      "county": "Finnmark",
+      "total_pupils": "7 440",
+      "bokmal_pupils": "6 682",
+      "nynorsk_pupils": "0",
+      "sami_pupils": "758",
+      "nynorsk_percentage": "0 %"
+    },
+    {
+      "county": "Svalbard",
+      "total_pupils": "186",
+      "bokmal_pupils": "186",
+      "nynorsk_pupils": "0",
+      "sami_pupils": "0",
+      "nynorsk_percentage": "0. %"
+    },
+    {
+      "county": "Norge",
+      "total_pupils": "610 827",
+      "bokmal_pupils": "542 847",
+      "nynorsk_pupils": "67 054",
+      "sami_pupils": "926",
+      "nynorsk_percentage": "10,97 %"
+    }
+  ],
+  "meta": {
+    "title": "Målform for grunnskoleelever per fylke (2026) - Free Download",
+    "description": "Antall grunnskoleelever med bokmål, nynorsk og samisk som målform i hvert norske fylke i 2026. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Målform for grunnskoleelever per fylke (2026) | ListBase",
+    "seo_description": "Download Målform for grunnskoleelever per fylke (2026) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Nynorsk_i_grunnskolen"
+    ]
+  }
+}
