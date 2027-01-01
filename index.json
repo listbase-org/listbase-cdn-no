@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2027-01-01T02:17:13.949Z",
-  "total_datasets": 617,
-  "total_records": 1219560,
+  "generated": "2027-01-01T02:17:25.309Z",
+  "total_datasets": 618,
+  "total_records": 1219618,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -7171,6 +7171,29 @@
         "xlsx": {
           "name": "no-justisministre_NO.xlsx",
           "size": 8459
+        }
+      }
+    },
+    {
+      "id": "no-norske-lover-a-til-f",
+      "name": "Norske lover fra A til F med beskrivelser",
+      "category": "law",
+      "record_count": 58,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Kategori:Norske_lover",
+      "updated": "2027-01",
+      "size": 21307,
+      "files": {
+        "csv": {
+          "name": "no-norske-lover-a-til-f_NO.csv",
+          "size": 17111
+        },
+        "xlsx": {
+          "name": "no-norske-lover-a-til-f_NO.xlsx",
+          "size": 13518
         }
       }
     },
