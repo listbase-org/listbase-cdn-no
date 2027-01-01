@@ -1,0 +1,288 @@
+{
+  "id": "no-statens-pensjonsfond-historiske-tall",
+  "name": "Statens pensjonsfond – historiske tall",
+  "title": "Statens pensjonsfond – historiske tall",
+  "description": "Årlige tall for verdien av det norske oljefondet ved utgangen av året, overføringer og avkastning fra 1996 til 2024. Beløp er i milliarder kroner.",
+  "category": "finance",
+  "source": "https://no.wikipedia.org/wiki/Statens_pensjonsfond",
+  "source_url": "https://no.wikipedia.org/wiki/Statens_pensjonsfond",
+  "updated": "2027-01",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "fund_value_billion_nok",
+      "label": "Fund Value Billion Nok",
+      "type": "string"
+    },
+    {
+      "key": "increase",
+      "label": "Increase",
+      "type": "string"
+    },
+    {
+      "key": "transfer_billion_nok",
+      "label": "Transfer Billion Nok",
+      "type": "string"
+    },
+    {
+      "key": "currency_effect",
+      "label": "Currency Effect",
+      "type": "string"
+    },
+    {
+      "key": "return_rate",
+      "label": "Return Rate",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1996",
+      "fund_value_billion_nok": "47,6",
+      "increase": "",
+      "transfer_billion_nok": "47,6",
+      "currency_effect": "16,2 %",
+      "return_rate": "10,8 %"
+    },
+    {
+      "year": "1997",
+      "fund_value_billion_nok": "113,4",
+      "increase": "138,2 %",
+      "transfer_billion_nok": "60.9",
+      "currency_effect": "16,2 %",
+      "return_rate": "10,8 %"
+    },
+    {
+      "year": "1998",
+      "fund_value_billion_nok": "171,8",
+      "increase": "51,5 %",
+      "transfer_billion_nok": "32.8",
+      "currency_effect": "16,2 %",
+      "return_rate": "10,8 %"
+    },
+    {
+      "year": "1999",
+      "fund_value_billion_nok": "222,4",
+      "increase": "29,5 %",
+      "transfer_billion_nok": "24,2",
+      "currency_effect": "1,7 %",
+      "return_rate": "13,5 %"
+    },
+    {
+      "year": "2000",
+      "fund_value_billion_nok": "386,4",
+      "increase": "73,7 %",
+      "transfer_billion_nok": "149,9",
+      "currency_effect": "3,7 %",
+      "return_rate": "2,6 %"
+    },
+    {
+      "year": "2001",
+      "fund_value_billion_nok": "613,7",
+      "increase": "58,8 %",
+      "transfer_billion_nok": "251,3",
+      "currency_effect": "–4,0 %",
+      "return_rate": "-2,2 %"
+    },
+    {
+      "year": "2002",
+      "fund_value_billion_nok": "609,0",
+      "increase": "–0,8 %",
+      "transfer_billion_nok": "125,4",
+      "currency_effect": "–16,4 %",
+      "return_rate": "–4,8 %"
+    },
+    {
+      "year": "2003",
+      "fund_value_billion_nok": "845,3",
+      "increase": "38,8 %",
+      "transfer_billion_nok": "103,9",
+      "currency_effect": "6,7 %",
+      "return_rate": "15,0 %"
+    },
+    {
+      "year": "2004",
+      "fund_value_billion_nok": "1016,4",
+      "increase": "20,2 %",
+      "transfer_billion_nok": "138,2",
+      "currency_effect": "–5,8 %",
+      "return_rate": "9,7 %"
+    },
+    {
+      "year": "2005",
+      "fund_value_billion_nok": "1399,1",
+      "increase": "37,7 %",
+      "transfer_billion_nok": "220,3",
+      "currency_effect": "3,5 %",
+      "return_rate": "12,5 %"
+    },
+    {
+      "year": "2006",
+      "fund_value_billion_nok": "1783,7",
+      "increase": "27,5 %",
+      "transfer_billion_nok": "288,3",
+      "currency_effect": "–2,0 %",
+      "return_rate": "8,9 %"
+    },
+    {
+      "year": "2007",
+      "fund_value_billion_nok": "2018,6",
+      "increase": "13,2 %",
+      "transfer_billion_nok": "313,7",
+      "currency_effect": "–8,6 %",
+      "return_rate": "4,2 %"
+    },
+    {
+      "year": "2008",
+      "fund_value_billion_nok": "2275",
+      "increase": "12,7 %",
+      "transfer_billion_nok": "383,8",
+      "currency_effect": "25,1 %",
+      "return_rate": "–31,4 %"
+    },
+    {
+      "year": "2009",
+      "fund_value_billion_nok": "2640",
+      "increase": "16,0 %",
+      "transfer_billion_nok": "169,4",
+      "currency_effect": "–18,4 %",
+      "return_rate": "26,9 %"
+    },
+    {
+      "year": "2010",
+      "fund_value_billion_nok": "3077",
+      "increase": "16,6 %",
+      "transfer_billion_nok": "182,0",
+      "currency_effect": "–0,3 %",
+      "return_rate": "10,0 %"
+    },
+    {
+      "year": "2011",
+      "fund_value_billion_nok": "3312",
+      "increase": "7,6 %",
+      "transfer_billion_nok": "271,2",
+      "currency_effect": "1,6 %",
+      "return_rate": "–2,8 %"
+    },
+    {
+      "year": "2012",
+      "fund_value_billion_nok": "3816",
+      "increase": "15,2 %",
+      "transfer_billion_nok": "276,3",
+      "currency_effect": "–6,6 %",
+      "return_rate": "13,5 %"
+    },
+    {
+      "year": "2013",
+      "fund_value_billion_nok": "5038",
+      "increase": "32,0 %",
+      "transfer_billion_nok": "239,0",
+      "currency_effect": "7,6 %",
+      "return_rate": "18,1 %"
+    },
+    {
+      "year": "2014",
+      "fund_value_billion_nok": "6431",
+      "increase": "27,6 %",
+      "transfer_billion_nok": "147,1",
+      "currency_effect": "13,9 %",
+      "return_rate": "10,8 %"
+    },
+    {
+      "year": "2015",
+      "fund_value_billion_nok": "7475",
+      "increase": "16,2 %",
+      "transfer_billion_nok": "42,5",
+      "currency_effect": "10,4 %",
+      "return_rate": "5,2 %"
+    },
+    {
+      "year": "2016",
+      "fund_value_billion_nok": "7510",
+      "increase": "0,5 %",
+      "transfer_billion_nok": "–105,2",
+      "currency_effect": "–4,1 %",
+      "return_rate": "6,0 %"
+    },
+    {
+      "year": "2017",
+      "fund_value_billion_nok": "8488",
+      "increase": "13,0 %",
+      "transfer_billion_nok": "–64,5",
+      "currency_effect": "0,2 %",
+      "return_rate": "13,7 %"
+    },
+    {
+      "year": "2018",
+      "fund_value_billion_nok": "8256",
+      "increase": "–2,7 %",
+      "transfer_billion_nok": "29,1",
+      "currency_effect": "2,6 %",
+      "return_rate": "–5,7 %"
+    },
+    {
+      "year": "2019",
+      "fund_value_billion_nok": "9742",
+      "increase": "18,0 %",
+      "transfer_billion_nok": "3,8",
+      "currency_effect": "3,0 %",
+      "return_rate": "14,9 %"
+    },
+    {
+      "year": "2020",
+      "fund_value_billion_nok": "10914",
+      "increase": "",
+      "transfer_billion_nok": "",
+      "currency_effect": "",
+      "return_rate": "10,9 %"
+    },
+    {
+      "year": "2021",
+      "fund_value_billion_nok": "12340",
+      "increase": "",
+      "transfer_billion_nok": "",
+      "currency_effect": "",
+      "return_rate": "14,5 %"
+    },
+    {
+      "year": "2022",
+      "fund_value_billion_nok": "12429",
+      "increase": "",
+      "transfer_billion_nok": "",
+      "currency_effect": "",
+      "return_rate": "–14,1 %"
+    },
+    {
+      "year": "2023",
+      "fund_value_billion_nok": "15765",
+      "increase": "",
+      "transfer_billion_nok": "",
+      "currency_effect": "",
+      "return_rate": "16,1 %"
+    },
+    {
+      "year": "2024",
+      "fund_value_billion_nok": "19755",
+      "increase": "",
+      "transfer_billion_nok": "",
+      "currency_effect": "",
+      "return_rate": "13,1 %"
+    }
+  ],
+  "meta": {
+    "title": "Statens pensjonsfond – historiske tall - Free Download",
+    "description": "Årlige tall for verdien av det norske oljefondet ved utgangen av året, overføringer og avkastning fra 1996 til 2024. Beløp er i milliarder kroner. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Statens pensjonsfond – historiske tall | ListBase",
+    "seo_description": "Download Statens pensjonsfond – historiske tall — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://no.wikipedia.org/wiki/Statens_pensjonsfond"
+    ]
+  }
+}

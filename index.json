@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2026-12-31T02:16:06.233Z",
-  "total_datasets": 615,
-  "total_records": 1219514,
+  "generated": "2027-01-01T02:17:02.078Z",
+  "total_datasets": 616,
+  "total_records": 1219543,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "food",
@@ -3874,6 +3874,33 @@
         "xlsx": {
           "name": "no-osm-shop-trade_NO.xlsx",
           "size": 27689
+        }
+      }
+    },
+    {
+      "id": "no-statens-pensjonsfond-historiske-tall",
+      "name": "Statens pensjonsfond – historiske tall",
+      "category": "finance",
+      "record_count": 29,
+      "columns": [
+        "year",
+        "fund_value_billion_nok",
+        "increase",
+        "transfer_billion_nok",
+        "currency_effect",
+        "return_rate"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Statens_pensjonsfond",
+      "updated": "2027-01",
+      "size": 7854,
+      "files": {
+        "csv": {
+          "name": "no-statens-pensjonsfond-historiske-tall_NO.csv",
+          "size": 1467
+        },
+        "xlsx": {
+          "name": "no-statens-pensjonsfond-historiske-tall_NO.xlsx",
+          "size": 8140
         }
       }
     },
