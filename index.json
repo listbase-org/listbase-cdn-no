@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2027-01-01T02:17:25.309Z",
-  "total_datasets": 618,
-  "total_records": 1219618,
+  "generated": "2027-01-02T02:14:28.328Z",
+  "total_datasets": 619,
+  "total_records": 1219650,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -4268,6 +4268,31 @@
         "xlsx": {
           "name": "no-michelin-restauranter_NO.xlsx",
           "size": 25057
+        }
+      }
+    },
+    {
+      "id": "no-nm-i-kokkekunst-vinnere",
+      "name": "Norgesmesterskapet i kokkekunst – medaljevinnere",
+      "category": "food",
+      "record_count": 32,
+      "columns": [
+        "year",
+        "gold",
+        "silver",
+        "bronze"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Norgesmesterskapet_i_kokkekunst",
+      "updated": "2027-01",
+      "size": 8563,
+      "files": {
+        "csv": {
+          "name": "no-nm-i-kokkekunst-vinnere_NO.csv",
+          "size": 4593
+        },
+        "xlsx": {
+          "name": "no-nm-i-kokkekunst-vinnere_NO.xlsx",
+          "size": 8942
         }
       }
     },
