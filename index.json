@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2027-01-02T02:14:28.328Z",
-  "total_datasets": 619,
-  "total_records": 1219650,
+  "generated": "2027-01-02T02:14:40.428Z",
+  "total_datasets": 620,
+  "total_records": 1219721,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "reference",
@@ -7785,6 +7785,32 @@
         "xlsx": {
           "name": "no-norges-regjeringer_NO.xlsx",
           "size": 9507
+        }
+      }
+    },
+    {
+      "id": "no-ordforere-i-bergen-1837",
+      "name": "Bergens ordførere og varaordførere gjennom historien",
+      "category": "politics",
+      "record_count": 71,
+      "columns": [
+        "mayor_period",
+        "mayor",
+        "deputy_mayor_period",
+        "deputy_mayor",
+        "notes"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Liste_over_ordf%C3%B8rere_i_Bergen",
+      "updated": "2027-01",
+      "size": 18325,
+      "files": {
+        "csv": {
+          "name": "no-ordforere-i-bergen-1837_NO.csv",
+          "size": 8096
+        },
+        "xlsx": {
+          "name": "no-ordforere-i-bergen-1837_NO.xlsx",
+          "size": 10833
         }
       }
     },
