@@ -1,8 +1,8 @@
 {
   "lang": "no",
-  "generated": "2027-01-02T02:14:40.428Z",
-  "total_datasets": 620,
-  "total_records": 1219721,
+  "generated": "2027-01-02T02:14:51.969Z",
+  "total_datasets": 621,
+  "total_records": 1219816,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tech",
@@ -15102,6 +15102,30 @@
         "xlsx": {
           "name": "no-veldedighetsbutikker_NO.xlsx",
           "size": 8885
+        }
+      }
+    },
+    {
+      "id": "no-birkebeinerrennet-vinnere",
+      "name": "Vinnere av Birkebeinerrennet",
+      "category": "sports",
+      "record_count": 95,
+      "columns": [
+        "year",
+        "men",
+        "women"
+      ],
+      "source": "https://no.wikipedia.org/wiki/Birkebeinerrennet",
+      "updated": "2027-01",
+      "size": 10515,
+      "files": {
+        "csv": {
+          "name": "no-birkebeinerrennet-vinnere_NO.csv",
+          "size": 3793
+        },
+        "xlsx": {
+          "name": "no-birkebeinerrennet-vinnere_NO.xlsx",
+          "size": 9657
         }
       }
     },
